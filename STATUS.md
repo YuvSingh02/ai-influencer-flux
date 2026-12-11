@@ -37,15 +37,19 @@ Cause: prompt said "slim natural figure" (removed) + face-only refs carry no bod
 Root cause found: the 40 training photos are almost all front-on, mild expressions
 (1 profile, 1 three-quarter, 0 low/high angle, 1 laugh, 0 serious/surprised).
 
-## Plan (updated Dec 11, 10:15 UTC)
-1. NOW: train Mira LoRA on Klein Base from the 40 approved v2 photos (`train_klein.yaml`, ai-toolkit arch flux3,
-   samples every 250 steps). Early stop if samples don't look like v2 Mira.
-2. Side-by-side sheet: Klein + LoRA (+ face refs) vs Z-Image v2, same shots -> owner decides by eye.
-3. If Klein matches v2: angles via Qwen Multiple-Angles rotation + face redraw with the LoRA, or Klein + LoRA prompts;
-   build the angle x emotion set, owner approves, retrain once.
-4. If Klein does not match v2: keep Z-Image v2 for identity; use rotation tool + v2 face redraw for angles.
-5. Upgrade the face gate (stronger recognizer) - SFace alone missed the drift.
+## Klein LoRA (Dec 11)
+- `train_klein.yaml`: 40 approved v2 photos, rank 32, lr 4e-4 (1e-4 learned nothing by step 750), Klein Base.
+- Checkpoint pick (6 shots, LoRA only, no refs): s1250 0.385, s1500 0.422, s1750 0.429, s2000 0.444 (still rising).
+- Side-by-side `bench/K_compare_s2000`: Klein + LoRA + face refs = 0.54-0.62 face score, closest to real Mira;
+  LoRA alone drifts; body still slimmer than v2 (Z-Image keeps the approved bust).
+- HF yuvraj1205/mira-flux-lora: klein_v1/mira_klein_v1_s2000.safetensors + all bench sheets.
 
+## Plan (updated Dec 11, 12:20 UTC) - owner: "do whatever is best, don't waste time"
+1. RUNNING: LoRA resumed 2000 -> 3500; references now 3 face crops + 1 full-body photo (her figure).
+2. Auto after training (`/workspace/after_train2.sh`): `klein.py compare 3500` + `klein.py anglepipe 3500`
+   (Klein makes Mira -> Qwen Multiple-Angles rotates camera -> Klein face fix -> gates), uploads to HF.
+3. Then emotions sheet; then angle x emotion set (owner approves) -> final LoRA once.
+4. Fallback for body: Z-Image v2 photo -> Qwen rotation -> v2 face pass (no pasting between models).
 ## GPU instance (Vast, changes each session)
 - Jupyter terminal via cloudflare tunnel; runner `/workspace/runner.sh` runs `/workspace/cmd/*.sh` once each -> `.out`
 - Work dir `/workspace/influencer` (studio scripts + klein.py), ComfyUI API on port 18188
