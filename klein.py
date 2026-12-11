@@ -76,14 +76,15 @@ def face_crop(path, name, margin=0.9):
     det = qc._T["det"]; det.setInputSize((w, h)); _, f = det.detect(img)
     x, y, fw, fh = [int(v) for v in max(f, key=lambda r: r[2] * r[3])[:4]]
     m_ = int(max(fw, fh) * margin); x0, y0 = max(0, x - m_), max(0, y - int(m_ * 1.2)); x1, y1 = min(w, x + fw + m_), min(h, y + fh + int(m_ * 0.8))
-    cv2.imwrite(f"{INP}/{name}", img[y0:y1, x0:x1]); return name
+    tmp = f"/tmp/{name}"; cv2.imwrite(tmp, img[y0:y1, x0:x1])
+    return on_white(tmp, name)   # Dec 11: the crop's gym background + cream top were copied into every close-up
 
 def on_white(path, name):
     """Her full-body photo cut out onto plain white (BiRefNet). Dec 11: the whole body photo made Klein copy its gym
     background into every emotion shot; on white it gives only her figure."""
     import cv2
     from mira4 import person_mask
-    img = cv2.imread(path); mk = person_mask(path, "kbody").astype(np.float32)[..., None] / 255.0
+    img = cv2.imread(path); mk = person_mask(path, "kcut_" + name.split(".")[0]).astype(np.float32)[..., None] / 255.0
     cv2.imwrite(f"{INP}/{name}", (img * mk + 255 * (1 - mk)).astype(np.uint8)); return name
 
 def load_faces():
