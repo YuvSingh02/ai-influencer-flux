@@ -26,7 +26,7 @@ config:
           resolution: [768, 1024]
       train:
         batch_size: 1
-        steps: 2000
+        steps: 3500                # Dec 11: face score still rising at 2000 -> resumed to 3500
         gradient_accumulation_steps: 1
         train_unet: true
         train_text_encoder: false

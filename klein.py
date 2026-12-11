@@ -59,11 +59,12 @@ def refs(n_face=3):
     score = {p: float(np.mean([rec.match(e, f, cv2.FaceRecognizerSF_FR_COSINE) for q, f, _ in ok if q != p])) for p, e, _ in ok}
     by = sorted(ok, key=lambda x: -score[x[0]])
     picks = [p for p, _, px in by if px >= 150][:n_face]                       # clear faces
-    body = [p for p, _, px in by if px < 110 and p not in picks][:1]           # small face = full body
+    body = sorted([x for x in ok if x[0] not in picks], key=lambda x: x[2])[:1]   # smallest face = most of her body visible
+    body = [p for p, _, _ in body]
     names, crops = [], []
     for k, p in enumerate(picks + body):
         nm = f"kref_{k}_{os.path.basename(p)}"; shutil.copy(p, f"{INP}/{nm}"); names.append(nm)
-        crops.append(face_crop(p, f"kface_{k}_{os.path.basename(p)}"))
+        crops.append(face_crop(p, f"kface_{k}_{os.path.basename(p)}") if p in picks else nm)   # body photo stays whole (her figure)
     json.dump(dict(refs=names, faces=crops, src=picks + body, scores={os.path.basename(p): round(score[p], 3) for p in picks + body}),
               open(REF_FILE, "w"), indent=1)
     print("REFS", names, crops); return names
