@@ -307,6 +307,39 @@ def anglepipe(step=3500, name="K_anglepipe"):
     face = [r for r in rows if r["id"] is not None]
     print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
 
+def zanglepipe(name="Z_anglepipe"):
+    """Fallback route: Z-Image v2 (owner-approved face AND body) makes the photo -> Qwen rotates the camera -> v2 face pass.
+    Nothing is pasted between models; the rotated photo is the same image, so light and body stay consistent."""
+    from PIL import Image
+    d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); V2 = [("mira_v2.safetensors", 1.0), (m.REAL, 0.4)]
+    o, pl, li = "a white t-shirt and jeans", "on a city sidewalk", "overcast daylight"
+    srcs = [("close-up candid photo taken by a friend, facing the camera", "close", "close-up"),
+            ("half-body photo taken by a friend, facing the camera", "half", "medium shot"),
+            ("full-length photo from 4 meters away, her whole body visible from head to feet, facing the camera", "full", "wide shot")]
+    orig = m.wf_refine
+    m.wf_refine = lambda n_, fp, prefix, loras, denoise=0.35, seed=None: orig(n_, fp, prefix, loras, denoise=0.5, seed=seed)
+    rows, files, labels = [], [], []
+    for n, (shot, fr, dist) in enumerate(srcs):
+        w, h = bench.SIZE[fr]; pr = m.p_life(shot, "neutral", o + bench.CLOTHED, pl, li); src = f"{d}/src{n}.png"
+        shutil.copy(post(m.wf_photo(pr, f"infl/zap/src{n}", V2, w=w, h=h, seed=4300 + n))[0], src)
+        m.face_detail(src, pr, [("mira_v2.safetensors", 1.0)])
+        files.append(src); labels.append("src%d %.2f" % (n, qc.check(src)["id"] or 0))
+        snm = f"zap_src{n}.png"; shutil.copy(src, f"{INP}/{snm}")
+        for j, (view, elev) in enumerate(ROTS):
+            dst = f"{d}/r{n}_{j:02d}.png"
+            shutil.copy(post(wf_rotate(snm, view, elev, dist, f"infl/zap/r{n}_{j}", w, h, seed=600 + j))[0], dst)
+            if not qc.safety(dst)["ok"]: os.remove(dst); continue
+            before = qc.check(dst)["id"]
+            if before is not None: m.face_detail(dst, m.p_life(f"{view}, {elev}", "neutral", o, pl, li), [("mira_v2.safetensors", 1.0)])
+            r = qc.check(dst); rows.append(dict(src=n, view=view, elev=elev, before=before, id=r["id"], ok=r["ok"], reason=r["reason"]))
+            files.append(dst); labels.append("%s %s %s>%s" % (view.replace(" view", "").replace("quarter", "3/4")[:12], elev[:4],
+                                                             "%.2f" % before if before else "-", "%.2f" % r["id"] if r["id"] else "noface"))
+            print("  src%d %-24s %-15s before %s after %s %s" % (n, view, elev, before, r["id"], r["reason"]), flush=True)
+    m.wf_refine = orig
+    json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
+    face = [r for r in rows if r["id"] is not None]
+    print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -333,4 +366,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "anglepipe": anglepipe, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "anglepipe": anglepipe, "zanglepipe": zanglepipe, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
