@@ -4,7 +4,7 @@ Klein takes up to 10 reference images. Mira's real approved photos go in as refe
 her photos, not from a prompt. This replaces a face adapter (PuLID / InstantID) and needs no InsightFace.
 
   python klein.py refs                  # pick the reference photos (most typical Mira faces + one full body)
-  python klein.py bench K_ref           # the 20 benchmark shots (same as v5/bench.py) -> bench/K_ref
+  python klein.py bench K_face          # the 20 benchmark shots, head-crop refs (K_ref = whole photos) (same as v5/bench.py) -> bench/K_ref
   python klein.py dataset 150           # angle x emotion candidates -> dataset_k/cand (gated) + review sheets
   python klein.py select                # keep passing candidates -> dataset_k/train (images + captions)
 
@@ -59,11 +59,27 @@ def refs(n_face=3):
     by = sorted(ok, key=lambda x: -score[x[0]])
     picks = [p for p, _, px in by if px >= 150][:n_face]                       # clear faces
     body = [p for p, _, px in by if px < 110 and p not in picks][:1]           # small face = full body
-    names = []
+    names, crops = [], []
     for k, p in enumerate(picks + body):
         nm = f"kref_{k}_{os.path.basename(p)}"; shutil.copy(p, f"{INP}/{nm}"); names.append(nm)
-    json.dump(dict(refs=names, src=picks + body, scores={os.path.basename(p): round(score[p], 3) for p in picks + body}), open(REF_FILE, "w"), indent=1)
-    print("REFS", names); return names
+        crops.append(face_crop(p, f"kface_{k}_{os.path.basename(p)}"))
+    json.dump(dict(refs=names, faces=crops, src=picks + body, scores={os.path.basename(p): round(score[p], 3) for p in picks + body}),
+              open(REF_FILE, "w"), indent=1)
+    print("REFS", names, crops); return names
+
+def face_crop(path, name, margin=0.9):
+    """Head-and-hair crop of a reference photo. Dec 11 test: whole photos as references made Klein copy their selfie
+    framing and backgrounds (gym behind her in 5/20 shots); a head crop gives only the identity."""
+    cv2 = qc._tools()["cv2"]; img = cv2.imread(path); h, w = img.shape[:2]
+    det = qc._T["det"]; det.setInputSize((w, h)); _, f = det.detect(img)
+    x, y, fw, fh = [int(v) for v in max(f, key=lambda r: r[2] * r[3])[:4]]
+    m_ = int(max(fw, fh) * margin); x0, y0 = max(0, x - m_), max(0, y - int(m_ * 1.2)); x1, y1 = min(w, x + fw + m_), min(h, y + fh + int(m_ * 0.8))
+    cv2.imwrite(f"{INP}/{name}", img[y0:y1, x0:x1]); return name
+
+def load_faces():
+    j = json.load(open(REF_FILE)) if os.path.exists(REF_FILE) else {}
+    if "faces" not in j: refs(); j = json.load(open(REF_FILE))
+    return j["faces"]
 
 def load_refs():
     return json.load(open(REF_FILE))["refs"] if os.path.exists(REF_FILE) else refs()
@@ -85,7 +101,8 @@ def make(pr, prefix, dst, w, h, seed, rf, tries=3, **kw):
 
 # ------------------------------------------------------------------ benchmark (same 20 shots / seeds / metrics as v5/bench.py)
 def run_bench(name="K_ref", n_refs=4):
-    d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); rf = load_refs()[:int(n_refs)]
+    """K_ref = whole reference photos, K_face = head crops of the same photos."""
+    d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); rf = (load_faces() if name.startswith("K_face") else load_refs())[:int(n_refs)]
     rows, files, labels = [], [], []
     for i, (sh, emo, o, pl, li, fr) in enumerate(bench.SHOTS):
         w, h = bench.SIZE[fr]; dst = f"{d}/{i:02d}.png"
@@ -127,9 +144,9 @@ PLACES = [("in a busy coffee shop", "warm indoor light"), ("on a city sidewalk",
           ("on a street at night", "neon street lights"), ("in a living room", "warm lamp light"), ("in an old town square", "soft overcast daylight")]
 DK = W + "/dataset_k"
 
-def dataset(n=150, seed=51):
+def dataset(n=150, seed=51, refs_kind="faces"):
     """Every angle gets every emotion at least once (14 x 11 = 154 combos, shuffled); outfits/places rotate."""
-    rnd = random.Random(int(seed)); rf = load_refs(); os.makedirs(DK + "/cand", exist_ok=True)
+    rnd = random.Random(int(seed)); rf = load_faces() if refs_kind == "faces" else load_refs(); os.makedirs(DK + "/cand", exist_ok=True)
     combos = [(a, e) for a in range(len(ANGLES)) for e in EMOS]; rnd.shuffle(combos)
     mp = DK + "/meta.json"; meta = json.load(open(mp)) if os.path.exists(mp) else {}
     for k, (a, emo) in enumerate(combos[:int(n)]):
