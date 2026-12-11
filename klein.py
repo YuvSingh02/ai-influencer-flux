@@ -160,6 +160,21 @@ def dataset(n=150, seed=51, refs_kind="faces"):
         json.dump(meta, open(mp, "w"), indent=1); print("  %s a%02d %-10s id %s %s" % (key, a, emo, r["id"], r["reason"]), flush=True)
     report()
 
+def angletest(name="K_angles", emos="neutral,big smile"):
+    """Every camera angle in ANGLES x a few emotions, head-crop refs -> bench/<name>: per-angle face pass + labelled sheet.
+    (The 20-shot benchmark is mostly front-on shots, so it cannot show whether side / back / high / low views work.)"""
+    d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); rf = load_faces(); rows, files, labels = [], [], []
+    o, pl, li = "a white t-shirt and jeans", "on a city sidewalk", "overcast daylight"
+    for a, (shot, fr) in enumerate(ANGLES):
+        for j, emo in enumerate(emos.split(",")):
+            w, h = bench.SIZE[fr]; dst = f"{d}/a{a:02d}_{j}.png"
+            if not make(prompt(shot, emo, o, pl, li), f"infl/bench/{name}_{a}_{j}", dst, w, h, 7000 + a * 10 + j, rf): continue
+            r = qc.check(dst); rows.append(dict(angle=a, shot=shot, emo=emo, id=r["id"], ok=r["ok"], reason=r["reason"]))
+            files.append(dst); labels.append("a%02d %s %.2f" % (a, emo[:6], r["id"] or 0))
+            print("  a%02d %-10s id %s %s" % (a, emo, r["id"], r["reason"]), flush=True)
+    json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
+    print("RESULT %s pass %d/%d" % (name, sum(r["ok"] for r in rows), len(rows)))
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -186,4 +201,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
