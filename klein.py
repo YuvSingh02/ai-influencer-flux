@@ -340,6 +340,21 @@ def zanglepipe(name="Z_anglepipe"):
     face = [r for r in rows if r["id"] is not None]
     print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
 
+def emotest(step=3500, name="K_emotions"):
+    """Every emotion x close-up and half-body, Klein + her LoRA + references: does her face hold through strong expressions?"""
+    lora = lora_name(step); rf = load_faces(); d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); rows, files, labels = [], [], []
+    shots = [("close-up candid photo taken by a friend", "close", "a cream knit sweater", "in a busy coffee shop", "warm indoor light"),
+             ("half-body photo taken by a friend", "half", "a denim jacket over a white tee", "in a park in autumn", "golden hour sun")]
+    for e, emo in enumerate(EMOS):
+        for j, (shot, fr, o, pl, li) in enumerate(shots):
+            w, h = bench.SIZE[fr]; dst = f"{d}/e{e:02d}_{j}.png"
+            if not make(f"{m.TRIGGER}, " + prompt(shot, emo, o, pl, li), f"infl/kemo/{e}_{j}", dst, w, h, 8100 + e * 10 + j, rf, loras=[(lora, 1.0)]): continue
+            r = qc.check(dst); rows.append(dict(emo=emo, framing=fr, id=r["id"], ok=r["ok"], reason=r["reason"]))
+            files.append(dst); labels.append("%s %s %.2f" % (emo[:10], fr, r["id"] or 0))
+            print("  %-11s %-5s id %s %s" % (emo, fr, r["id"], r["reason"]), flush=True)
+    json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
+    print("RESULT %s pass %d/%d" % (name, sum(r["ok"] for r in rows), len(rows)))
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -366,4 +381,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "anglepipe": anglepipe, "zanglepipe": zanglepipe, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "anglepipe": anglepipe, "zanglepipe": zanglepipe, "emotions": emotest, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])

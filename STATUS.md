@@ -44,6 +44,16 @@ Root cause found: the 40 training photos are almost all front-on, mild expressio
   LoRA alone drifts; body still slimmer than v2 (Z-Image keeps the approved bust).
 - HF yuvraj1205/mira-flux-lora: klein_v1/mira_klein_v1_s2000.safetensors + all bench sheets.
 
+## Angles (Dec 11, 14:05 UTC) - same 3 start photos (close/half/full) x 10 camera rotations, then face fix
+| Route | Face pass (gate) | By eye |
+|---|---|---|
+| K_anglepipe: Klein+LoRA s3500+refs -> Qwen Multiple-Angles -> Klein face fix | 12/26 (+6 full-body 0.55-0.59 failed only "small face") | real side, back, top-down, low angles; same girl |
+| Z_anglepipe: Z-Image v2 -> Qwen -> v2 face pass | 5/26 | worse |
+Klein route per view: 3/4 views, low, high and combos mostly 0.47-0.57; side profiles 0.24-0.45 (SFace is a frontal
+recognizer - profiles score low even for the same person, judge by eye); back views have no face.
+LoRA s3500 ~= s2000 (plateau). Body on Klein still slimmer than v2 - open issue.
+Decision: Klein route for angles. HF: klein_v1/mira_klein_v1_s3500.safetensors + bench sheets.
+
 ## Plan (updated Dec 11, 12:20 UTC) - owner: "do whatever is best, don't waste time"
 1. RUNNING: LoRA resumed 2000 -> 3500; references now 3 face crops + 1 full-body photo (her figure).
 2. Auto after training (`/workspace/after_train2.sh`): `klein.py compare 3500` + `klein.py anglepipe 3500`
