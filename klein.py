@@ -256,6 +256,57 @@ def compare(step, strength=1.0):
                 r = qc.check(dst); files.append(dst); labels.append("%s %.2f" % (tag, r["id"] or 0))
     sheet(files, f"{d}/sheet.jpg", cols=4, w=240, labels=labels); print("COMPARE", d + "/sheet.jpg")
 
+# ------------------------------------------------------------------ angle pipeline: Klein makes Mira -> Qwen rotates camera -> Klein restores her face
+def face_fix(path, pr, lora, rf, denoise=0.45):
+    """Crop her face (with margin), redraw it with Klein + her LoRA + reference photos at low denoise, blend back.
+    Same idea as the Z-Image face pass (mira3.face_detail) but with the Klein identity stack."""
+    from PIL import Image, ImageFilter
+    cv2 = qc._tools()["cv2"]; det = qc._T["det"]; img = cv2.imread(path); h, w = img.shape[:2]
+    det.setInputSize((w, h)); _, f = det.detect(img)
+    if f is None or len(f) == 0: return False
+    x, y, fw, fh = [int(v) for v in max(f, key=lambda r: r[2] * r[3])[:4]]
+    mg = int(max(fw, fh) * 0.9); x0, y0, x1, y1 = max(0, x - mg), max(0, y - mg), min(w, x + fw + mg), min(h, y + fh + mg)
+    src = Image.open(path).convert("RGB"); crop = src.crop((x0, y0, x1, y1))
+    bw = 1024; bh = int(bw * crop.height / crop.width) // 16 * 16
+    nm = "kfix_" + os.path.basename(path); crop.resize((bw, bh), Image.LANCZOS).save(f"{INP}/{nm}")
+    wf = klein_wf(f"{m.TRIGGER}, {ID}. {pr}, detailed face, sharp eyes, realistic skin texture with pores", "infl/kfix/f", rf, w=bw, h=bh,
+                  seed=random.randint(1, 10**9), loras=[(lora, 1.0)])
+    wf["20"] = {"class_type": "LoadImage", "inputs": {"image": nm}}
+    wf["21"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["20", 0], "vae": ["3", 0]}}
+    wf["9"]["inputs"]["latent_image"] = ["21", 0]; wf["9"]["inputs"]["denoise"] = denoise; del wf["8"]
+    new = Image.open(post(wf)[0]).convert("RGB").resize(crop.size, Image.LANCZOS)
+    mk = Image.new("L", crop.size, 0); mm = int(min(crop.size) * 0.18)
+    mk.paste(255, (mm, mm, crop.size[0] - mm, crop.size[1] - mm)); mk = mk.filter(ImageFilter.GaussianBlur(mm * 0.6))
+    src.paste(new, (x0, y0), mk); src.save(path); return True
+
+def anglepipe(step=3500, name="K_anglepipe"):
+    """3 front Klein photos (close / half / full) x 10 camera rotations; every rotation gets Klein's face fix, then the gates.
+    Sheet shows before -> after face scores per view so the owner can judge each angle."""
+    from PIL import Image
+    lora = lora_name(step); rf = load_faces(); d = f"{B}/{name}"; os.makedirs(d, exist_ok=True)
+    o, pl, li = "a white t-shirt and jeans", "on a city sidewalk", "overcast daylight"
+    srcs = [(ANGLES[0][0], "close", "close-up"), (ANGLES[9][0].replace("mirror selfie, her face fully visible next to the phone", "photo taken by a friend"), "half", "medium shot"),
+            (ANGLES[10][0], "full", "wide shot")]
+    rows, files, labels = [], [], []
+    for n, (shot, fr, dist) in enumerate(srcs):
+        w, h = bench.SIZE[fr]; pr = prompt(shot, "neutral", o, pl, li); src = f"{d}/src{n}.png"
+        if not make(f"{m.TRIGGER}, {pr}", f"infl/kap/src{n}", src, w, h, 4200 + n, rf, loras=[(lora, 1.0)]): continue
+        files.append(src); labels.append("src%d %.2f" % (n, qc.check(src)["id"] or 0))
+        snm = f"kap_src{n}.png"; shutil.copy(src, f"{INP}/{snm}")
+        for j, (view, elev) in enumerate(ROTS):
+            dst = f"{d}/r{n}_{j:02d}.png"
+            shutil.copy(post(wf_rotate(snm, view, elev, dist, f"infl/kap/r{n}_{j}", w, h, seed=600 + j))[0], dst)
+            if not qc.safety(dst)["ok"]: os.remove(dst); continue
+            before = qc.check(dst)["id"]
+            if before is not None: face_fix(dst, f"{shot.split(',')[0]}, {view}, {elev}, wearing {o}, {pl}, {li}", lora, rf)
+            r = qc.check(dst); rows.append(dict(src=n, view=view, elev=elev, before=before, id=r["id"], ok=r["ok"], reason=r["reason"]))
+            files.append(dst); labels.append("%s %s %s>%s" % (view.replace(" view", "").replace("quarter", "3/4")[:12], elev[:4],
+                                                             "%.2f" % before if before else "-", "%.2f" % r["id"] if r["id"] else "noface"))
+            print("  src%d %-24s %-15s before %s after %s %s" % (n, view, elev, before, r["id"], r["reason"]), flush=True)
+    json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
+    face = [r for r in rows if r["id"] is not None]
+    print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -282,4 +333,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "anglepipe": anglepipe, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
