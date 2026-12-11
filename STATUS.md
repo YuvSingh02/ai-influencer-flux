@@ -54,7 +54,20 @@ recognizer - profiles score low even for the same person, judge by eye); back vi
 LoRA s3500 ~= s2000 (plateau). Body on Klein still slimmer than v2 - open issue.
 Decision: Klein route for angles. HF: klein_v1/mira_klein_v1_s3500.safetensors + bench sheets.
 
-## Plan (updated Dec 11, 12:20 UTC) - owner: "do whatever is best, don't waste time"
+## DIRECTION CHANGE (owner, Dec 11 15:00 UTC): stop trial and error, use proven workflows
+Emotions test: 22/22 face pass, but Klein copied the reference photos' background + top (gym, cream top) into close-ups;
+expressions mild. Cutting refs onto white was in test when stopped. Lesson: refs must be clean (white background).
+
+New plan, two stages:
+1. **Reference bank** - Mira from every angle + every emotion, built with a proven community workflow:
+   KiraNugget's Multiview Character Sheet (Civitai 2564795, Qwen Image Edit, Apache 2.0): one photo -> front / 3/4 /
+   side / back + expression close-ups. Input = her real approved v2 photos (keeps the v2 face AND body).
+   Owner approves -> ~30-50 photos on clean backgrounds. (Download needs a Civitai login - owner downloads it.)
+2. **Production** - Klein with up to 10 bank photos as references (chosen to match the angle/emotion asked) +
+   v4 clothes tools (FASHN try-on / Qwen edit) for outfits. No new training needed to start; optional final LoRA on
+   the bank later with ai-toolkit (standard recipe).
+
+## Old plan (superseded) (updated Dec 11, 12:20 UTC) - owner: "do whatever is best, don't waste time"
 1. RUNNING: LoRA resumed 2000 -> 3500; references now 3 face crops + 1 full-body photo (her figure).
 2. Auto after training (`/workspace/after_train2.sh`): `klein.py compare 3500` + `klein.py anglepipe 3500`
    (Klein makes Mira -> Qwen Multiple-Angles rotates camera -> Klein face fix -> gates), uploads to HF.
