@@ -26,14 +26,14 @@ config:
           resolution: [768, 1024]
       train:
         batch_size: 1
-        steps: 2500
+        steps: 2000
         gradient_accumulation_steps: 1
         train_unet: true
         train_text_encoder: false
         gradient_checkpointing: true
         noise_scheduler: flowmatch
         optimizer: adamw8bit
-        lr: 1e-4
+        lr: 4e-4                   # Dec 11: 1e-4 showed no Mira by step 750; Klein recipes use 4-5e-4
         dtype: bf16
       model:
         arch: flux3
