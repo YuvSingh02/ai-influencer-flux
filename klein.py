@@ -20,7 +20,8 @@ W = m.W; INP = m.INP; B = bench.B
 UNET, CLIP, VAE = "flux3-image-klein-bf16.safetensors", "qwen3vl_4b_bf16.safetensors", "flux2-vae.safetensors"
 STEPS = 16                                   # distilled Klein: 4-16 steps, cfg 1 (BFL template)
 REF_FILE = W + "/klein_refs.json"
-ID = "the same woman as in the reference images: same face, same blunt straight bangs, same freckles, same hair colour, same slim natural figure"
+ID = "the same woman as in the reference images: same face shape, same blunt straight bangs, same freckles, same hair colour and length, same body"
+# Dec 11: "slim natural figure" here made Klein draw her thinner than the approved photos (owner noticed) - body words removed.
 
 # ------------------------------------------------------------------ workflow
 def klein_wf(prompt, prefix, refs, w=1024, h=1280, seed=None, steps=STEPS, loras=(), unet=UNET):

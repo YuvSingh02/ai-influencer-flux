@@ -1,0 +1,55 @@
+# Mira character LoRA on FLUX 3 Image Klein Base (ai-toolkit arch "flux3"), trained on the 40 approved photos + captions
+# (HF yuvraj1205/mira-lora v2/dataset_v2). Use the LoRA with the distilled Klein model for generation.
+#   cd /workspace/aitk/ai-toolkit && MODELS_PATH=/workspace/ComfyUI/models ../venv/bin/python run.py /workspace/influencer/train_klein.yaml
+# Checkpoints every 250 steps; the best is picked by face gate + owner's eye, not by the last step.
+job: extension
+config:
+  name: mira_klein_v1
+  process:
+    - type: sd_trainer
+      training_folder: /workspace/aitk/output
+      device: cuda:0
+      trigger_word: zmira
+      network:
+        type: lora
+        linear: 32
+        linear_alpha: 32
+      save:
+        dtype: bf16
+        save_every: 250
+        max_step_saves_to_keep: 12
+      datasets:
+        - folder_path: /workspace/aitk/data
+          caption_ext: txt
+          caption_dropout_rate: 0.05
+          cache_latents_to_disk: true
+          resolution: [768, 1024]
+      train:
+        batch_size: 1
+        steps: 2500
+        gradient_accumulation_steps: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: flowmatch
+        optimizer: adamw8bit
+        lr: 1e-4
+        dtype: bf16
+      model:
+        arch: flux3
+        name_or_path: black-forest-labs/flux-3-image-klein-base
+        quantize: false
+      sample:
+        sampler: flowmatch
+        sample_every: 100000
+        width: 1024
+        height: 1024
+        prompts:
+          - "zmira, close-up candid photo, laughing, in a coffee shop"
+        neg: ""
+        seed: 42
+        guidance_scale: 3.5
+        sample_steps: 30
+meta:
+  name: mira_klein_v1
+  version: "1.0"
