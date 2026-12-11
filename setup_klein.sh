@@ -24,7 +24,7 @@ EOF
 mkdir -p /workspace/aitk && cd /workspace/aitk
 [ -d ai-toolkit ] || git clone -q https://github.com/ostris/ai-toolkit
 [ -d venv ] || python3 -m venv venv
-venv/bin/pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cu128 2>&1 | tail -1
+venv/bin/pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128 2>&1 | tail -1
 venv/bin/pip install -q -r ai-toolkit/requirements.txt 2>&1 | tail -1
 # This repo's scripts next to the studio scripts
 cd /workspace

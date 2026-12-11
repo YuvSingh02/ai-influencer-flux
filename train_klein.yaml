@@ -41,11 +41,13 @@ config:
         quantize: false
       sample:
         sampler: flowmatch
-        sample_every: 100000
-        width: 1024
-        height: 1024
+        sample_every: 250          # early check: stop if she does not look like v2 Mira
+        width: 896
+        height: 1152
         prompts:
-          - "zmira, close-up candid photo, laughing, in a coffee shop"
+          - "zmira, close-up candid photo taken by a friend, laughing, wearing a cream knit sweater, in a coffee shop, candid phone photo"
+          - "zmira, full-body candid photo, standing on a city sidewalk, wearing a white t-shirt and jeans, overcast daylight, candid phone photo"
+          - "zmira, half-body photo, side profile, serious expression, wearing a black turtleneck, in a bookstore, candid phone photo"
         neg: ""
         seed: 42
         guidance_scale: 3.5
