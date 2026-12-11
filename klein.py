@@ -96,7 +96,7 @@ def load_refs():
 
 def prompt(shot, emo, outfit, place, light):
     modest = "" if "bikini" in outfit else " with a modest neckline"
-    return (f"{ID}. {shot}, {m.EMOTIONS.get(emo, emo)}, wearing {outfit}{modest}, {place}, {light}. "
+    return (f"{ID}. {shot}, her expression clearly and strongly shows {m.EMOTIONS.get(emo, emo)}, wearing {outfit}{modest}, {place}, {light}. "
             f"New photo: new pose, new outfit, new place; only her identity comes from the references. {m.PHONE}")
 
 def make(pr, prefix, dst, w, h, seed, rf, tries=3, **kw):
