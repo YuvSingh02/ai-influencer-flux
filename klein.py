@@ -64,7 +64,7 @@ def refs(n_face=3):
     names, crops = [], []
     for k, p in enumerate(picks + body):
         nm = f"kref_{k}_{os.path.basename(p)}"; shutil.copy(p, f"{INP}/{nm}"); names.append(nm)
-        crops.append(face_crop(p, f"kface_{k}_{os.path.basename(p)}") if p in picks else nm)   # body photo stays whole (her figure)
+        crops.append(face_crop(p, f"kface_{k}_{os.path.basename(p)}") if p in picks else on_white(p, f"kbody_{k}_{os.path.basename(p)}"))
     json.dump(dict(refs=names, faces=crops, src=picks + body, scores={os.path.basename(p): round(score[p], 3) for p in picks + body}),
               open(REF_FILE, "w"), indent=1)
     print("REFS", names, crops); return names
@@ -77,6 +77,14 @@ def face_crop(path, name, margin=0.9):
     x, y, fw, fh = [int(v) for v in max(f, key=lambda r: r[2] * r[3])[:4]]
     m_ = int(max(fw, fh) * margin); x0, y0 = max(0, x - m_), max(0, y - int(m_ * 1.2)); x1, y1 = min(w, x + fw + m_), min(h, y + fh + int(m_ * 0.8))
     cv2.imwrite(f"{INP}/{name}", img[y0:y1, x0:x1]); return name
+
+def on_white(path, name):
+    """Her full-body photo cut out onto plain white (BiRefNet). Dec 11: the whole body photo made Klein copy its gym
+    background into every emotion shot; on white it gives only her figure."""
+    import cv2
+    from mira4 import person_mask
+    img = cv2.imread(path); mk = person_mask(path, "kbody").astype(np.float32)[..., None] / 255.0
+    cv2.imwrite(f"{INP}/{name}", (img * mk + 255 * (1 - mk)).astype(np.uint8)); return name
 
 def load_faces():
     j = json.load(open(REF_FILE)) if os.path.exists(REF_FILE) else {}
