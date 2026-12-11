@@ -221,7 +221,8 @@ CK = "/workspace/aitk/output/mira_klein_v1"; LORAS = "/workspace/ComfyUI/models/
 PICK = [0, 3, 5, 7, 12, 15]          # benchmark shots: close / half / full mix
 
 def lora_name(step):
-    src = f"{CK}/mira_klein_v1_{int(step):09d}.safetensors" if int(step) else f"{CK}/mira_klein_v1.safetensors"
+    src = f"{CK}/mira_klein_v1_{int(step):09d}.safetensors"
+    if not os.path.exists(src): src = f"{CK}/mira_klein_v1.safetensors"   # the last step is saved without a number
     nm = f"mira_klein_s{int(step)}.safetensors"
     if not os.path.exists(f"{LORAS}/{nm}"): shutil.copy(src, f"{LORAS}/{nm}")
     return nm
