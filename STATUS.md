@@ -73,6 +73,36 @@ New plan, two stages:
    (Klein makes Mira -> Qwen Multiple-Angles rotates camera -> Klein face fix -> gates), uploads to HF.
 3. Then emotions sheet; then angle x emotion set (owner approves) -> final LoRA once.
 4. Fallback for body: Z-Image v2 photo -> Qwen rotation -> v2 face pass (no pasting between models).
+## NEXT SESSION - start here (instance was destroyed Dec 11 ~15:10 UTC; everything is on GitHub + HF)
+Owner gives: a fresh Vast GPU (ComfyUI template, 48 GB, HF_TOKEN env var) + the Civitai zip.
+1. Owner: log in to civitai.com, download "KiraNugget's Multiview Character Sheet.zip"
+   (https://civitai.com/models/2564795, needs login), keep it in Downloads.
+2. Setup (copy-paste in the Jupyter terminal, ~40 min):
+   ```bash
+   cd /workspace && git clone https://github.com/YuvSingh02/ai-influencer-studio && bash ai-influencer-studio/v5/setup_v5.sh > setup_v5.log 2>&1
+   git clone https://github.com/YuvSingh02/ai-influencer-flux && bash ai-influencer-flux/setup_klein.sh > setup_klein.log 2>&1
+   ```
+   (v5 setup = Z-Image + Mira v2 LoRA + 40 approved photos + Qwen 2511 + Multiple-Angles + face/safety gates.)
+3. Load the KiraNugget workflow: install any custom nodes it lists (ComfyUI-Manager), check its models
+   (Qwen Image Edit 2511 expected - already installed), convert to API format, wrap it as `bank.py`.
+4. Run it on 3 approved v2 photos -> owner judges the sheets. If good: all good v2 photos -> reference bank
+   (angles x emotions), owner approves, upload to HF `yuvraj1205/mira-flux-lora/bank/`.
+5. Production: Klein + bank photos as references (on white) + v4 clothes tools. Optional later: LoRA on the bank.
+
+Flow:
+```
+Mira v2 LoRA (Z-Image) / 40 approved photos
+        -> KiraNugget character sheet (Qwen edit): front, 3/4, side, back, expressions
+        -> owner approves -> REFERENCE BANK (HF)
+        -> Klein (up to 10 bank refs) + clothes (FASHN / Qwen edit) -> posts, brand catalog
+        -> later: Wan 2.2 Animate for reels
+```
+
+## Saved models / results
+- HF yuvraj1205/mira-lora: Mira v2 LoRA (the approved Mira), 40 approved photos `v2/dataset_v2`.
+- HF yuvraj1205/mira-flux-lora: Klein LoRA `klein_v1/mira_klein_v1_s2000|s3500.safetensors`, `klein_refs.json`,
+  every test sheet of Dec 11 under `bench/` (A_base, C_pose, K_*, Z_anglepipe).
+
 ## GPU instance (Vast, changes each session)
 - Jupyter terminal via cloudflare tunnel; runner `/workspace/runner.sh` runs `/workspace/cmd/*.sh` once each -> `.out`
 - Work dir `/workspace/influencer` (studio scripts + klein.py), ComfyUI API on port 18188
