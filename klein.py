@@ -175,6 +175,46 @@ def angletest(name="K_angles", emos="neutral,big smile"):
     json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
     print("RESULT %s pass %d/%d" % (name, sum(r["ok"] for r in rows), len(rows)))
 
+# ------------------------------------------------------------------ camera rotation (Qwen-Image-Edit 2511 + fal Multiple-Angles LoRA, Apache-2.0)
+# Dec 11 angle test: Klein kept almost every shot a front-facing selfie (profile, behind, low/high angle ignored), so
+# angles come from a camera-rotation model applied to a good Klein photo. LoRA prompt: "<sks> {azimuth} {elevation} {distance}".
+ANGLE_LORA = "qwen-image-edit-2511-multiple-angles-lora.safetensors"
+ROTS = [("front-left quarter view", "eye-level shot"), ("front-right quarter view", "eye-level shot"),
+        ("left side view", "eye-level shot"), ("right side view", "eye-level shot"),
+        ("back-left quarter view", "eye-level shot"), ("back view", "eye-level shot"),
+        ("front view", "low-angle shot"), ("front view", "high-angle shot"),
+        ("front-right quarter view", "low-angle shot"), ("front-left quarter view", "elevated shot")]
+
+def wf_rotate(img, view, elev, dist, prefix, w, h, seed=None, strength=0.9):
+    from inf import wf_edit
+    wf = wf_edit(f"<sks> {view} {elev} {dist}", [img], prefix, w=w, h=h, seed=seed)
+    wf["1"]["inputs"]["unet_name"] = "qwen_image_edit_2511_bf16.safetensors"
+    wf["2"]["inputs"]["lora_name"] = "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors"; wf["9"]["inputs"]["steps"] = 4
+    wf["2b"] = {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["2", 0], "lora_name": ANGLE_LORA, "strength_model": strength}}
+    wf["3"]["inputs"]["model"] = ["2b", 0]
+    return wf
+
+def rotatetest(name="K_rot", srcs="a00_0,a07_0,a10_0"):
+    """Rotate the camera around good front Klein photos (from bench/K_angles) and face-gate every result.
+    Back views have no face to check: judged by eye on the sheet."""
+    from PIL import Image
+    d = f"{B}/{name}"; os.makedirs(d, exist_ok=True); rows, files, labels = [], [], []
+    dist = {"a00": "close-up", "a07": "medium shot", "a10": "wide shot"}
+    for s in srcs.split(","):
+        src = f"{B}/K_angles/{s}.png"; nm = f"rot_src_{s}.png"; shutil.copy(src, f"{INP}/{nm}")
+        w, h = Image.open(src).size; files.append(src); labels.append(f"{s} source")
+        for j, (view, elev) in enumerate(ROTS):
+            dst = f"{d}/{s}_r{j:02d}.png"
+            shutil.copy(post(wf_rotate(nm, view, elev, dist.get(s[:3], "medium shot"), f"infl/rot/{s}_{j}", w, h, seed=500 + j))[0], dst)
+            sf = qc.safety(dst)
+            if not sf["ok"]: os.remove(dst); print("  SAFETY reject", dst); continue
+            r = qc.check(dst); rows.append(dict(src=s, view=view, elev=elev, id=r["id"], ok=r["ok"], reason=r["reason"]))
+            files.append(dst); labels.append("%s %s %s %s" % (s[:3], view.replace(" view", "")[:14], elev.split("-")[0][:5], "%.2f" % r["id"] if r["id"] else "noface"))
+            print("  %s %-24s %-15s id %s %s" % (s, view, elev, r["id"], r["reason"]), flush=True)
+    json.dump(rows, open(f"{d}/metrics.json", "w"), indent=1); sheet(files, f"{d}/sheet.jpg", cols=6, w=220, labels=labels)
+    face = [r for r in rows if r["id"] is not None]
+    print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -201,4 +241,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "angles": angletest, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
