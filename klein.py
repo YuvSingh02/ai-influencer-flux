@@ -216,6 +216,44 @@ def rotatetest(name="K_rot", srcs="a00_0,a07_0,a10_0"):
     face = [r for r in rows if r["id"] is not None]
     print("RESULT %s face found %d/%d, pass %d/%d" % (name, len(face), len(rows), sum(r["ok"] for r in face), len(face)))
 
+# ------------------------------------------------------------------ Mira Klein LoRA: pick checkpoint, compare with Z-Image v2
+CK = "/workspace/aitk/output/mira_klein_v1"; LORAS = "/workspace/ComfyUI/models/loras"
+PICK = [0, 3, 5, 7, 12, 15]          # benchmark shots: close / half / full mix
+
+def lora_name(step):
+    src = f"{CK}/mira_klein_v1_{int(step):09d}.safetensors" if int(step) else f"{CK}/mira_klein_v1.safetensors"
+    nm = f"mira_klein_s{int(step)}.safetensors"
+    if not os.path.exists(f"{LORAS}/{nm}"): shutil.copy(src, f"{LORAS}/{nm}")
+    return nm
+
+def lorapick(steps="1250,1500,1750,2000", strength=1.0):
+    """Face-gate each checkpoint on 6 benchmark shots (Klein distilled + LoRA, no refs). Owner's eye decides ties."""
+    res = {}; d = f"{B}/K_pick"; os.makedirs(d, exist_ok=True); files, labels = [], []
+    for s in steps.split(","):
+        nm = lora_name(s); ids = []
+        for i in PICK:
+            sh, emo, o, pl, li, fr = bench.SHOTS[i]; w, h = bench.SIZE[fr]; dst = f"{d}/s{s}_{i:02d}.png"
+            pr = f"{m.TRIGGER}, " + prompt(sh, emo, o + bench.CLOTHED, pl, li).replace(ID + ". ", "")
+            if not make(pr, f"infl/kpick/{s}_{i}", dst, w, h, 9000 + i, [], loras=[(nm, float(strength))]): continue
+            r = qc.check(dst); ids.append(r["id"] or 0); files.append(dst); labels.append("s%s %02d %.2f" % (s, i, r["id"] or 0))
+        res[s] = round(float(np.mean(ids)), 3); print("PICK", s, res[s], flush=True)
+    sheet(files, f"{d}/sheet.jpg", cols=6, w=200, labels=labels)
+    json.dump(res, open(f"{d}/scores.json", "w"), indent=1); print("BEST", max(res, key=res.get), res)
+
+def compare(step, strength=1.0):
+    """Side by side for the owner: real v2 photo | Z-Image v2 (A_base) | Klein+LoRA | Klein+LoRA+face refs, same shots."""
+    nm = lora_name(step); rf = load_faces(); d = f"{B}/K_compare_s{step}"; os.makedirs(d, exist_ok=True)
+    base = sorted(glob.glob(W + "/base/*.png")); files, labels = [], []
+    for n, i in enumerate([0, 2, 3, 5, 7, 9, 12, 15]):
+        sh, emo, o, pl, li, fr = bench.SHOTS[i]; w, h = bench.SIZE[fr]
+        files += [base[n * 4], f"{B}/A_base/{i:02d}.png"]; labels += ["REAL v2", "Z-Image %02d" % i]
+        for tag, refs_ in (("lora", []), ("lora+refs", rf)):
+            dst = f"{d}/{tag}_{i:02d}.png"
+            pr = (f"{m.TRIGGER}, " + prompt(sh, emo, o + bench.CLOTHED, pl, li).replace(ID + ". ", "")) if not refs_ else f"{m.TRIGGER}, " + prompt(sh, emo, o + bench.CLOTHED, pl, li)
+            if make(pr, f"infl/kcmp/{tag}_{i}", dst, w, h, 9000 + i, refs_, loras=[(nm, float(strength))]):
+                r = qc.check(dst); files.append(dst); labels.append("%s %.2f" % (tag, r["id"] or 0))
+    sheet(files, f"{d}/sheet.jpg", cols=4, w=240, labels=labels); print("COMPARE", d + "/sheet.jpg")
+
 def report():
     meta = json.load(open(DK + "/meta.json")); ks = sorted(meta)
     for a in range(len(ANGLES)):
@@ -242,4 +280,4 @@ def select(drop=""):
     print("TRAIN", len(keep))
 
 if __name__ == "__main__":
-    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
+    {"refs": refs, "bench": run_bench, "angles": angletest, "rotate": rotatetest, "lorapick": lorapick, "compare": compare, "dataset": dataset, "report": report, "select": select}[_args[0]](*_args[1:])
