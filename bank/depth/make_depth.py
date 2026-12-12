@@ -29,12 +29,17 @@ def limb(a, b, ra, rb, n=12):
         t = i / n
         ball([a[k] + (b[k] - a[k]) * t for k in range(3)], ra + (rb - ra) * t)
 
-ball((0, 0.005, 1.555), 0.15)                                   # head
+ball((0, 0.005, 1.555), 0.15, "ELLIPSOID", (0.85, 0.95, 1.1))  # head
 ball((0, 0.02, 1.57), 0.16, "ELLIPSOID", (0.75, 0.75, 0.75))     # hair volume (bob)
 limb((0, 0, 1.40), (0, 0, 1.47), 0.075, 0.07)                   # neck
-ball((0, 0, 1.25), 0.25, "ELLIPSOID", (0.78, 0.45, 0.62))        # chest
-ball((0, 0, 1.06), 0.22, "ELLIPSOID", (0.68, 0.42, 0.45))        # waist
-ball((0, 0, 0.92), 0.25, "ELLIPSOID", (0.85, 0.50, 0.45))        # hips
+# torso: smooth chain hips -> waist -> chest (z, half-width x, half-depth y)
+TORSO = [(0.86, 0.17, 0.11), (0.94, 0.18, 0.115), (1.02, 0.15, 0.10), (1.08, 0.135, 0.095), (1.15, 0.145, 0.10),
+         (1.22, 0.16, 0.11), (1.29, 0.165, 0.105), (1.35, 0.16, 0.09)]
+for i in range(len(TORSO) - 1):
+    (z0, x0, y0), (z1, x1, y1) = TORSO[i], TORSO[i + 1]
+    for t in (0, 0.33, 0.66):
+        z, xw, yd = z0 + (z1 - z0) * t, x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
+        ball((0, 0, z), yd * 1.6, "ELLIPSOID", (xw / yd, 1.0, 0.6))
 for s in (1, -1):
     x = 0.1 * s
     ball((0.15 * s, 0, 1.37), 0.09)                              # shoulder
@@ -50,10 +55,10 @@ bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 0, 0))
 
 # ---------------------------------------------------------------- cameras: name -> (azimuth deg from front, height m, look-at z, distance m, lens mm)
 CAMS = {
-    "q_low_R":  (45, 0.25, 1.00, 2.05, 28),
-    "q_low_L":  (-45, 0.25, 1.00, 2.05, 28),
-    "q_high_R": (45, 2.70, 0.70, 1.85, 28),
-    "q_high_L": (-45, 2.70, 0.70, 1.85, 28),
+    "q_low_R":  (45, 0.25, 1.00, 2.05, 40),
+    "q_low_L":  (-45, 0.25, 1.00, 2.05, 40),
+    "q_high_R": (45, 2.70, 0.70, 1.85, 40),
+    "q_high_L": (-45, 2.70, 0.70, 1.85, 40),
 }
 
 # ---------------------------------------------------------------- render: Cycles Z pass -> map range -> PNG
@@ -73,8 +78,8 @@ for name, (az, hgt, look_z, dist, lens) in CAMS.items():
     d = Vector((0, 0, look_z)) - cam.location
     cam.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
     cam_data.lens = lens; cam_data.sensor_width = 36
-    near = (cam.location - Vector((0, 0, 0.85))).length - 0.45
-    mr.inputs["From Min"].default_value = near; mr.inputs["From Max"].default_value = near + 1.6
+    near = (cam.location - Vector((0, 0, 0.85))).length - 0.7
+    mr.inputs["From Min"].default_value = near; mr.inputs["From Max"].default_value = near + 2.2
     sc.render.filepath = f"{OUT}/{name}.png"
     bpy.ops.render.render(write_still=True)
     print("DEPTH", name, round(near, 2))
