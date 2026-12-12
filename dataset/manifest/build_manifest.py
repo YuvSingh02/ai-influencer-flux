@@ -86,6 +86,37 @@ for k,(run,guide,dn,cap,note) in new.items():
       origin_hf=f'yuvraj1205/mira-flux-lora:dataset/{run}_2026-12-13/{k}.png', face_sface=None, caption='zmira, '+cap, seed=int(k[-4:]),
       settings={'recipe':Z,'mode':'img2img Bank12 guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap21.json / pilot.json on HF'},
       caption_check='written by eye from 1024px view', note=note))
+
+W2='seamless white studio background, soft diffused lighting.'
+LG='seamless light grey studio background, soft diffused lighting.'
+gap3={
+'A02_2304':('05_s1051 mirrored',0.88,'full-body photo, side profile, looking forward, eye-level, neutral expression, standing with arms at her sides, wearing a fitted white T-shirt, grey leggings and white sneakers, '+W2,'guide top colour copied; 0.88 freed leggings colour'),
+'A03_2301':('05_s1051 crop top 0.62',0.80,'thigh-up photo, side profile, looking forward, eye-level, neutral expression, standing, wearing a fitted white T-shirt and black leggings, '+W2,'guide top copied'),
+'A04_2305':('06_s1060',0.88,'full-body photo, back view, head facing away, eye-level, standing, wearing a fitted white T-shirt, charcoal leggings and white sneakers, '+W2,'0.88 freed leggings; top still guide white'),
+'A06_2304':('04_s1041',0.88,'full-body photo, three-quarter view, looking at the camera, eye-level, neutral expression, standing, wearing a fitted beige T-shirt, black jeans and white sneakers, '+LG,'0.88: outfit fully as prompted'),
+'A07_2305':('04_s1041 mirrored',0.88,'full-body photo, three-quarter view, looking at the camera, eye-level, neutral expression, standing, wearing a fitted white T-shirt, grey leggings and white sneakers, '+W2,'mirrored guide gives opposite three-quarter'),
+'A08_2304':(None,1.0,'full-body photo, facing the camera, looking up at the camera, high angle, neutral expression, standing, wearing a fitted dusty pink T-shirt, blue jeans and white sneakers, '+W2,'requested three-quarter; came out front high angle'),
+'E01_2305':(None,1.0,'close-up photo, facing the camera, looking at the camera, eye-level, angry expression, head and shoulders, wearing a fitted black T-shirt, '+G,''),
+'E02_2302':(None,1.0,'waist-up photo, facing the camera, looking at the camera, eye-level, angry expression, arms crossed, wearing a fitted olive T-shirt, '+W2,'requested three-quarter; came out front'),
+'E03_2303':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, angry expression, standing with arms crossed, wearing a fitted grey T-shirt, navy leggings and white sneakers, '+W2,''),
+'E04_2303':(None,1.0,'close-up photo, facing the camera, looking at the camera, eye-level, sad expression with teary eyes, head and shoulders, wearing a fitted grey T-shirt, '+W2,''),
+'E05_2301':(None,1.0,'waist-up photo, facing the camera, looking down, eye-level, sad expression, standing, wearing a fitted beige T-shirt, '+G,'requested three-quarter; came out front'),
+'E06_2304':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, sad expression, sitting on the floor hugging her knees, wearing a fitted navy T-shirt, black leggings and white sneakers, '+W2,''),
+'E07_2303':(None,1.0,'waist-up photo, facing the camera, looking at the camera, eye-level, surprised expression, both hands on her cheeks, wearing a fitted white athletic tank top, '+G,''),
+'E08_2303':(None,1.0,'close-up photo, three-quarter view, looking toward the camera, eye-level, laughing, head and shoulders, wearing a fitted dusty pink T-shirt, '+W2,''),
+'E09_2304':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, happy smile, walking toward the camera, wearing an olive athletic tank top, black leggings and white sneakers, '+G,''),
+'E10_2303':(None,1.0,'waist-up photo, facing the camera, looking at the camera, eye-level, surprised expression, standing, wearing a fitted black T-shirt and blue jeans, '+W2,'requested thigh-up; framed waist-up'),
+'P01_2303':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, soft smile, sitting on a white stool with hands clasped, wearing a fitted grey T-shirt, black jeans and white sneakers, '+G,''),
+'P03_2301':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, soft smile, kneeling and sitting back on her heels, wearing a fitted white T-shirt and grey leggings, '+G,''),
+'P04_2304':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, neutral expression, standing with hands in her pockets, wearing a fitted olive T-shirt, blue jeans and white sneakers, '+W2,''),
+'P05_2301':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, neutral expression, stretching both arms overhead, wearing a charcoal athletic tank top, black leggings and white sneakers, '+G,'requested three-quarter; came out front'),
+'P06_2305':(None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, soft smile, sitting cross-legged on the floor, wearing a fitted beige T-shirt, navy leggings and white sneakers, '+W2,'requested legs to one side; came out cross-legged'),
+}
+for k,(guide,dn,cap,note) in gap3.items():
+    M.append(dict(id=k, status='keep', group='gap3', source=f'gap3/{k}.png',
+      origin_hf=f'yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/{k}.png', face_sface=None, caption='zmira, '+cap, seed=int(k[-4:]),
+      settings={'recipe':Z,'mode':'img2img Bank12 guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap3.json on HF'},
+      caption_check='written by eye from 1024px view', note=note))
 json.dump(M,open('/home/claude/work/manifest.json','w'),indent=1)
 print(len(M))
 for m in M[:3]+M[40:46]+M[48:50]: print(m['caption'])
