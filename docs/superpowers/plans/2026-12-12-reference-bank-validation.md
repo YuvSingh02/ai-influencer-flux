@@ -32,8 +32,8 @@ rtmlib (Wholebody), NudeNet, huggingface_hub, Pillow.
 
 ## Review Focus
 1. A template whose node ids or input names differ from what the code expects -> the run must fail loudly at gate 0c with the missing id/input named, never silently run with defaults. (Task 3 test `test_set_inputs_unknown_node_raises`.)
-2. A face not detected (no face / tiny face) on a face-checkable image -> counted as a face-check fail with reason "no face", not skipped. (Task 4 test `test_face_none_counts_as_fail`.)
-3. Body keypoints missing (feet out of frame, sitting) -> that ratio is reported "not measurable", and an image whose required ratio cannot be measured fails the body check rather than passing. (Task 4 test `test_required_ratio_missing_fails`.)
+2. A face not detected (no face / tiny face) on a face-checkable image -> counted as a face-check fail with reason "no face", not skipped. (Task 2 test `test_face_none_counts_as_fail`.)
+3. Body keypoints missing (feet out of frame, sitting) -> that ratio is reported "not measurable", and an image whose required ratio cannot be measured fails the body check rather than passing. (Task 2 test `test_required_ratio_missing_fails`.)
 4. Cost cap reached in the middle of a stage -> runner stops before submitting the next job and still writes the manifest. (Task 5 test `test_runner_stops_at_cap_and_writes_manifest`.)
 5. Re-running the session after a crash -> images already finished (file + manifest entry present) are not regenerated, so spend is not doubled. (Task 5 test `test_resume_skips_done_images`.)
 
