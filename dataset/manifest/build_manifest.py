@@ -1,0 +1,91 @@
+import csv, json, re
+rows=[x for x in csv.DictReader(open('/home/claude/ai-influencer-flux/dataset/candidates_2026-12-12/selection.csv')) if x['status']=='keep']
+SHOT={'waist-up photo':'waist-up photo','thigh-up photo':'thigh-up photo','close-up photo':'close-up photo','full-body photo':'full-body photo'}
+def conv(c):
+    p=[s.strip() for s in c.split(',')][1:]
+    q=[]
+    for s in p:
+        if q and q[-1].startswith('wearing') and not s.startswith(('in ','on ','at ','by ','plain')): q[-1]+=', '+s
+        else: q.append(s)
+    p=q
+    p=[s for s in p if s!='head to feet']
+    shot=p.pop(0)
+    orient='facing the camera'; head=None; cam='eye-level'; expr=None; pose=[]; wear=None; bg=None
+    for s in p:
+        if s in('facing the camera',): orient='facing the camera'
+        elif s=='three-quarter view': orient='three-quarter view'
+        elif s=='three-quarter view from behind': orient='back three-quarter view'
+        elif s=='side profile view': orient='side profile'
+        elif s=='seen from behind': orient='back view'
+        elif 'camera angle' in s: cam=s.replace(' camera angle',' angle')
+        elif s.endswith('expression') or s in('happy',):
+            if s=='happy': continue
+            expr=s.replace(' expression','').replace('big laugh','laughing')
+            if expr in('neutral','sad','surprised','angry'): expr+=' expression'
+        elif s.startswith('wearing'): wear=s
+        elif s.startswith(('in ','on ','at ','by ','plain')): bg=s
+        else: pose.append(s)
+    ps=' '.join(pose)
+    if 'looking back over her shoulder' in ps: head='looking back over her shoulder'; pose=[x for x in pose if 'shoulder' not in x]
+    elif orient=='back view': head='head facing away'; expr=None
+    elif orient=='side profile': head='looking forward'
+    elif 'mirror selfie' in ps: head='looking at the phone in the mirror'
+    elif orient=='three-quarter view' and 'selfie' not in ps: head='looking toward the camera'
+    else: head='looking at the camera'
+    if 'from above' in ps: cam='high angle'
+    pose=', '.join(pose) or 'standing'
+    if bg.startswith('plain'):
+        bg=bg.replace('plain ','seamless ')+' background'; light='soft diffused studio lighting'
+    else:
+        light={'night':'evening city lighting','dusk':'dusk ambient lighting'}
+        light=next((v for k,v in light.items() if k in bg),'natural ambient lighting')
+        bg=re.sub(r'^(in|on|at|by) (an? |the )?','',bg)+' background'
+    wear=wear.replace('t-shirt','T-shirt')
+    out=['zmira',shot,orient,head,cam]+([expr] if expr else [])+[pose,wear,bg,light]
+    return ', '.join(out)+'.'
+M=[]
+for r in rows:
+    src=r['source']; g=r['group']
+    M.append(dict(id=r['image'].rsplit('.',1)[0], status='keep', group=g, source=src,
+      origin_hf={'v2':'yuvraj1205/mira-lora:v2/dataset_v2','v3':'yuvraj1205/mira-lora:v3/dataset_v3','bank12':'yuvraj1205/mira-flux-lora:bank/mira/validation'}[src.split('/')[0]]+'/'+src.split('/')[1],
+      face_sface=float(r['face']) if r['face'] not in('','None') else None, caption=conv(r['caption']), caption_old=r['caption'],
+      seed=None, settings={'v2':'approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)','v3':'v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)','bank12':'Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)'}[src.split('/')[0]],
+      caption_check='auto-converted from eye-checked labels; lighting/background inferred from setting' if src.startswith(('v2','v3')) else 'auto-converted from eye-checked labels'))
+    if src.startswith('bank12'): M[-1]['seed']=int(src.split('_s')[1][:4])
+Z='Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5'
+W='seamless white studio background, soft diffused lighting.'
+G='seamless grey studio background, soft diffused lighting.'
+new={
+'P1_side_2102':('gap_pilot','05_s1051',0.8,'full-body photo, side profile facing frame right, looking forward, eye-level, neutral expression, standing with arms at her sides, wearing a fitted white T-shirt, slate-blue leggings and white sneakers, '+W,'guide outfit copied; SFace unreliable on profile'),
+'P3_low_2104':('gap_pilot','07_s1070',0.8,'full-body photo, facing the camera, looking at the camera, low angle, neutral expression, standing with feet apart, wearing a fitted white T-shirt, teal-blue trousers and cream sneakers, '+W,''),
+'P4_high_2101':('gap_pilot','08_s1080',0.8,'full-body photo, facing the camera, looking up at the camera, high angle, neutral expression, standing, wearing a fitted white T-shirt, navy leggings and white sneakers, '+W,''),
+'P5_angry_2102':('gap_pilot',None,1.0,'waist-up photo, facing the camera, looking at the camera, eye-level, angry expression, arms crossed, wearing a fitted beige T-shirt and black jeans, '+W,'HOLD: owner full-res review pending'),
+'P6_walk_2104':('gap_pilot',None,1.0,'full-body photo, three-quarter view, looking ahead, eye-level, soft smile, walking mid-stride barefoot, wearing a charcoal athletic tank top and black leggings, '+W,'barefoot'),
+'G01_2204':('gap21',None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, neutral expression, standing relaxed, wearing a fitted black T-shirt, grey leggings and white sneakers, '+W,'requested walking; came out standing'),
+'G03_2201':('gap21',None,1.0,'full-body photo, three-quarter view facing frame left, looking forward, eye-level, neutral expression, walking mid-stride, wearing a fitted white T-shirt, black leggings and white sneakers, '+G,'requested side profile; came out three-quarter'),
+'G04_2203':('gap21','07_s1070',0.8,'full-body photo, facing the camera, looking at the camera, low angle, neutral expression, standing with feet apart, wearing a fitted white T-shirt, blue jeans and white sneakers, '+W,'guide outfit copied'),
+'G05_2202':('gap21',None,1.0,'full-body photo, back three-quarter view, looking back over her shoulder, eye-level, soft smile, standing, wearing a fitted navy T-shirt, black leggings and white sneakers, '+W,''),
+'G06_2201':('gap21',None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, happy smile, sitting cross-legged on a white studio block, wearing a fitted olive T-shirt, blue jeans and white sneakers, '+W,'requested three-quarter; came out front'),
+'G07_2201':('gap21',None,1.0,'full-body photo, three-quarter view, looking toward the camera, eye-level, neutral expression, sitting on a white chair, wearing a fitted grey T-shirt, black leggings and white sneakers, '+G,'requested right profile; came out three-quarter'),
+'G08_2204':('gap21',None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, laughing, sitting cross-legged on the floor, wearing a black tank top, grey leggings and white sneakers, '+W,''),
+'G09_2201':('gap21',None,1.0,'full-body photo, back view, head facing away, eye-level, standing, wearing a fitted dark grey T-shirt, blue jeans and white sneakers, '+W,'no face; 4 seeds near-identical'),
+'G10_2204':('gap21',None,1.0,'full-body photo, back three-quarter view, looking back over her shoulder, eye-level, neutral expression, standing, wearing a fitted beige T-shirt, black leggings and white sneakers, '+G,''),
+'G14_2201':('gap21','08_s1080',0.8,'full-body photo, facing the camera, looking down, high angle, neutral expression, standing, wearing a fitted white T-shirt, blue jeans and white sneakers, '+W,'requested three-quarter + looking up; came out front, eyes down'),
+'G15_2204':('gap21','05_s1051',0.8,'full-body photo, side profile facing frame left, looking forward, eye-level, neutral expression, standing with arms at her sides, wearing a fitted white T-shirt, blue jeans and white sneakers, '+W,'requested arms crossed; arms down. SFace unreliable on profile'),
+'G16_2203':('gap21',None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, slightly sad expression, standing with arms at her sides, wearing a fitted grey T-shirt, navy leggings and white sneakers, '+W,'sad weak; requested three-quarter, came out front'),
+'G17_2204':('gap21',None,1.0,'full-body photo, facing the camera, looking at the camera, eye-level, surprised expression, standing with arms at her sides, wearing a fitted pink T-shirt, blue jeans and white sneakers, '+G,''),
+'G20_2201':('gap21',None,1.0,'thigh-up photo, three-quarter view, looking at the camera, eye-level, laughing, standing, wearing a fitted white athletic tank top and black leggings, '+W,''),
+'G21_2204':('gap21',None,1.0,'thigh-up photo, side profile facing frame left, looking toward the camera, eye-level, neutral expression, standing, wearing a fitted black T-shirt and blue jeans, '+G,'head turned toward camera, not pure profile'),
+'G23_2204':('gap21','07_s1070 crop top 0.62',0.8,'thigh-up photo, facing the camera, looking at the camera, low angle, neutral expression, standing, wearing a fitted white T-shirt and blue jeans, seamless light grey studio background, soft diffused lighting.','same guide/outfit as G04 -> same group'),
+'G25_2201':('gap21',None,1.0,'waist-up photo, three-quarter view, looking at the camera, eye-level, neutral expression, standing, wearing a fitted navy T-shirt, '+G,'requested sad, eyes down; came out neutral'),
+'G26_2202':('gap21','05_s1051 crop top 0.30',0.8,'close-up photo, side profile facing frame left, looking forward, eye-level, neutral expression, head and shoulders, wearing a fitted white T-shirt, '+W,''),
+'G27_2203':('gap21',None,1.0,'close-up photo, facing the camera, looking at the camera, eye-level, surprised expression, head and shoulders, wearing a fitted black T-shirt, '+W,'requested three-quarter; came out front'),
+}
+for k,(run,guide,dn,cap,note) in new.items():
+    M.append(dict(id=k, status='hold' if k.startswith('P5') else 'keep', group=run, source=f'{run}/{k}.png',
+      origin_hf=f'yuvraj1205/mira-flux-lora:dataset/{run}_2026-12-13/{k}.png', face_sface=None, caption='zmira, '+cap, seed=int(k[-4:]),
+      settings={'recipe':Z,'mode':'img2img Bank12 guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap21.json / pilot.json on HF'},
+      caption_check='written by eye from 1024px view', note=note))
+json.dump(M,open('/home/claude/work/manifest.json','w'),indent=1)
+print(len(M))
+for m in M[:3]+M[40:46]+M[48:50]: print(m['caption'])
