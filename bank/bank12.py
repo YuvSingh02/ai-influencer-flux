@@ -43,6 +43,45 @@ SEEDS = {i: (1000 + 10 * i, 1001 + 10 * i) for i in SHOTS}
 SIZE = {"full": (896, 1344), "close": (1024, 1280)}
 FACE_CHECKED = {1, 2, 3, 4, 7, 8, 9, 10, 11, 12}
 
+# ------------------------------------------------------------------ body consistency (design section 6: per-view ratios)
+VIEW_RATIOS = {1: ("shoulder_hip", "leg_torso", "shoulder_height"), 2: ("shoulder_hip",), 4: ("leg_torso",), 5: ("leg_torso",),
+               6: ("shoulder_hip",), 7: (), 8: ()}          # 7, 8: owner's eye, flagged beyond +-25%
+_R = {}
+def _ratios(path):
+    import cv2, numpy as np
+    if "rtm" not in _R:
+        from rtmlib import Wholebody
+        _R["rtm"] = Wholebody(mode="balanced", backend="onnxruntime", device="cuda")
+    kp, sc = _R["rtm"](cv2.imread(path))
+    if len(kp) == 0: return {}
+    i = int(np.argmax([s[:17].mean() for s in sc])); k, s = kp[i][:17], sc[i][:17]
+    ok = lambda *j: all(s[x] > 0.5 for x in j)
+    d = lambda a, b: float(np.linalg.norm(a - b)); r = {}
+    if ok(5, 6, 11, 12): r["shoulder_hip"] = d(k[5], k[6]) / max(d(k[11], k[12]), 1e-6)
+    if ok(5, 6, 11, 12, 15, 16):
+        torso = d((k[5] + k[6]) / 2, (k[11] + k[12]) / 2)
+        r["leg_torso"] = (d(k[11], k[15]) + d(k[12], k[16])) / 2 / max(torso, 1e-6)
+    if ok(0, 5, 6, 15, 16): r["shoulder_height"] = d(k[5], k[6]) / max(d(k[0], (k[15] + k[16]) / 2), 1e-6)
+    return r
+
+def body_ref():
+    """Median ratios over the approved v2 photos where the whole body is visible."""
+    import numpy as np
+    if "ref" not in _R:
+        rs = [x for x in (_ratios(p) for p in sorted(glob.glob(m.W + "/base/*.png"))) if "leg_torso" in x]
+        _R["ref"] = {k: float(np.median([x[k] for x in rs if k in x])) for k in ("shoulder_hip", "leg_torso", "shoulder_height")}
+        _R["ref_n"] = len(rs)
+    return _R["ref"]
+
+def body_score(i, path):
+    if i not in VIEW_RATIOS: return None
+    r, ref = _ratios(path), body_ref()
+    dev = {k: round(r[k] / ref[k] - 1, 3) for k in ("shoulder_hip", "leg_torso", "shoulder_height") if k in r and ref.get(k)}
+    need = VIEW_RATIOS[i]
+    ok = all(k in dev and abs(dev[k]) <= 0.10 for k in need) if need else None
+    flag = any(abs(v) > 0.25 for v in dev.values())
+    return dict(dev=dev, ok=ok, flag=flag, missing=[k for k in need if k not in dev])
+
 def master_prompt(shot):
     # no body words: the v2 LoRA alone defines her body (Dec 11: body words changed her figure)
     return f"{m.TRIGGER}, {m.AGE}, {m.SIGN}, {shot}, a relaxed neutral expression, wearing {OUTFIT}, {WHITE}"
@@ -107,10 +146,10 @@ def run():
         res = []
         for seed in SEEDS[i]:
             dst, pr = make(i, seed, best)
-            sf = qc.safety(dst); r = qc.check(dst)
+            sf = qc.safety(dst); r = qc.check(dst); b = body_score(i, dst)
             rec = dict(seed=seed, file=os.path.basename(dst), prompt=pr if isinstance(pr, str) else str(SHOTS[i][2]),
-                       face=r["id"], face_ok=r["ok"] if i in FACE_CHECKED else None, reason=r["reason"], safe=sf["ok"])
-            res.append(rec); print(i, seed, r["id"], r["reason"], "safe" if sf["ok"] else "UNSAFE", flush=True)
+                       face=r["id"], face_ok=r["ok"] if i in FACE_CHECKED else None, reason=r["reason"], safe=sf["ok"], body=b)
+            res.append(rec); print(i, seed, r["id"], r["reason"], "safe" if sf["ok"] else "UNSAFE", b, flush=True)
         ok = [x for x in res if x["safe"]] or res
         pick = max(ok, key=lambda x: x["face"] or -1)
         best[i] = f"{OUT}/{pick['file']}"
@@ -118,7 +157,10 @@ def run():
         json.dump(log, open(log_p, "w"), indent=1)
     face = [log["shots"][str(i)] for i in FACE_CHECKED]
     n = sum(1 for s in face if next(x for x in s["seeds"] if x["file"] == s["best"])["face_ok"])
-    log["face_pass"] = f"{n}/10 (rule: >= 8/10)"; json.dump(log, open(log_p, "w"), indent=1); print("FACE PASS", log["face_pass"])
+    log["face_pass"] = f"{n}/10 (rule: >= 8/10)"
+    bo = {i: next(x for x in log["shots"][str(i)]["seeds"] if x["file"] == log["shots"][str(i)]["best"])["body"] for i in VIEW_RATIOS}
+    log["body"] = {str(i): (v or {}).get("ok") for i, v in bo.items()}; log["body_ref"] = dict(_R.get("ref", {}), n_photos=_R.get("ref_n"))
+    print("BODY", log["body"]); json.dump(log, open(log_p, "w"), indent=1); print("FACE PASS", log["face_pass"])
 
 def make_sheet():
     log = json.load(open(f"{OUT}/run.json")); files, labels = [], []
@@ -126,7 +168,9 @@ def make_sheet():
         s = log["shots"][str(i)]
         for x in s["seeds"]:
             files.append(f"{OUT}/{x['file']}")
-            labels.append("#%d %s %s %s%s" % (i, s["arg"][:14], x["seed"], "%.2f" % x["face"] if x["face"] else "-", " *" if x["file"] == s["best"] else ""))
+            b = x.get("body") or {}
+            bt = "" if not b else (" body OK" if b.get("ok") else " body --" if b.get("ok") is False else " body eye") + ("!" if b.get("flag") else "")
+            labels.append("#%d %s s%s face %s%s%s" % (i, s["arg"][:10], x["seed"], "%.2f" % x["face"] if x["face"] else "-", bt, " *" if x["file"] == s["best"] else ""))
     sheet(files, f"{OUT}/sheet.jpg", cols=6, w=260, labels=labels); print("SHEET", f"{OUT}/sheet.jpg")
 
 def upload():
