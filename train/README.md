@@ -25,17 +25,40 @@ It is identical to the approved v2 run (`ai-influencer-studio/v2/train_photo_v2.
 
 **Steps:** v2's best checkpoint was step 2500 out of 3500, which is about 62 passes over 40 images. 3500 steps over 85 images is about 41 passes. Every 250-step checkpoint is kept and the step is chosen by measurement. Extending the run beyond 3500 steps would be a separate decision.
 
-## Checkpoint selection (after training)
+## Checkpoint benchmark: `bench_v4.py` (on HF at `bench/v4/bench_v4.py`)
 
-**Prompts:** the 12 validation captions (`split == val` in the manifest), run on every checkpoint from 1500 to 3500 with 4 fixed seeds each. Inference uses the v2 recipe: Realstagram 0.4, 8 steps, cfg 1, face pass 0.5.
+**Fixed for every model:** the same prompts and seeds (7001–7003) and the same recipe: LoRA at 1.0 + Realstagram 0.4, 8 steps, cfg 1.
+
+**24 prompts:**
+- The 10 held-out validation captions.
+- 2 prompt-only categories that have no independent validation image: `cat_low` (three-quarter low angle) and `cat_angry`.
+- 12 unseen prompts with outfits, backgrounds, angles and emotions that are not in the dataset: red knit sweater in a park, denim jacket on a sidewalk, side profile at a cafe, trench coat on a rooftop at a low angle, summer dress on steps at a high angle, angry in an office, teary sad by a window, surprised at a station, back view in a gym, high angle in a kitchen, side-profile walk at night, three-quarter close-up at a beach sunset.
+
+**Each image is scored twice:**
+- **RAW:** no face fix. This is the LoRA's own result.
+- **FIXED:** the same image after the v2 face pass at 0.5, so the face fix cannot hide a weakness.
 
 **Metrics:**
-1. **Identity:** SFace mean against the 40 v2 anchors, with the ≥ 0.47 dataset gate, on face-visible views.
-2. **Category hit-rate, judged by eye:** does the image show the requested angle, expression and framing?
-3. **Anatomy and hands defect count.**
-4. **The same 12 prompts on the current v2 LoRA, as the baseline.**
+- SFace mean and the share ≥ 0.45 against the 40 v2 anchors (raw and fixed), plus face-detection rate and NudeNet safety.
+- A by-eye hit-rate for angle, expression and framing, plus hand and anatomy defects, judged from the raw and fixed contact sheets.
 
-**Accept** only if v4 beats v2 on hit-rate and holds identity (SFace ≥ the v2 baseline − 0.01, and passes review by eye).
+**Models:** v2 (the baseline, run first) and v4 at steps 1500, 2000, 2500, 3000 and 3500.
+
+**Acceptance:**
+- v4 beats v2 on the by-eye hit-rate;
+- v4's raw SFace is at least v2's raw SFace − 0.01;
+- no new anatomy or safety failures.
+
+**Results:** `bench/v4/<model>/` on HF (images, results.json, summary.json, sheets). The summary table goes in `docs/runs/`.
+
+## Prerequisites (approval needed: these are downloads, the same artefacts the approved v2 run used)
+
+The instance has ComfyUI weights only. It does **not** have:
+- ai-toolkit (code, `git clone ostris/ai-toolkit`);
+- the diffusers-format base `Tongyi-MAI/Z-Image-Turbo`;
+- the ostris adapter `zimage_turbo_training_adapter_v2`.
+
+The v2 config needs all three. No new model types are involved.
 
 ## Run (after approval)
 
