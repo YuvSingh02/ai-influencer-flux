@@ -52,6 +52,7 @@ for s in (1, -1):
 
 # ---------------------------------------------------------------- floor
 bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 0, 0))
+world = bpy.data.worlds.new("w"); world.color = (0.85, 0.85, 0.86); sc.world = world
 
 # ---------------------------------------------------------------- cameras: name -> (azimuth deg from front, height m, look-at z, distance m, lens mm)
 CAMS = {
@@ -81,6 +82,14 @@ for name, (az, hgt, look_z, dist, lens) in CAMS.items():
     near = (cam.location - Vector((0, 0, 0.85))).length - 0.7
     mr.inputs["From Min"].default_value = near; mr.inputs["From Max"].default_value = near + 2.2
     sc.render.filepath = f"{OUT}/{name}.png"
+    sc.render.engine = "CYCLES"; sc.use_nodes = True; sc.view_settings.view_transform = "Raw"; sc.render.image_settings.color_mode = "BW"
+    bpy.ops.render.render(write_still=True)
+    # shaded grey mannequin in a white studio (layout guide for img2img, same camera)
+    sc.render.engine = "BLENDER_WORKBENCH"; sc.use_nodes = False; sc.view_settings.view_transform = "Standard"
+    sc.render.image_settings.color_mode = "RGB"; sc.display.shading.light = "STUDIO"
+    sc.display.shading.color_type = "SINGLE"; sc.display.shading.single_color = (0.62, 0.62, 0.64)
+    sc.display.shading.show_shadows = True; sc.display.shading.show_cavity = True
+    sc.render.filepath = f"{OUT}/{name}_shade.png"
     bpy.ops.render.render(write_still=True)
     print("DEPTH", name, round(near, 2))
 print("DEPTH DONE")
