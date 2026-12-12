@@ -1,0 +1,74 @@
+group,image,source,face,view,shot,emotion,pose,height,why
+A_core_v2,A_core_v2__v2_001.jpg,v2/001.png,0.572,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_007.jpg,v2/007.png,0.585,front,medium,smile,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_011.jpg,v2/011.png,0.564,front,full body,neutral/unlabelled,leaning,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_016.jpg,v2/016.png,0.573,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_022.jpg,v2/022.png,0.59,front,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_025.jpg,v2/025.png,0.588,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_052.jpg,v2/052.png,0.557,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_058.jpg,v2/058.png,0.55,front,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_062.jpg,v2/062.png,0.481,side/profile,close-up,neutral/unlabelled,walking,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_064.jpg,v2/064.png,0.556,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_069.jpg,v2/069.png,0.556,front,full body,smile,walking,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_070.jpg,v2/070.png,0.57,front,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_072.jpg,v2/072.png,0.54,front,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_073.jpg,v2/073.png,0.577,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_080.jpg,v2/080.png,0.529,front,medium,neutral/unlabelled,sitting,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_083.jpg,v2/083.png,0.592,three-quarter,full body,neutral/unlabelled,leaning,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_092.jpg,v2/092.png,0.546,front,medium,neutral/unlabelled,sitting,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_095.jpg,v2/095.png,0.567,front,full body,neutral/unlabelled,leaning,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_097.jpg,v2/097.png,0.565,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_100.jpg,v2/100.png,0.586,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_104.jpg,v2/104.png,0.569,front,medium,neutral/unlabelled,sitting,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_106.jpg,v2/106.png,0.543,three-quarter,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_112.jpg,v2/112.png,0.568,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_121.jpg,v2/121.png,0.612,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_123.jpg,v2/123.png,0.498,front,close-up,laughing,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_130.jpg,v2/130.png,0.547,front,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_132.jpg,v2/132.png,0.555,three-quarter,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_140.jpg,v2/140.png,0.518,front,medium,neutral/unlabelled,sitting,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_144.jpg,v2/144.png,0.582,front,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_145.jpg,v2/145.png,0.518,three-quarter,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_151.jpg,v2/151.png,0.57,front,medium,smile,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_156.jpg,v2/156.png,0.567,front,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_157.jpg,v2/157.png,0.55,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_162.jpg,v2/162.png,0.572,three-quarter,medium,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_163.jpg,v2/163.png,0.502,front,medium,smile,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_168.jpg,v2/168.png,0.547,front,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_172.jpg,v2/172.png,0.547,front,medium,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_178.jpg,v2/178.png,0.576,front,full body,neutral/unlabelled,mirror selfie,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_181.jpg,v2/181.png,0.56,front,close-up,neutral/unlabelled,unlabelled,eye,approved v2 identity anchor
+A_core_v2,A_core_v2__v2_192.jpg,v2/192.png,0.54,front,close-up,neutral/unlabelled,selfie,eye,approved v2 identity anchor
+B_v3_pass,B_v3_pass__v3_d004.jpg,v3/d004.png,0.527,front,close-up,neutral,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d051.jpg,v3/d051.png,0.484,front,close-up,big smile,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d062.jpg,v3/d062.png,0.526,front,medium,neutral,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d070.jpg,v3/d070.png,0.51,front,medium,soft smile,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d080.jpg,v3/d080.png,0.487,front,full body,neutral,standing,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d102.jpg,v3/d102.png,0.493,front,full body,soft smile,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_d112.jpg,v3/d112.png,0.512,front,full body,neutral,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l010.jpg,v3/l010.png,0.505,front,full body,serious,leaning,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l012.jpg,v3/l012.png,0.522,three-quarter,close-up,dreamy,selfie,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l035.jpg,v3/l035.png,0.507,front,full body,neutral,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l037.jpg,v3/l037.png,0.496,front,close-up,surprised,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l078.jpg,v3/l078.png,0.513,front,full body,dreamy,walking,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l096.jpg,v3/l096.png,0.539,front,close-up,soft smile,selfie,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l107.jpg,v3/l107.png,0.507,front,full body,soft smile,unlabelled,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l140.jpg,v3/l140.png,0.493,front,full body,soft smile,sitting,eye,face >= 0.47; owner checks body (v3 had body drift)
+B_v3_pass,B_v3_pass__v3_l153.jpg,v3/l153.png,0.542,front,full body,serious,walking,eye,face >= 0.47; owner checks body (v3 had body drift)
+C_bank12_pass,C_bank12_pass__bank12_01_s1010.jpg,bank12/01_s1010.png,0.501,front,full body,neutral,standing,eye,passes
+C_bank12_pass,C_bank12_pass__bank12_02_s1021.jpg,bank12/02_s1021.png,0.534,front,full body,neutral,sitting,eye,passes
+C_bank12_pass,C_bank12_pass__bank12_03_s1030.jpg,bank12/03_s1030.png,0.516,front,close-up,neutral,,eye,passes
+D_bank12_eye,D_bank12_eye__bank12_04_s1041.jpg,bank12/04_s1041.png,0.329,three-quarter,full body,neutral,standing,eye,fills a gap (angle/emotion); face score 0.329 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_05_s1051.jpg,bank12/05_s1051.png,0.232,side,full body,neutral,standing,eye,fills a gap (angle/emotion); face score 0.232 - owner's eye
+C_bank12_pass,C_bank12_pass__bank12_06_s1060.jpg,bank12/06_s1060.png,,back,full body,neutral,standing,eye,passes
+D_bank12_eye,D_bank12_eye__bank12_07_s1070.jpg,bank12/07_s1070.png,0.28,front,full body,neutral,standing,low,fills a gap (angle/emotion); face score 0.28 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_08_s1080.jpg,bank12/08_s1080.png,0.203,front,full body,neutral,standing,high,fills a gap (angle/emotion); face score 0.203 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_09_s1091.jpg,bank12/09_s1091.png,0.391,front,close-up,happy,,eye,fills a gap (angle/emotion); face score 0.391 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_10_s1100.jpg,bank12/10_s1100.png,0.338,front,close-up,angry,,eye,fills a gap (angle/emotion); face score 0.338 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_11_s1111.jpg,bank12/11_s1111.png,0.445,front,close-up,sad,,eye,fills a gap (angle/emotion); face score 0.445 - owner's eye
+D_bank12_eye,D_bank12_eye__bank12_12_s1121.jpg,bank12/12_s1121.png,0.438,front,close-up,surprised,,eye,fills a gap (angle/emotion); face score 0.438 - owner's eye
+E_v3_borderline_3q,E_v3_borderline_3q__v3_d013.jpg,v3/d013.png,0.427,three-quarter,close-up,neutral,unlabelled,eye,"three-quarter view, face 0.427 (0.41-0.44) - owner's eye"
+E_v3_borderline_3q,E_v3_borderline_3q__v3_d024.jpg,v3/d024.png,0.421,three-quarter,close-up,neutral,unlabelled,eye,"three-quarter view, face 0.421 (0.41-0.44) - owner's eye"
+E_v3_borderline_3q,E_v3_borderline_3q__v3_d034.jpg,v3/d034.png,0.417,three-quarter,close-up,soft smile,unlabelled,eye,"three-quarter view, face 0.417 (0.41-0.44) - owner's eye"
+E_v3_borderline_3q,E_v3_borderline_3q__v3_d044.jpg,v3/d044.png,0.442,three-quarter,close-up,neutral,unlabelled,eye,"three-quarter view, face 0.442 (0.41-0.44) - owner's eye"
+E_v3_borderline_3q,E_v3_borderline_3q__v3_d094.jpg,v3/d094.png,0.412,three-quarter,full body,neutral,unlabelled,eye,"three-quarter view, face 0.412 (0.41-0.44) - owner's eye"

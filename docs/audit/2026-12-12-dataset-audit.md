@@ -1,12 +1,23 @@
 # Dataset audit for a new Mira LoRA (2026-12-12, CPU only)
 
-Sets: v2 (`mira-lora/v2/dataset_v2`), v3 (`v3/dataset_v3`), v3.1 (`v3/dataset_v3b`), Bank12 (`mira-flux-lora/bank/mira/validation`).
+Sets: v2 (`mira-lora/v2/dataset_v2`), v3 (`v3/dataset_v3`), v3 top-up (`v3/dataset_v3b`, labelled "v3.1" in the first run - wrong, see below), Bank12 (`mira-flux-lora/bank/mira/validation`).
 Script: `bank/audit.py`. Full per-image table, sheets: private HF `yuvraj1205/mira-flux-lora/audit/2026-12-12/`
 (`report.json`, `coverage.md`, `combined_usable.jpg`, `combined_rejected.jpg`).
 
 Identity test: studio face gate (SFace mean vs the 40 approved v2 photos), usable >= 0.47 (= worst approved v2 photo).
 Head view from face landmarks; shot size, emotion, pose and camera height from captions (Bank12 from its run.json).
 48 duplicate files were found (v3.1 reuses 48 v3 images) and are counted once.
+
+## v3.1 discrepancy - resolved
+- The first audit run treated `v3/dataset_v3b` as v3.1. That was wrong. `dataset_v3b` is the **v3 top-up**: the 48 v3
+  images + 19 everyday-outfit images (67), used for the final v3 LoRA from step 3000
+  (studio `CHANGELOG.md`, `docs/HF_MODEL_CARD.md`). Its 48 duplicates are the v3 images; 19 are unique (0 usable).
+- The real **v3.1 dataset** (`dataset_v31` = the 40 v2 photos as anchor + gated new photos from `v31_new/`, built by
+  `v3/build_v31.py`) was **never uploaded**. On HF only its scripts, settings, 2 checkpoints and contact sheets exist
+  (`mira-lora/v3/v31/`, `sheets/v31_new_1.jpg`, `v31_new_2.jpg`). The individual new images were lost with the
+  Dec 10 instance. Its anchor is v2, which is already included here; the new images can't be recovered at training
+  quality from the sheets.
+- In the tables below, "v3.1" means the v3 top-up (19 unique images).
 
 ## Summary
 | Set | Unique images | Usable (>= 0.47) | Borderline 0.42-0.47 (owner's eye) |
@@ -48,3 +59,18 @@ Head view from face landmarks; shot size, emotion, pose and camera height from c
 1. Review `combined_rejected.jpg` and pick borderline images that look like Mira (adds three-quarter and emotions for free).
 2. Decide whether Bank12 angles (side, low, high) and emotions that look right by eye may be used despite their face scores.
 3. For what is still missing after 1-2, choose how to create it (no generation until approved).
+
+## Candidate selection for review (pushed to GitHub: `dataset/candidates_2026-12-12/`)
+73 images, JPG previews (1024 px; full-resolution originals stay on private HF), with `selection.csv`
+(group, source file, face score, view, shot, emotion, pose, camera height, reason) and `selection_sheet.jpg`.
+| Group | Count | What | Owner action |
+|---|---|---|---|
+| A_core_v2 | 40 | approved v2 photos (identity anchor) | keep |
+| B_v3_pass | 16 | v3 images with face >= 0.47 | check the body: v3 had body drift |
+| C_bank12_pass | 4 | Bank12 masters (standing, sitting, close-up) + back view | check |
+| D_bank12_eye | 8 | Bank12 three-quarter, side, low, high, happy, angry, sad, surprised (best seed each; face 0.16-0.45) | keep only if it looks like Mira |
+| E_v3_borderline_3q | 5 | v3 three-quarter studio shots (face 0.41-0.44) | keep only if it looks like Mira |
+
+If everything in A-E is kept: 58 front, 12 three-quarter, 2 side, 1 back, 1 low, 1 high; 30 close-up, 16 medium,
+27 full body; one each of happy, angry, sad, surprised. Still thin or missing even then: side, back, low and high
+angles; strong emotions (one example each is not enough for a LoRA); walking and sitting poses.
