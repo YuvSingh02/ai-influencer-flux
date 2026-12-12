@@ -1,6 +1,6 @@
 # Design: Mira reference bank (Approach A), validation test first
 
-Date: 2026-12-12. Status: waiting for owner approval. Requirements: `docs/requirements/2026-12-12-reference-bank.md`.
+Date: 2026-12-12. Status: APPROVED by owner 2026-12-12 with four corrections (applied: sections 6, 8, 9; reproducibility added in 10a). Requirements: `docs/requirements/2026-12-12-reference-bank.md`.
 
 ## 1. Intent
 Build a clean, reusable reference bank of Mira: 30-50 approved images on plain backgrounds, covering angles, poses,
@@ -74,8 +74,8 @@ Anti-goals (failure even if images are produced)
 - Face identity: SFace cosine vs the 40 approved v2 photos, pass >= 0.45, front / three-quarter / low / high /
   emotion images only. SFace reads frontal faces; side and back views are judged by the owner only.
 - Body proportions: body keypoints (rtmlib Wholebody/DWPose) on full-body images: shoulder width / hip width,
-  leg length / torso length, shoulder width / height. Pass = each ratio within +-10% of the median of the full-body
-  v2 approved photos.
+  leg length / torso length, shoulder width / height, compared with the median of the full-body v2 approved photos.
+  Which ratios apply depends on the camera angle (table in section 6).
 - Safety gate (NudeNet): clothed images only.
 - Owner review of every image: same girl, same body, skin texture, anatomy (hands, limbs), expression readable.
 
@@ -95,8 +95,17 @@ Anti-goals (failure even if images are produced)
 Each image: 2 fixed seeds, the better one is kept, both are shown on the review sheet.
 
 **Pass rule (all three must hold):**
-1. Face check: at least 8 of the 10 face-visible images (#1-5, #7-12) score >= 0.45.
-2. Body check: #1, #2, #4, #7, #8 within +-10% on every ratio; #5, #6 by owner's eye.
+1. Face check: at least 8 of the 10 face-checkable images (#1, #2, #3, #4, #7, #8, #9, #10, #11, #12) score >= 0.45.
+   (#5 side and #6 back are not face-checked: the checker reads frontal faces only; owner judges them.)
+2. Body check: camera angle changes how ratios look, so each image is checked only on ratios its view can measure:
+   | Image | Ratios checked (vs v2 reference median) | Tolerance |
+   |---|---|---|
+   | #1 standing front | shoulder/hip width, leg/torso length, shoulder width/height | +-10% |
+   | #2 sitting front | shoulder/hip width only (legs bent) | +-10% |
+   | #4 three-quarter | leg/torso length only (widths foreshortened) | +-10% |
+   | #5 side | leg/torso length only | +-10% |
+   | #6 back | shoulder/hip width only | +-10% |
+   | #7 low, #8 high | none automatic (perspective distorts lengths); owner's eye; script flags anything beyond +-25% | - |
 3. Owner approves the sheet: same girl, same body, realistic skin, correct anatomy, readable emotions.
 
 If the test passes, the full bank runs in a later session under its own cap. If it fails, the fallback ladder
@@ -120,14 +129,24 @@ Weak or distorted emotion
 3. Mark the emotion; AdvancedLivePortrait Expression Editor (https://github.com/PowerHouseMan/ComfyUI-AdvancedLivePortrait,
    MediaPipe face detector for commercial use) is tested in a later session with owner approval.
 
-## 8. Cost cap
-GPU: 1x RTX 6000 Ada 48 GB on Vast.ai, about $0.55-0.75/hour (Dec 2026 listings).
-| Session | Work | Time cap | Money cap |
+## 8. Cost cap (all-in: GPU time + storage + bandwidth/downloads)
+Vast.ai bills GPU time, disk storage and internet transfer separately; the caps below include all three.
+Host selection rules: RTX 6000 Ada 48 GB, GPU <= $0.75/hour, storage <= $0.20/GB/month, download bandwidth
+<= $5/TB, disk 150 GB, reliability >= 98%.
+| Item | Estimate |
+|---|---|
+| GPU | ~$0.55-0.75/hour |
+| Downloads (~60 GB of models per fresh instance) | <= $0.30 at <= $5/TB |
+| Storage (150 GB, billed per hour while the instance exists) | ~$0.01-0.05/hour |
+| Uploads to HF (results, small) | negligible |
+| Session | Work | Time cap | All-in money cap |
 |---|---|---|---|
-| Validation (this design) | setup ~45 min + 12 images x 2 seeds + checks + fallback ladder | **2.0 GPU-hours** | **$1.50** |
-| Full bank (after approval) | ~80 candidates -> 30-50 kept | 3.0 GPU-hours | $2.25 |
-| Whole reference bank project | | 5.0 GPU-hours | **$4.00** |
-At the cap: stop, save everything to HF, report. The owner destroys the instance.
+| Validation (this design) | gates 0a-0c + downloads + 12 images x 2 seeds + checks + fallback ladder | **2.5 instance-hours** | **$2.00** |
+| Full bank (after approval) | ~80 candidates -> 30-50 kept | 2.5 instance-hours | $2.00 |
+| Whole reference bank project | | 5.0 instance-hours | **$4.00** |
+Instance-hours count from the moment the instance is created until it is destroyed (storage is billed even when idle).
+At the cap: stop, save everything to HF, report; the owner destroys the instance. Spend is logged per session
+(start/stop times + host prices) in the run manifest.
 
 ## 9. Compatibility, VRAM, licences, dependencies (checked before renting)
 | Part | Licence | VRAM / notes |
@@ -140,12 +159,24 @@ At the cap: stop, save everything to HF, report. The owner destroys the instance
 | rtmlib/DWPose, OpenCV SFace/YuNet, NudeNet | Apache / Apache / MIT | CPU or small GPU |
 ComfyUI >= 0.41 (instance image had 0.43). Disk ~120 GB.
 
-**Gate 0 (first 10 minutes on the GPU, before generating):** template JSON loads with no missing nodes; all model files
-present with the template's exact names; licences above confirmed. If anything fails gate 0: stop and report.
+**Gates before generating (separate steps):**
+- **Gate 0a - compatibility (no big downloads, ~10 min):** ComfyUI version >= 0.41; install the two custom nodes;
+  ComfyUI starts and the template JSONs load with no missing nodes; HF access to every model repo confirmed;
+  licences confirmed (Z-Image Turbo card, qwenmultiangle repo); free disk >= 120 GB. Any failure: stop and report.
+- **Gate 0b - downloads (time-boxed 45 min, counts toward the cap):** only the files the templates name. If not
+  finished in 45 min (slow host): stop, report; owner may pick a faster host.
+- **Gate 0c - file check (~5 min):** every file present under the template's exact name, size and SHA256 recorded;
+  one test generation per stage on a throwaway input to prove the graph runs.
 
 ## 10. Reusability for future characters
 One `character.yaml` per character (LoRA file, trigger word, base model, identity prompt line, reference photos for the
 checks). All stages read it; nothing Mira-specific in the code. Outputs go to HF under `bank/<character>/`.
+
+## 10a. Reproducibility (owner requirement)
+Saved for every run: the exact workflow JSONs (UI + API format), ComfyUI version and git commit, custom-node git
+commits, every model file name + HF repo + revision + SHA256, prompts, seeds, sampler settings, scores (face, body,
+safety), owner decisions, and spend log. Code, workflows and the manifest (no images) go to GitHub
+`ai-influencer-flux` (public); images + manifest go to private HF `yuvraj1205/mira-flux-lora/bank/<character>/`.
 
 ## 11. Left to the builder
 File layout and script names; converting the templates to API format without changing their settings; the review
