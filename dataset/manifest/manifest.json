@@ -10,7 +10,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, arm-extended selfie, wearing a burgundy fitted top, in a bookstore",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_007",
@@ -23,7 +24,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, arm-extended selfie, wearing a burgundy fitted top, in a car",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_011",
@@ -36,7 +38,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, standing, wearing a navy coat and a cream scarf, on a train",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_016",
@@ -49,7 +52,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, sitting, mirror selfie, wearing a cream hoodie, in a cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_022",
@@ -62,7 +66,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, neutral expression, standing, mirror selfie, wearing a white shirt and beige trousers, in a bathroom",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_025",
@@ -75,7 +80,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, neutral expression, sitting, wearing a lilac zip hoodie, in a cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_052",
@@ -88,7 +94,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, mirror selfie, wearing a light blue shirt, in a bedroom",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_058",
@@ -101,7 +108,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, standing, mirror selfie, wearing a pink cardigan and jeans, in an elevator",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_062",
@@ -114,7 +122,8 @@
   "caption_old": "zmira, close-up photo, side profile view, neutral expression, standing, wearing a burgundy sweater, on a city street at dusk",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_064",
@@ -127,7 +136,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, neutral expression, standing, mirror selfie, wearing a floral sundress, in a bathroom",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_069",
@@ -140,7 +150,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, soft smile expression, walking, wearing an olive bomber jacket and black jeans, in a supermarket aisle",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_070",
@@ -153,7 +164,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, sitting, mirror selfie, wearing a cream ribbed sweater, in a car",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_072",
@@ -166,7 +178,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, sitting, wearing a light blue dress, on a train",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_073",
@@ -179,7 +192,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, neutral expression, sitting, arm-extended selfie, wearing a beige hoodie over a black turtleneck, on a train",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_080",
@@ -192,7 +206,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, chin on hand, wearing a grey tank top, at a beach cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_083",
@@ -205,7 +220,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, wearing a red sweater over a black turtleneck, in a car",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_092",
@@ -218,7 +234,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, smile expression, sitting, chin on hand, wearing a yellow tank top, at an airport cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_095",
@@ -231,7 +248,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, neutral expression, standing, leaning on a wall, wearing a grey sports bra and leggings, on a beach",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_097",
@@ -244,7 +262,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, soft smile expression, sitting, wearing a red sweater over a black turtleneck, in a cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_100",
@@ -257,7 +276,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, sitting, mirror selfie, wearing a light blue shirt, in a car",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_104",
@@ -270,7 +290,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, chin on hand, wearing a grey tank top, in a gym cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_106",
@@ -283,7 +304,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, neutral expression, standing, mirror selfie, wearing a black dress, by a pool",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_112",
@@ -296,7 +318,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, mirror selfie, wearing a black leather jacket over a white top, at a station",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_121",
@@ -309,7 +332,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, arm-extended selfie, wearing a cream ribbed top, in a gym",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_123",
@@ -322,7 +346,8 @@
   "caption_old": "zmira, close-up photo, three-quarter view, laughing expression, standing, wearing a red sweater over a black turtleneck, in a gallery",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_130",
@@ -335,7 +360,8 @@
   "caption_old": "zmira, thigh-up photo, facing the camera, neutral expression, standing, mirror selfie, wearing a white t-shirt and jeans, in a kitchen",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_132",
@@ -348,7 +374,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view, soft smile expression, arm-extended selfie, wearing a light blue shirt, in an office",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_140",
@@ -361,7 +388,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, chin on hand, wearing a grey long-sleeve crop top, in a gallery cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_144",
@@ -374,7 +402,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, smile expression, standing, arm-extended selfie, wearing a white shirt and beige trousers, on a beach",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_145",
@@ -387,7 +416,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, neutral expression, arm-extended selfie, wearing a grey sports bra, in a gym",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_151",
@@ -400,7 +430,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, big smile expression, standing, wearing a pink cardigan and jeans, on a rooftop at night",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_156",
@@ -413,7 +444,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, arm-extended selfie, wearing a grey crop top and leggings, in a cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_157",
@@ -426,7 +458,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, soft smile expression, arm-extended selfie, wearing a green satin camisole, in a cafe",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_162",
@@ -439,7 +472,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view from behind, soft smile expression, standing, looking back over her shoulder, wearing a red sweater, on a beach",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_163",
@@ -452,7 +486,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, big smile expression, standing, wearing a denim jacket over a white top, on a rooftop at night",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_168",
@@ -465,7 +500,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, high camera angle, neutral expression, arm-extended selfie from above, wearing a yellow tank top and denim shorts, in a kitchen",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_172",
@@ -478,7 +514,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, smile expression, mirror selfie, wearing a green satin camisole, in a living room",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_178",
@@ -491,7 +528,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, sitting, mirror selfie, wearing a cream hoodie, at an airport",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_181",
@@ -504,7 +542,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, standing, wearing a burgundy fitted top, in a bedroom",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "A_core_v2__v2_192",
@@ -517,7 +556,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, soft smile expression, sitting, arm-extended selfie, wearing a navy coat and a cream scarf, on a train",
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "B_v3_pass__v3_d051",
@@ -530,7 +570,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, big smile expression, standing, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "B_v3_pass__v3_d070",
@@ -543,7 +584,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, soft smile expression, standing, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "B_v3_pass__v3_d102",
@@ -556,7 +598,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view from behind, soft smile expression, standing, looking back over her shoulder, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "B_v3_pass__v3_d112",
@@ -569,7 +612,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, standing, hand on hip, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "B_v3_pass__v3_l035",
@@ -582,7 +626,8 @@
   "caption_old": "zmira, waist-up photo, facing the camera, neutral expression, standing, hair moving, wearing a black and white striped top, at an airport",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "896x1344"
  },
  {
   "id": "C_bank12_pass__bank12_01_s1010",
@@ -595,7 +640,8 @@
   "caption_old": "zmira, full-body photo, head to feet, facing the camera, neutral expression, standing, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
   "seed": 1010,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "896x1344"
  },
  {
   "id": "C_bank12_pass__bank12_02_s1021",
@@ -608,7 +654,8 @@
   "caption_old": "zmira, full-body photo, head to feet, facing the camera, neutral expression, sitting cross-legged on a stool, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
   "seed": 1021,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "896x1344"
  },
  {
   "id": "C_bank12_pass__bank12_03_s1030",
@@ -621,7 +668,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, slightly high camera angle, neutral expression, standing, wearing a white t-shirt and jeans, plain white studio",
   "seed": 1030,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "1024x1280"
  },
  {
   "id": "D_bank12_eye__bank12_04_s1041",
@@ -634,7 +682,8 @@
   "caption_old": "zmira, full-body photo, head to feet, three-quarter view, neutral expression, standing, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
   "seed": 1041,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "832x1248"
  },
  {
   "id": "D_bank12_eye__bank12_05_s1051",
@@ -647,7 +696,8 @@
   "caption_old": "zmira, full-body photo, head to feet, side profile view, neutral expression, standing, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
   "seed": 1051,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "832x1248"
  },
  {
   "id": "C_bank12_pass__bank12_06_s1060",
@@ -660,7 +710,8 @@
   "caption_old": "zmira, full-body photo, head to feet, seen from behind, neutral expression, standing, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
   "seed": 1060,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "832x1248"
  },
  {
   "id": "D_bank12_eye__bank12_09_s1091",
@@ -673,7 +724,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, slightly high camera angle, happy, big laugh expression, standing, wearing a white t-shirt and jeans, plain white studio",
   "seed": 1091,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "944x1104"
  },
  {
   "id": "D_bank12_eye__bank12_11_s1111",
@@ -686,7 +738,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, slightly high camera angle, sad expression, standing, wearing a white t-shirt and jeans, plain white studio",
   "seed": 1111,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "944x1104"
  },
  {
   "id": "D_bank12_eye__bank12_12_s1121",
@@ -699,7 +752,8 @@
   "caption_old": "zmira, close-up photo, facing the camera, slightly high camera angle, surprised expression, standing, wearing a white t-shirt and jeans, plain white studio",
   "seed": 1121,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels"
+  "caption_check": "auto-converted from eye-checked labels",
+  "full_res": "944x1104"
  },
  {
   "id": "E_v3_borderline_3q__v3_d024",
@@ -712,7 +766,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view, soft smile expression, standing, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "E_v3_borderline_3q__v3_d034",
@@ -725,7 +780,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view, soft smile expression, standing, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "E_v3_borderline_3q__v3_d094",
@@ -738,7 +794,8 @@
   "caption_old": "zmira, waist-up photo, three-quarter view, neutral expression, standing, wearing a white t-shirt and jeans, plain light grey studio",
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
-  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting"
+  "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "full_res": "1024x1280"
  },
  {
   "id": "P1_side_2102",
@@ -757,7 +814,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "guide outfit copied; SFace unreliable on profile"
+  "note": "guide outfit copied; SFace unreliable on profile",
+  "full_res": "832x1248"
  },
  {
   "id": "P3_low_2104",
@@ -776,7 +834,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "832x1248"
  },
  {
   "id": "P4_high_2101",
@@ -795,7 +854,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "832x1248"
  },
  {
   "id": "P5_angry_2102",
@@ -814,7 +874,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "HOLD: owner full-res review pending"
+  "note": "HOLD: owner full-res review pending",
+  "full_res": "1024x1280"
  },
  {
   "id": "P6_walk_2104",
@@ -833,7 +894,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "barefoot"
+  "note": "barefoot",
+  "full_res": "896x1344"
  },
  {
   "id": "G01_2204",
@@ -852,7 +914,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested walking; came out standing"
+  "note": "requested walking; came out standing",
+  "full_res": "896x1344"
  },
  {
   "id": "G03_2201",
@@ -871,7 +934,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested side profile; came out three-quarter"
+  "note": "requested side profile; came out three-quarter",
+  "full_res": "896x1344"
  },
  {
   "id": "G04_2203",
@@ -890,7 +954,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "guide outfit copied"
+  "note": "guide outfit copied",
+  "full_res": "896x1344"
  },
  {
   "id": "G05_2202",
@@ -909,7 +974,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "896x1344"
  },
  {
   "id": "G06_2201",
@@ -928,7 +994,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter; came out front"
+  "note": "requested three-quarter; came out front",
+  "full_res": "896x1344"
  },
  {
   "id": "G07_2201",
@@ -947,7 +1014,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested right profile; came out three-quarter"
+  "note": "requested right profile; came out three-quarter",
+  "full_res": "896x1344"
  },
  {
   "id": "G08_2204",
@@ -966,7 +1034,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "896x1344"
  },
  {
   "id": "G09_2201",
@@ -985,7 +1054,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "no face; 4 seeds near-identical"
+  "note": "no face; 4 seeds near-identical",
+  "full_res": "896x1344"
  },
  {
   "id": "G10_2204",
@@ -1004,7 +1074,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "896x1344"
  },
  {
   "id": "G14_2201",
@@ -1023,7 +1094,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter + looking up; came out front, eyes down"
+  "note": "requested three-quarter + looking up; came out front, eyes down",
+  "full_res": "896x1344"
  },
  {
   "id": "G15_2204",
@@ -1042,7 +1114,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested arms crossed; arms down. SFace unreliable on profile"
+  "note": "requested arms crossed; arms down. SFace unreliable on profile",
+  "full_res": "896x1344"
  },
  {
   "id": "G16_2203",
@@ -1061,7 +1134,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "sad weak; requested three-quarter, came out front"
+  "note": "sad weak; requested three-quarter, came out front",
+  "full_res": "896x1344"
  },
  {
   "id": "G17_2204",
@@ -1080,7 +1154,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "896x1344"
  },
  {
   "id": "G20_2201",
@@ -1099,7 +1174,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "1024x1280"
  },
  {
   "id": "G21_2204",
@@ -1118,7 +1194,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "head turned toward camera, not pure profile"
+  "note": "head turned toward camera, not pure profile",
+  "full_res": "1024x1280"
  },
  {
   "id": "G23_2204",
@@ -1137,7 +1214,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "same guide/outfit as G04 -> same group"
+  "note": "same guide/outfit as G04 -> same group",
+  "full_res": "1024x1280"
  },
  {
   "id": "G25_2201",
@@ -1156,7 +1234,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested sad, eyes down; came out neutral"
+  "note": "requested sad, eyes down; came out neutral",
+  "full_res": "1024x1280"
  },
  {
   "id": "G26_2202",
@@ -1175,7 +1254,8 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "",
+  "full_res": "1024x1280"
  },
  {
   "id": "G27_2203",
@@ -1194,6 +1274,7 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter; came out front"
+  "note": "requested three-quarter; came out front",
+  "full_res": "1024x1280"
  }
 ]
