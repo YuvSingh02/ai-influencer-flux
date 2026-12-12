@@ -118,6 +118,24 @@ for k,(guide,dn,cap,note) in gap3.items():
       settings={'recipe':Z,'mode':'img2img Bank12 guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap3.json on HF'},
       caption_check='written by eye from 1024px view', note=note))
 
+GR='seamless grey studio background, soft diffused lighting.'
+gap4={
+'B02_2403':('gap21/G09_2201',0.88,'full-body photo, back view, head facing away, eye-level, standing, wearing a white racerback athletic tank top, black leggings and white sneakers, '+LG,''),
+'B03_2404':('gap21/G10_2204',0.88,'full-body photo, back three-quarter view, looking back over her shoulder, eye-level, neutral expression, standing, wearing a fitted olive T-shirt, blue jeans and white sneakers, '+GR,''),
+'B04_2405':('gap21/G05_2202 mirrored',0.88,'full-body photo, back three-quarter view, looking back over her shoulder, eye-level, neutral expression, standing, wearing a fitted dark grey T-shirt, black leggings and white sneakers, '+W2,''),
+'H02_2406':(None,1.0,'full-body photo, facing the camera, looking up at the camera, high angle, laughing, standing, wearing a fitted grey T-shirt, navy leggings and white sneakers, '+GR,''),
+'H03_2404':(None,1.0,'waist-up photo, facing the camera, looking up at the camera, high angle, happy smile, standing, wearing a fitted olive T-shirt, '+W2,''),
+'H04_2403':('gap3/A08_2304',0.88,'full-body photo, facing the camera, looking up at the camera, high angle, sad expression, standing, wearing a fitted beige T-shirt, blue jeans and white sneakers, '+W2,'same guide layout as A08 -> same group'),
+'L03_2401':('gap21/G23_2204',0.88,'thigh-up photo, facing the camera, looking at the camera, low angle, neutral expression, standing, wearing a fitted olive T-shirt and black jeans, '+LG,'same guide layout as G23 -> same group'),
+'S02_2403':('gap3/A02_2304 mirrored',0.88,'full-body photo, side profile, looking forward, eye-level, neutral expression, standing, wearing a fitted beige T-shirt, black leggings and white sneakers, '+W2,''),
+'T02_2401':('gap3/A06_2304 mirrored',0.88,'full-body photo, three-quarter view, looking at the camera, eye-level, soft smile, standing, wearing a fitted pink T-shirt, black jeans and white sneakers, '+GR,''),
+}
+for k,(guide,dn,cap,note) in gap4.items():
+    M.append(dict(id=k, status='keep', group='gap4', source=f'gap4/{k}.png',
+      origin_hf=f'yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/{k}.png', face_sface=None, caption='zmira, '+cap, seed=int(k[-4:]),
+      settings={'recipe':Z,'mode':'img2img own-dataset guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap4.json on HF'},
+      caption_check='written by eye from 1024px view', note=note))
+
 # --- owner review 2026-12-13
 REJECT={'P01_2303':'owner reject','E10_2303':'owner reject','E03_2303':'owner reject','P5_angry_2102':'owner reject'}
 HOLD={'E04_2303','E01_2305'}

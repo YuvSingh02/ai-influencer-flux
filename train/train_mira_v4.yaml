@@ -1,0 +1,74 @@
+# Mira v4 photo LoRA (Z-Image Turbo). DO NOT RUN until the final dataset review is complete and the owner approves.
+#
+# Controlled change vs the approved v2 run (ai-influencer-studio/v2/train_photo_v2.yaml):
+#   ONLY the dataset changes (dataset/manifest train split, new caption schema) plus the name and paths.
+#   Every training hyperparameter is identical to v2: rank 32 / alpha 32, lr 1e-4, adamw8bit, batch 1, bf16,
+#   flowmatch + weighted timesteps, assistant adapter v2, buckets 768/1024/1280, no flip, caption dropout 0.05.
+#   v3.1 additions (DOP, EMA, 1024+ buckets) are NOT used: v3.1 scored 0.457 < 0.47 and v2 held the face best.
+#
+# Steps: v2 trained 3500 steps on 40 images; the chosen checkpoint was step 2500 (~62 epochs).
+#   Same 3500 steps on ~N train images = fewer epochs per image. Checkpoints every 250 steps are all kept and
+#   ranked on the held-out validation groups (train/eval_ckpt plan in train/README.md) - the step is chosen by
+#   measurement, not fixed in advance. If the best checkpoint is the last one, extending is a separate, approved run.
+#
+# Run (after approval):  cd ai-toolkit && python run.py /workspace/influencer/train_mira_v4.yaml
+job: extension
+config:
+  name: "mira_v4"
+  process:
+    - type: "sd_trainer"
+      training_folder: "/workspace/influencer/train_v4"
+      device: cuda:0
+      trigger_word: "zmira"
+      network:
+        type: "lora"
+        linear: 32
+        linear_alpha: 32
+      save:
+        dtype: float16
+        save_every: 250
+        max_step_saves_to_keep: 16
+      datasets:
+        - folder_path: "/workspace/influencer/dataset_v4/train"   # images + .txt captions from dataset/manifest (split == train)
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05
+          shuffle_tokens: false
+          cache_latents_to_disk: true
+          resolution: [768, 1024, 1280]
+          flip_x: false
+      train:
+        batch_size: 1
+        steps: 3500
+        gradient_accumulation: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        timestep_type: "weighted"
+        optimizer: "adamw8bit"
+        lr: 1e-4
+        dtype: bf16
+        cache_text_embeddings: false   # true caused an out-of-memory crash while caching (v2)
+      model:
+        name_or_path: "Tongyi-MAI/Z-Image-Turbo"
+        arch: "zimage:turbo"
+        assistant_lora_path: "ostris/zimage_turbo_training_adapter/zimage_turbo_training_adapter_v2.safetensors"
+        quantize: false
+        quantize_te: false
+        low_vram: false
+      sample:                          # monitoring only (same prompts as v2 for a like-for-like comparison)
+        sampler: "flowmatch"
+        sample_every: 500
+        width: 832
+        height: 1216
+        prompts:
+          - "zmira, front-camera selfie with her arm extended, wearing a red knit sweater, in a small coffee shop, warm indoor lamp light, candid phone photo"
+          - "zmira, full-body photo taken by a friend, she walks toward the camera and smiles, wearing a white cotton t-shirt and high-waisted blue jeans, on a city sidewalk, soft overcast daylight, candid phone photo"
+        neg: ""
+        seed: 42
+        walk_seed: true
+        guidance_scale: 1
+        sample_steps: 9
+meta:
+  name: "mira"
+  version: "4.0"
