@@ -117,6 +117,16 @@ for k,(guide,dn,cap,note) in gap3.items():
       origin_hf=f'yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/{k}.png', face_sface=None, caption='zmira, '+cap, seed=int(k[-4:]),
       settings={'recipe':Z,'mode':'img2img Bank12 guide (mira3.wf_refine)' if guide else 'txt2img prompt-only (mira3.wf_photo)','guide':guide,'denoise':dn,'prompt':'see gap3.json on HF'},
       caption_check='written by eye from 1024px view', note=note))
+
+# --- owner review 2026-12-13
+REJECT={'P01_2303':'owner reject','E10_2303':'owner reject','E03_2303':'owner reject','P5_angry_2102':'owner reject'}
+HOLD={'E04_2303','E01_2305'}
+REJECTED=[dict(id=m['id'],source=m['source'],reason=REJECT[m['id']]) for m in M if m['id'] in REJECT]
+M=[m for m in M if m['id'] not in REJECT]
+for m in M:
+    if m['id'] in HOLD: m['status']='hold'; m['note']=(m.get('note','')+'; owner hold for review').strip('; ')
+    if m['id']=='A04_2305': m['caption']=m['caption'].replace('full-body photo','head-to-ankle photo'); m['note']+='; feet cropped at the shoes (owner framing fix)'
+json.dump(REJECTED,open('/home/claude/work/rejected.json','w'),indent=1)
 json.dump(M,open('/home/claude/work/manifest.json','w'),indent=1)
 print(len(M))
 for m in M[:3]+M[40:46]+M[48:50]: print(m['caption'])

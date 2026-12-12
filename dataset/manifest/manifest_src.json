@@ -798,25 +798,6 @@
   "note": ""
  },
  {
-  "id": "P5_angry_2102",
-  "status": "hold",
-  "group": "gap_pilot",
-  "source": "gap_pilot/P5_angry_2102.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap_pilot_2026-12-13/P5_angry_2102.png",
-  "face_sface": null,
-  "caption": "zmira, waist-up photo, facing the camera, looking at the camera, eye-level, angry expression, arms crossed, wearing a fitted beige T-shirt and black jeans, seamless white studio background, soft diffused lighting.",
-  "seed": 2102,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "HOLD: owner full-res review pending"
- },
- {
   "id": "P6_walk_2104",
   "status": "keep",
   "group": "gap_pilot",
@@ -1241,7 +1222,7 @@
   "source": "gap3/A04_2305.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/A04_2305.png",
   "face_sface": null,
-  "caption": "zmira, full-body photo, back view, head facing away, eye-level, standing, wearing a fitted white T-shirt, charcoal leggings and white sneakers, seamless white studio background, soft diffused lighting.",
+  "caption": "zmira, head-to-ankle photo, back view, head facing away, eye-level, standing, wearing a fitted white T-shirt, charcoal leggings and white sneakers, seamless white studio background, soft diffused lighting.",
   "seed": 2305,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -1251,7 +1232,7 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "0.88 freed leggings; top still guide white"
+  "note": "0.88 freed leggings; top still guide white; feet cropped at the shoes (owner framing fix)"
  },
  {
   "id": "A06_2304",
@@ -1312,7 +1293,7 @@
  },
  {
   "id": "E01_2305",
-  "status": "keep",
+  "status": "hold",
   "group": "gap3",
   "source": "gap3/E01_2305.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E01_2305.png",
@@ -1327,7 +1308,7 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "owner hold for review"
  },
  {
   "id": "E02_2302",
@@ -1349,27 +1330,8 @@
   "note": "requested three-quarter; came out front"
  },
  {
-  "id": "E03_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/E03_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E03_2303.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, angry expression, standing with arms crossed, wearing a fitted grey T-shirt, navy leggings and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2303,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": ""
- },
- {
   "id": "E04_2303",
-  "status": "keep",
+  "status": "hold",
   "group": "gap3",
   "source": "gap3/E04_2303.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E04_2303.png",
@@ -1384,7 +1346,7 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": ""
+  "note": "owner hold for review"
  },
  {
   "id": "E05_2301",
@@ -1471,44 +1433,6 @@
   "face_sface": null,
   "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, happy smile, walking toward the camera, wearing an olive athletic tank top, black leggings and white sneakers, seamless grey studio background, soft diffused lighting.",
   "seed": 2304,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": ""
- },
- {
-  "id": "E10_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/E10_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E10_2303.png",
-  "face_sface": null,
-  "caption": "zmira, waist-up photo, facing the camera, looking at the camera, eye-level, surprised expression, standing, wearing a fitted black T-shirt and blue jeans, seamless white studio background, soft diffused lighting.",
-  "seed": 2303,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "requested thigh-up; framed waist-up"
- },
- {
-  "id": "P01_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/P01_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/P01_2303.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, soft smile, sitting on a white stool with hands clasped, wearing a fitted grey T-shirt, black jeans and white sneakers, seamless grey studio background, soft diffused lighting.",
-  "seed": 2303,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
    "mode": "txt2img prompt-only (mira3.wf_photo)",
