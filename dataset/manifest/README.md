@@ -1,75 +1,100 @@
-# Mira dataset manifest — v2 (after gap3)
+# Mira dataset v4: final candidate for review (2026-12-13)
 
-**Not approved. No training until ChatGPT has reviewed the complete dataset.** All images are AI-generated (Mira is a synthetic character).
+**Status: awaiting ChatGPT's independent review and owner approval. No training has started.** All images are AI-generated; Mira is a synthetic character.
 
-- `manifest.json` / `manifest.csv` hold one row per selected image: id, status, group, preview, caption (exact format), source, HF original, full resolution, seed, settings, SFace and note.
-- `previews/<id>.jpg` is the per-image preview (1536 px long edge, JPEG q92). `previews/<id>.txt` holds its caption.
-- `build_manifest.py` and `manifest_src.json` are the caption source. The instance renders previews from them.
-- Full-resolution originals are on private HF, per the `origin_hf` column:
-  - v2 and v3 images: `yuvraj1205/mira-lora`
-  - Bank12, pilot, gap21 and gap3 images: `yuvraj1205/mira-flux-lora`
-  - All seeds, prompts (`gap21.json`, `gap3.json`) and scripts: `dataset/gap21_2026-12-13/` and `dataset/gap3_2026-12-13/`
+**Generation is stopped after gap4, by owner decision.** No further models will be downloaded and no further Blender experiments will run.
 
-## Counts (102; 84 is no longer a hard limit)
+## Files
 
-| Source | n |
+- **`manifest.json` / `manifest.csv`:** one row per image. Columns: id, status, split, group_id, val_category, caption (exact format), source, HF original, resolution, seed, settings, note.
+- **`previews/<id>.jpg` + `<id>.txt`:** a 1536 px preview and the caption of every image in the dataset.
+- **`rejected.json`:** every image removed in this round, with the reason.
+- **`inspect/p01–p27.jpg`:** inspection pages. Each image is shown full size, with a face/eye crop and both hand crops (RTMW whole-body keypoints).
+- **`neardup.json`:** the layout and colour similarity screen.
+- **`build_manifest.py` / `manifest_src.json`:** the source of every caption, rejection, group and split decision.
+- **Full-resolution training set on HF:** `yuvraj1205/mira-flux-lora:dataset/mira_v4_2026-12-13/` with `train/` and `val/` (PNG + .txt captions), the manifest, inspection pages and scripts.
+- **All generation seeds and prompts:** `dataset/gap21_2026-12-13`, `gap3_…` and `gap4_…`.
+
+## Counts
+
+**97 images: 85 train + 12 val.** 95 are kept; 2 are on hold (E01_2305 angry, E04_2303 sad), both in train.
+
+**Removed this round (14):**
+
+| Reason | Images |
 |---|---|
-| Owner-kept: v2 40, v3 8, Bank12 9 | 57 |
-| Pilot keeps (P1, P3, P4, P6) | 4 |
-| Pilot hold (P5 angry) | 1 |
-| gap21 picks | 19 |
-| gap3 picks | 21 |
+| Owner rejects (4) | P01_2303, E10_2303, E03_2303, P5_angry_2102 |
+| Inspection rejects (3) | G07_2201 (green-grey eyes); G08_2204 ("ZMIR" text on the shoe sole); S02_2403 (blue-grey eyes, and not a true profile) |
+| Near-duplicates (7) | G14, G15, P1, A04, G04, B03, bank12_04 (each listed with its pair and score) |
+
+**gap4:** 102 images generated, 9 selected. 2 of those were removed later: B03 as a near-duplicate, S02 for eye colour.
+
+## Inspection method
+
+**What I checked on every image:** the face and eye colour, both hands (via the crops), anatomy, body proportions and the framing against the caption.
+
+**Caption fixes:**
+- G01_2204: "neutral" → "annoyed expression".
+- G21_2204: "side profile" → "three-quarter view".
+- G25_2201: "neutral" → "slightly sad, looking down".
+- E05_2301: "facing the camera" → "three-quarter view".
+- P05_2301: "neutral" → "soft smile".
+- A04_2305: "head-to-ankle" (owner fix; the image was later removed as a near-duplicate).
+
+## Near-duplicates and grouping (no new model downloaded)
+
+**DINOv2 isn't cached on this instance.** Using it would need a download, which goes against the no-new-downloads instruction. Instead, the screen uses a 48×72 grayscale layout cosine plus an HSV colour-histogram correlation (`neardup.py`).
+- Every pair with layout similarity ≥ 0.85 was reviewed by eye. All 24 are listed in `neardup.json`.
+
+**Groups (union-find) link:**
+- v2 images with the same outfit (one session);
+- the v3 studio session;
+- the Bank12 session;
+- guide lineage (an image generated from another dataset image used as a guide);
+- remaining near-duplicate pairs.
+
+This gives 63 groups. Each group sits entirely in train or entirely in val.
+
+## Validation split: 12 categories, one independent group each, no leakage
+
+| Category | Image | Category | Image |
+|---|---|---|---|
+| front | G01_2204 | close-up | v2_025 |
+| three-quarter | G03_2201 | full body | P05_2301 |
+| side | v2_062 | happy | E09_2304 |
+| back | G10_2204 (back three-quarter) | angry | E02_2302 |
+| low | P3_low_2104 | sad | E05_2301 |
+| high | P4_high_2101 | surprised | G17_2204 |
+
+Every validation image is a single-member group: no seed variant, guide descendant or near-duplicate of it is in train.
 
 ## Coverage
 
-- **Shot size:** waist-up 40, full-body 35, close-up 17, thigh-up 10
-- **Orientation:** front 73, three-quarter 14, side profile 8, back three-quarter 4, back 3
-- **Camera height:** eye-level 91, high 4, slightly high 4 (close-ups), low 3
-- **Expression:** neutral 48, smile 32, laughing 5, sad 5, surprised 5, angry 4 (1 on hold), not visible 3
-- **Background:** studio 61, lifestyle 41
+**Train (85):**
 
-## gap3 (24 shots × 6 seeds = 144 images; all passed the NudeNet check)
+| Dimension | Counts |
+|---|---|
+| Shot size | waist-up 37, full-body 22, close-up 15, thigh-up 11 |
+| Orientation | front 61, three-quarter 13, back three-quarter 4, side profile 4, back 3 |
+| Camera height | eye-level 74, high 5, slightly high 4, low 2 |
+| Expression | neutral 35, smile 32, sad 6, laughing 5, surprised 3, angry 1 (E01, on hold), not visible 3 |
+| Background | studio 46, lifestyle 39 |
 
-**Picked:** 21 images, one per shot.
+**Validation (12):** full-body 8, close-up 2, waist-up 2; studio 10, lifestyle 2.
 
-**Rejected shots:**
-- **A01** (three-quarter, low angle, prompt-only): all 6 seeds came out front-facing at eye level. Prompt-only angle control failed again.
-- **A05** (low-angle waist-up, guided): hips and torso are distorted, which breaks the no-exaggerated-proportions rule.
-- **P02** (leaning on a wall): the lean pose was never achieved, and the best seed holds an object.
+## Open issues for the reviewer and owner
 
-**Guide-strength test** (shots that use a Bank12 photo as a pose guide: seeds 2301–03 at denoise 0.80, seeds 2304–06 at 0.88):
-- The camera angle held at both settings in all 5 guided shots.
-- At 0.88 the leggings and trousers follow the prompt (A02, A04, A06), and in A06 the whole outfit follows it.
-- The guide's white top still carries over in most shots, at both settings.
-- No identity loss was visible at 0.88.
-- **Conclusion: use 0.88 for guided shots from now on.**
-
-**Mirroring a guide photo** (A02, A07) reliably gives the opposite profile or three-quarter view.
-
-**Expressions:** the explicit prompt wording worked.
-- Angry: E01, E02, E03.
-- Sad: E04 (teary), E05 (looking down), E06 (hugging knees).
-- Surprised: E07, E10.
-- Laughing: E08.
-
-## Known weaknesses (for the reviewer)
-
-1. **The dataset is still mostly front-facing (73/102), with few low or high angles (3 and 4) and 3 back views.**
-   - Prompt-only angle requests (three-quarter, low, high) mostly come out front-facing. Captions describe what is actually visible, and the `note` column records each mismatch.
-2. **Guided images inherit the white top** (A02, A03, A04, A07, G04, G14, G15, G23, P1, P3, P4).
-   - Group them per guide so the train/val split has no leakage.
-3. **No three-quarter low-angle or three-quarter high-angle image exists yet.**
-   - Prompt-only generation fails for these, and Bank12 has no guide photo for them.
-4. **Captions for the 57 kept images were converted automatically from eye-checked labels.**
-   - Background and lighting for the lifestyle shots were inferred from the setting.
-5. **"Side profile" captions for gap3 don't say which way she faces.** I couldn't tell the direction reliably at preview size.
-6. **SFace scores are low on profiles and strong expressions,** so identity was judged by eye.
-7. **P6 is barefoot.**
-
-## Next
-
-1. **gap4:** three-quarter low and high angles, and more back views in varied outfits.
-   - Method: use the accepted gap3 images (A06, A07, A04) as guide photos at denoise 0.88, which gives new outfits and the same angle.
-   - Low and high camera angles are still needed. The next option is an official Z-Image ControlNet, after checking its licence.
-2. Run DINOv2 ≥ 0.90 near-duplicate and session grouping, then select 12 validation groups.
-3. ChatGPT reviews the complete dataset, then the owner approves, then training.
+1. **Angry is the weakest category.**
+   - Train holds only E01, which is on hold. E02 is held out for validation.
+   - If E01 is rejected, training has no angry examples at all.
+   - Option: move E02 into train and validate "angry" with prompts only.
+2. **Hair length differs between sets.**
+   - v2 lifestyle images have shoulder-length hair; the studio sets (v3, Bank12, gap) have a chin-length bob.
+   - Captions don't describe hair, so the LoRA may learn both lengths.
+   - Decide whether to caption hair length or accept both.
+3. **Face and eye variation between v2 and the studio images.**
+   - Studio images (Bank12, v3, gap) tend toward hazel eyes and a slightly different face shape from the v2 lifestyle photos, whose eyes are dark brown.
+   - Clear outliers (green, grey or blue eyes) were removed. Borderline hazel remains, e.g. G03, T02, G27.
+4. **Three-quarter low/high angles are still missing** (option 2 accepted). Low = 2 train images, high = 5.
+5. **"Back" validation uses a back three-quarter view.** The 3 true back views are all in train.
+6. **P6_walk_2104 is barefoot.**

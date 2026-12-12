@@ -11,6 +11,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g001",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -25,6 +27,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g001",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -39,6 +43,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g002",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -53,6 +59,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g003",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -67,6 +75,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g004",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -81,6 +91,9 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g005",
+  "split": "val",
+  "val_category": "close-up",
   "full_res": "1024x1280"
  },
  {
@@ -95,6 +108,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g006",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -109,6 +124,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g007",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -123,6 +140,9 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g008",
+  "split": "val",
+  "val_category": "side",
   "full_res": "1024x1280"
  },
  {
@@ -137,6 +157,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g009",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -151,6 +173,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g010",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -165,6 +189,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g011",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -179,6 +205,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g012",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -193,6 +221,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g013",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -207,6 +237,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g014",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -221,6 +253,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g015",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -235,6 +269,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g016",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -249,6 +285,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g017",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -263,6 +301,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g015",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -277,6 +317,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g006",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -291,6 +333,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g014",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -305,6 +349,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g018",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -319,6 +365,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g019",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -333,6 +381,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g020",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -347,6 +397,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g015",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -361,6 +413,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g021",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -375,6 +429,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g006",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -389,6 +445,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g022",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -403,6 +461,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g004",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -417,6 +477,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g023",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -431,6 +493,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g007",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -445,6 +509,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g024",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -459,6 +525,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g025",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -473,6 +541,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g026",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -487,6 +557,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g027",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -501,6 +573,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g028",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -515,6 +589,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g025",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -529,6 +605,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g003",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -543,6 +621,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g001",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -557,6 +637,8 @@
   "seed": null,
   "settings": "approved v2 dataset (Z-Image Turbo + mira_v2 LoRA; per-image seeds not recorded)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g002",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -571,6 +653,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -585,6 +669,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -599,6 +685,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -613,6 +701,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -627,6 +717,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g030",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -641,6 +733,8 @@
   "seed": 1010,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -655,6 +749,8 @@
   "seed": 1021,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -669,21 +765,9 @@
   "seed": 1030,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "1024x1280"
- },
- {
-  "id": "D_bank12_eye__bank12_04_s1041",
-  "status": "keep",
-  "group": "D_bank12_eye",
-  "source": "bank12/04_s1041.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:bank/mira/validation/04_s1041.png",
-  "face_sface": 0.329,
-  "caption": "zmira, full-body photo, three-quarter view, looking toward the camera, eye-level, neutral expression, standing, wearing a white T-shirt, blue jeans and white sneakers, seamless white studio background, soft diffused studio lighting.",
-  "caption_old": "zmira, full-body photo, head to feet, three-quarter view, neutral expression, standing, wearing a white t-shirt, blue jeans and white sneakers, plain white studio",
-  "seed": 1041,
-  "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
-  "caption_check": "auto-converted from eye-checked labels",
-  "full_res": "832x1248"
  },
  {
   "id": "D_bank12_eye__bank12_05_s1051",
@@ -697,6 +781,8 @@
   "seed": 1051,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "832x1248"
  },
  {
@@ -711,6 +797,8 @@
   "seed": 1060,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "832x1248"
  },
  {
@@ -725,6 +813,8 @@
   "seed": 1091,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "944x1104"
  },
  {
@@ -739,6 +829,8 @@
   "seed": 1111,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "944x1104"
  },
  {
@@ -753,6 +845,8 @@
   "seed": 1121,
   "settings": "Bank12 validation run 2026-12-12, bank/bank12.py (seed in filename)",
   "caption_check": "auto-converted from eye-checked labels",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "944x1104"
  },
  {
@@ -767,6 +861,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -781,6 +877,8 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -795,27 +893,9 @@
   "seed": null,
   "settings": "v3 dataset (Z-Image Turbo + mira_v2 LoRA; seeds in v3 run logs)",
   "caption_check": "auto-converted from eye-checked labels; lighting/background inferred from setting",
+  "group_id": "g029",
+  "split": "train",
   "full_res": "1024x1280"
- },
- {
-  "id": "P1_side_2102",
-  "status": "keep",
-  "group": "gap_pilot",
-  "source": "gap_pilot/P1_side_2102.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap_pilot_2026-12-13/P1_side_2102.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, side profile facing frame right, looking forward, eye-level, neutral expression, standing with arms at her sides, wearing a fitted white T-shirt, slate-blue leggings and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2102,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "img2img Bank12 guide (mira3.wf_refine)",
-   "guide": "05_s1051",
-   "denoise": 0.8,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "guide outfit copied; SFace unreliable on profile",
-  "full_res": "832x1248"
  },
  {
   "id": "P3_low_2104",
@@ -835,6 +915,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g032",
+  "split": "val",
+  "val_category": "low",
   "full_res": "832x1248"
  },
  {
@@ -855,27 +938,10 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g033",
+  "split": "val",
+  "val_category": "high",
   "full_res": "832x1248"
- },
- {
-  "id": "P5_angry_2102",
-  "status": "hold",
-  "group": "gap_pilot",
-  "source": "gap_pilot/P5_angry_2102.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap_pilot_2026-12-13/P5_angry_2102.png",
-  "face_sface": null,
-  "caption": "zmira, waist-up photo, facing the camera, looking at the camera, eye-level, angry expression, arms crossed, wearing a fitted beige T-shirt and black jeans, seamless white studio background, soft diffused lighting.",
-  "seed": 2102,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "HOLD: owner full-res review pending",
-  "full_res": "1024x1280"
  },
  {
   "id": "P6_walk_2104",
@@ -895,6 +961,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "barefoot",
+  "group_id": "g034",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -904,7 +972,7 @@
   "source": "gap21/G01_2204.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G01_2204.png",
   "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, neutral expression, standing relaxed, wearing a fitted black T-shirt, grey leggings and white sneakers, seamless white studio background, soft diffused lighting.",
+  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, annoyed expression, standing relaxed, wearing a fitted black T-shirt, grey leggings and white sneakers, seamless white studio background, soft diffused lighting.",
   "seed": 2204,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -914,7 +982,10 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested walking; came out standing",
+  "note": "requested walking; came out standing; caption corrected on inspection",
+  "group_id": "g035",
+  "split": "val",
+  "val_category": "front",
   "full_res": "896x1344"
  },
  {
@@ -935,26 +1006,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested side profile; came out three-quarter",
-  "full_res": "896x1344"
- },
- {
-  "id": "G04_2203",
-  "status": "keep",
-  "group": "gap21",
-  "source": "gap21/G04_2203.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G04_2203.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, low angle, neutral expression, standing with feet apart, wearing a fitted white T-shirt, blue jeans and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2203,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "img2img Bank12 guide (mira3.wf_refine)",
-   "guide": "07_s1070",
-   "denoise": 0.8,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "guide outfit copied",
+  "group_id": "g036",
+  "split": "val",
+  "val_category": "three-quarter",
   "full_res": "896x1344"
  },
  {
@@ -975,6 +1029,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g037",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -995,46 +1051,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested three-quarter; came out front",
-  "full_res": "896x1344"
- },
- {
-  "id": "G07_2201",
-  "status": "keep",
-  "group": "gap21",
-  "source": "gap21/G07_2201.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G07_2201.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, three-quarter view, looking toward the camera, eye-level, neutral expression, sitting on a white chair, wearing a fitted grey T-shirt, black leggings and white sneakers, seamless grey studio background, soft diffused lighting.",
-  "seed": 2201,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "requested right profile; came out three-quarter",
-  "full_res": "896x1344"
- },
- {
-  "id": "G08_2204",
-  "status": "keep",
-  "group": "gap21",
-  "source": "gap21/G08_2204.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G08_2204.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, laughing, sitting cross-legged on the floor, wearing a black tank top, grey leggings and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2204,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "",
+  "group_id": "g038",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1055,6 +1073,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "no face; 4 seeds near-identical",
+  "group_id": "g039",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1075,46 +1095,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
-  "full_res": "896x1344"
- },
- {
-  "id": "G14_2201",
-  "status": "keep",
-  "group": "gap21",
-  "source": "gap21/G14_2201.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G14_2201.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking down, high angle, neutral expression, standing, wearing a fitted white T-shirt, blue jeans and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2201,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "img2img Bank12 guide (mira3.wf_refine)",
-   "guide": "08_s1080",
-   "denoise": 0.8,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter + looking up; came out front, eyes down",
-  "full_res": "896x1344"
- },
- {
-  "id": "G15_2204",
-  "status": "keep",
-  "group": "gap21",
-  "source": "gap21/G15_2204.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G15_2204.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, side profile facing frame left, looking forward, eye-level, neutral expression, standing with arms at her sides, wearing a fitted white T-shirt, blue jeans and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2204,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "img2img Bank12 guide (mira3.wf_refine)",
-   "guide": "05_s1051",
-   "denoise": 0.8,
-   "prompt": "see gap21.json / pilot.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "requested arms crossed; arms down. SFace unreliable on profile",
+  "group_id": "g040",
+  "split": "val",
+  "val_category": "back",
   "full_res": "896x1344"
  },
  {
@@ -1135,6 +1118,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "sad weak; requested three-quarter, came out front",
+  "group_id": "g041",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1155,6 +1140,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g042",
+  "split": "val",
+  "val_category": "surprised",
   "full_res": "896x1344"
  },
  {
@@ -1175,6 +1163,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g043",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1184,7 +1174,7 @@
   "source": "gap21/G21_2204.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G21_2204.png",
   "face_sface": null,
-  "caption": "zmira, thigh-up photo, side profile facing frame left, looking toward the camera, eye-level, neutral expression, standing, wearing a fitted black T-shirt and blue jeans, seamless grey studio background, soft diffused lighting.",
+  "caption": "zmira, thigh-up photo, three-quarter view, looking at the camera, eye-level, neutral expression, standing, wearing a fitted black T-shirt and blue jeans, seamless grey studio background, soft diffused lighting.",
   "seed": 2204,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -1194,7 +1184,9 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "head turned toward camera, not pure profile",
+  "note": "head turned toward camera, not pure profile; caption corrected on inspection",
+  "group_id": "g044",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1215,6 +1207,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "same guide/outfit as G04 -> same group",
+  "group_id": "g045",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1224,7 +1218,7 @@
   "source": "gap21/G25_2201.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap21_2026-12-13/G25_2201.png",
   "face_sface": null,
-  "caption": "zmira, waist-up photo, three-quarter view, looking at the camera, eye-level, neutral expression, standing, wearing a fitted navy T-shirt, seamless grey studio background, soft diffused lighting.",
+  "caption": "zmira, waist-up photo, three-quarter view, looking down, eye-level, slightly sad expression, standing, wearing a fitted navy T-shirt, seamless grey studio background, soft diffused lighting.",
   "seed": 2201,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -1234,7 +1228,9 @@
    "prompt": "see gap21.json / pilot.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested sad, eyes down; came out neutral",
+  "note": "requested sad, eyes down; came out neutral; caption corrected on inspection",
+  "group_id": "g046",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1255,6 +1251,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1275,6 +1273,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested three-quarter; came out front",
+  "group_id": "g047",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1295,6 +1295,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "guide top colour copied; 0.88 freed leggings colour",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1315,27 +1317,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "guide top copied",
+  "group_id": "g031",
+  "split": "train",
   "full_res": "1024x1280"
- },
- {
-  "id": "A04_2305",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/A04_2305.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/A04_2305.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, back view, head facing away, eye-level, standing, wearing a fitted white T-shirt, charcoal leggings and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2305,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "img2img Bank12 guide (mira3.wf_refine)",
-   "guide": "06_s1060",
-   "denoise": 0.88,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "0.88 freed leggings; top still guide white",
-  "full_res": "896x1344"
  },
  {
   "id": "A06_2304",
@@ -1355,6 +1339,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "0.88: outfit fully as prompted",
+  "group_id": "g048",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1375,6 +1361,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "mirrored guide gives opposite three-quarter",
+  "group_id": "g048",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1395,11 +1383,13 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested three-quarter; came out front high angle",
+  "group_id": "g049",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
   "id": "E01_2305",
-  "status": "keep",
+  "status": "hold",
   "group": "gap3",
   "source": "gap3/E01_2305.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E01_2305.png",
@@ -1414,7 +1404,9 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "",
+  "note": "owner hold for review",
+  "group_id": "g050",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1435,31 +1427,14 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested three-quarter; came out front",
+  "group_id": "g051",
+  "split": "val",
+  "val_category": "angry",
   "full_res": "1024x1280"
  },
  {
-  "id": "E03_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/E03_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E03_2303.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, angry expression, standing with arms crossed, wearing a fitted grey T-shirt, navy leggings and white sneakers, seamless white studio background, soft diffused lighting.",
-  "seed": 2303,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "",
-  "full_res": "896x1344"
- },
- {
   "id": "E04_2303",
-  "status": "keep",
+  "status": "hold",
   "group": "gap3",
   "source": "gap3/E04_2303.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E04_2303.png",
@@ -1474,7 +1449,9 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "",
+  "note": "owner hold for review",
+  "group_id": "g052",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1484,7 +1461,7 @@
   "source": "gap3/E05_2301.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E05_2301.png",
   "face_sface": null,
-  "caption": "zmira, waist-up photo, facing the camera, looking down, eye-level, sad expression, standing, wearing a fitted beige T-shirt, seamless grey studio background, soft diffused lighting.",
+  "caption": "zmira, waist-up photo, three-quarter view, looking down, eye-level, sad expression, standing, wearing a fitted beige T-shirt, seamless grey studio background, soft diffused lighting.",
   "seed": 2301,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -1494,7 +1471,10 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter; came out front",
+  "note": "requested three-quarter; came out front; caption corrected on inspection",
+  "group_id": "g053",
+  "split": "val",
+  "val_category": "sad",
   "full_res": "1024x1280"
  },
  {
@@ -1515,6 +1495,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g054",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1535,6 +1517,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g055",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1555,6 +1539,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g056",
+  "split": "train",
   "full_res": "1024x1280"
  },
  {
@@ -1575,46 +1561,9 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
-  "full_res": "896x1344"
- },
- {
-  "id": "E10_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/E10_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/E10_2303.png",
-  "face_sface": null,
-  "caption": "zmira, waist-up photo, facing the camera, looking at the camera, eye-level, surprised expression, standing, wearing a fitted black T-shirt and blue jeans, seamless white studio background, soft diffused lighting.",
-  "seed": 2303,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "requested thigh-up; framed waist-up",
-  "full_res": "1024x1280"
- },
- {
-  "id": "P01_2303",
-  "status": "keep",
-  "group": "gap3",
-  "source": "gap3/P01_2303.png",
-  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/P01_2303.png",
-  "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, soft smile, sitting on a white stool with hands clasped, wearing a fitted grey T-shirt, black jeans and white sneakers, seamless grey studio background, soft diffused lighting.",
-  "seed": 2303,
-  "settings": {
-   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
-   "mode": "txt2img prompt-only (mira3.wf_photo)",
-   "guide": null,
-   "denoise": 1.0,
-   "prompt": "see gap3.json on HF"
-  },
-  "caption_check": "written by eye from 1024px view",
-  "note": "",
+  "group_id": "g057",
+  "split": "val",
+  "val_category": "happy",
   "full_res": "896x1344"
  },
  {
@@ -1635,6 +1584,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g058",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1655,6 +1606,8 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "",
+  "group_id": "g059",
+  "split": "train",
   "full_res": "896x1344"
  },
  {
@@ -1664,7 +1617,7 @@
   "source": "gap3/P05_2301.png",
   "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap3_2026-12-13/P05_2301.png",
   "face_sface": null,
-  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, neutral expression, stretching both arms overhead, wearing a charcoal athletic tank top, black leggings and white sneakers, seamless grey studio background, soft diffused lighting.",
+  "caption": "zmira, full-body photo, facing the camera, looking at the camera, eye-level, soft smile, stretching both arms overhead, wearing a charcoal athletic tank top, black leggings and white sneakers, seamless grey studio background, soft diffused lighting.",
   "seed": 2301,
   "settings": {
    "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
@@ -1674,7 +1627,10 @@
    "prompt": "see gap3.json on HF"
   },
   "caption_check": "written by eye from 1024px view",
-  "note": "requested three-quarter; came out front",
+  "note": "requested three-quarter; came out front; caption corrected on inspection",
+  "group_id": "g060",
+  "split": "val",
+  "val_category": "full body",
   "full_res": "896x1344"
  },
  {
@@ -1695,6 +1651,162 @@
   },
   "caption_check": "written by eye from 1024px view",
   "note": "requested legs to one side; came out cross-legged",
+  "group_id": "g061",
+  "split": "train",
+  "full_res": "896x1344"
+ },
+ {
+  "id": "B02_2403",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/B02_2403.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/B02_2403.png",
+  "face_sface": null,
+  "caption": "zmira, full-body photo, back view, head facing away, eye-level, standing, wearing a white racerback athletic tank top, black leggings and white sneakers, seamless light grey studio background, soft diffused lighting.",
+  "seed": 2403,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "img2img own-dataset guide (mira3.wf_refine)",
+   "guide": "gap21/G09_2201",
+   "denoise": 0.88,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "",
+  "group_id": "g039",
+  "split": "train",
+  "full_res": "896x1344"
+ },
+ {
+  "id": "B04_2405",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/B04_2405.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/B04_2405.png",
+  "face_sface": null,
+  "caption": "zmira, full-body photo, back three-quarter view, looking back over her shoulder, eye-level, neutral expression, standing, wearing a fitted dark grey T-shirt, black leggings and white sneakers, seamless white studio background, soft diffused lighting.",
+  "seed": 2405,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "img2img own-dataset guide (mira3.wf_refine)",
+   "guide": "gap21/G05_2202 mirrored",
+   "denoise": 0.88,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "",
+  "group_id": "g037",
+  "split": "train",
+  "full_res": "896x1344"
+ },
+ {
+  "id": "H02_2406",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/H02_2406.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/H02_2406.png",
+  "face_sface": null,
+  "caption": "zmira, full-body photo, facing the camera, looking up at the camera, high angle, laughing, standing, wearing a fitted grey T-shirt, navy leggings and white sneakers, seamless grey studio background, soft diffused lighting.",
+  "seed": 2406,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "txt2img prompt-only (mira3.wf_photo)",
+   "guide": null,
+   "denoise": 1.0,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "",
+  "group_id": "g062",
+  "split": "train",
+  "full_res": "896x1344"
+ },
+ {
+  "id": "H03_2404",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/H03_2404.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/H03_2404.png",
+  "face_sface": null,
+  "caption": "zmira, waist-up photo, facing the camera, looking up at the camera, high angle, happy smile, standing, wearing a fitted olive T-shirt, seamless white studio background, soft diffused lighting.",
+  "seed": 2404,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "txt2img prompt-only (mira3.wf_photo)",
+   "guide": null,
+   "denoise": 1.0,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "",
+  "group_id": "g063",
+  "split": "train",
+  "full_res": "1024x1280"
+ },
+ {
+  "id": "H04_2403",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/H04_2403.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/H04_2403.png",
+  "face_sface": null,
+  "caption": "zmira, full-body photo, facing the camera, looking up at the camera, high angle, sad expression, standing, wearing a fitted beige T-shirt, blue jeans and white sneakers, seamless white studio background, soft diffused lighting.",
+  "seed": 2403,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "img2img own-dataset guide (mira3.wf_refine)",
+   "guide": "gap3/A08_2304",
+   "denoise": 0.88,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "same guide layout as A08 -> same group",
+  "group_id": "g049",
+  "split": "train",
+  "full_res": "896x1344"
+ },
+ {
+  "id": "L03_2401",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/L03_2401.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/L03_2401.png",
+  "face_sface": null,
+  "caption": "zmira, thigh-up photo, facing the camera, looking at the camera, low angle, neutral expression, standing, wearing a fitted olive T-shirt and black jeans, seamless light grey studio background, soft diffused lighting.",
+  "seed": 2401,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "img2img own-dataset guide (mira3.wf_refine)",
+   "guide": "gap21/G23_2204",
+   "denoise": 0.88,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "same guide layout as G23 -> same group",
+  "group_id": "g045",
+  "split": "train",
+  "full_res": "1024x1280"
+ },
+ {
+  "id": "T02_2401",
+  "status": "keep",
+  "group": "gap4",
+  "source": "gap4/T02_2401.png",
+  "origin_hf": "yuvraj1205/mira-flux-lora:dataset/gap4_2026-12-13/T02_2401.png",
+  "face_sface": null,
+  "caption": "zmira, full-body photo, three-quarter view, looking at the camera, eye-level, soft smile, standing, wearing a fitted pink T-shirt, black jeans and white sneakers, seamless grey studio background, soft diffused lighting.",
+  "seed": 2401,
+  "settings": {
+   "recipe": "Z-Image Turbo bf16 + mira_v2 1.0 + REALSTAGRAM_ZIMG 0.4, 8 steps, cfg 1, face_detail v2 1.0 denoise 0.5",
+   "mode": "img2img own-dataset guide (mira3.wf_refine)",
+   "guide": "gap3/A06_2304 mirrored",
+   "denoise": 0.88,
+   "prompt": "see gap4.json on HF"
+  },
+  "caption_check": "written by eye from 1024px view",
+  "note": "",
+  "group_id": "g048",
+  "split": "train",
   "full_res": "896x1344"
  }
 ]
