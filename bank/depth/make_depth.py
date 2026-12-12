@@ -16,7 +16,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 
 # ---------------------------------------------------------------- mannequin (metaballs, Z up, front = -Y)
-mb = bpy.data.metaballs.new("body"); mb.resolution = 0.008; mb.render_resolution = 0.006; mb.threshold = 0.6
+mb = bpy.data.metaballs.new("body"); mb.resolution = 0.008; mb.render_resolution = 0.006; mb.threshold = 0.35
 body = bpy.data.objects.new("body", mb); sc.collection.objects.link(body)
 
 def ball(p, r, kind="BALL", size=None):
@@ -50,10 +50,10 @@ bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 0, 0))
 
 # ---------------------------------------------------------------- cameras: name -> (azimuth deg from front, height m, look-at z, distance m, lens mm)
 CAMS = {
-    "q_low_R":  (40, 0.30, 0.95, 3.1, 30),
-    "q_low_L":  (-40, 0.30, 0.95, 3.1, 30),
-    "q_high_R": (40, 3.00, 0.70, 2.9, 30),
-    "q_high_L": (-40, 3.00, 0.70, 2.9, 30),
+    "q_low_R":  (45, 0.25, 1.00, 2.05, 28),
+    "q_low_L":  (-45, 0.25, 1.00, 2.05, 28),
+    "q_high_R": (45, 2.70, 0.70, 1.85, 28),
+    "q_high_L": (-45, 2.70, 0.70, 1.85, 28),
 }
 
 # ---------------------------------------------------------------- render: Cycles Z pass -> map range -> PNG
@@ -73,8 +73,8 @@ for name, (az, hgt, look_z, dist, lens) in CAMS.items():
     d = Vector((0, 0, look_z)) - cam.location
     cam.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
     cam_data.lens = lens; cam_data.sensor_width = 36
-    near = (cam.location - Vector((0, 0, 0.85))).length - 0.6
-    mr.inputs["From Min"].default_value = near; mr.inputs["From Max"].default_value = near + 3.0
+    near = (cam.location - Vector((0, 0, 0.85))).length - 0.45
+    mr.inputs["From Min"].default_value = near; mr.inputs["From Max"].default_value = near + 1.6
     sc.render.filepath = f"{OUT}/{name}.png"
     bpy.ops.render.render(write_still=True)
     print("DEPTH", name, round(near, 2))
