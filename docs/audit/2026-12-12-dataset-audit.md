@@ -74,3 +74,46 @@ Head view from face landmarks; shot size, emotion, pose and camera height from c
 If everything in A-E is kept: 58 front, 12 three-quarter, 2 side, 1 back, 1 low, 1 high; 30 close-up, 16 medium,
 27 full body; one each of happy, angry, sad, surprised. Still thin or missing even then: side, back, low and high
 angles; strong emotions (one example each is not enough for a LoRA); walking and sitting poses.
+
+## Owner selection (2026-12-13) - 57 provisional + 4 on hold
+Kept: A all 40; B d051, d070, d102, d112, l035; C all 4; D 04_s1041, 05_s1051, 09_s1091, 11_s1111, 12_s1121;
+E d024, d034, d094. Hold: Bank12 07_s1070, 08_s1080; v3 d013, d044. Excluded: the other 12.
+`dataset/candidates_2026-12-12/selection.csv` now has a `status` column (keep / hold / exclude) and, for every kept
+image, labels re-checked by eye plus a corrected training caption. Shot sizes were wrong for many images: most v2
+"full-body" captions are waist-up or thigh-up; only the 5 Bank12 studio shots show her head to feet.
+
+### Coverage of the 57 (labels checked by eye)
+| | Have | Target in 84 (72 train + 12 val) | Missing |
+|---|---|---|---|
+| Front | 46 | ~46 | 0 (enough) |
+| Three-quarter | 6 | 14 | 8 |
+| Side profile | 2 | 8 | 6 |
+| Back / back three-quarter | 3 | 6 | 3 |
+| Close-up / waist-up / thigh-up / full body | 12 / 34 / 6 / 5 | 14 / 36 / 10 / 24 | 2 / 2 / 4 / 19 |
+| Low angle | 0 (hold: 1) | 6 | 6 |
+| High angle | 5 (1 high + 4 slightly high) (hold: 1) | 8 | 3 |
+| Neutral / soft smile / smile | 28 / 19 / 6 | enough | 0 |
+| Laughing / happy | 2 | 6 | 4 |
+| Angry | 0 | 4 | 4 |
+| Sad | 1 | 4 | 3 |
+| Surprised | 1 | 4 | 3 |
+| Serious | 0 | 3 | 3 |
+| Selfie / standing / sitting / walking | 23 / 24 / 9 / 1 | fewer selfies; walking 6, full-body sitting 4 | walking 5, sitting 3 |
+
+### Gap: 27 new images (23 if all 4 held images are approved)
+Each new shot covers several gaps at once (all on her v2 face and body; plain background or simple real scenes):
+| # | Shot | Covers |
+|---|---|---|
+| 1-4 | full body walking: front, three-quarter, side, low angle | full body, walking, side, three-quarter, low |
+| 5-6 | full body sitting: three-quarter, side | full body, sitting, angles |
+| 7-9 | full body standing: back three-quarter looking over shoulder, high angle, low angle three-quarter | back, high, low |
+| 10-12 | thigh-up: three-quarter laughing, side neutral, front serious | thigh-up, emotions, side |
+| 13-16 | close-up: angry front, angry three-quarter, sad three-quarter, surprised three-quarter | strong emotions + angles |
+| 17-19 | close-up side profile: neutral, soft smile, laughing | side profile |
+| 20-22 | waist-up: angry front, sad front, serious three-quarter | strong emotions |
+| 23-25 | high angle waist-up happy, high angle close-up neutral, low angle waist-up serious | camera height |
+| 26-27 | full body back view standing, full body front low angle | back, low, full body |
+
+Validation (12): proposed after the 84 are complete - one per main category (front, three-quarter, side, back,
+low, high, close-up, full body, happy, angry, sad, surprised), never used in training.
+No generation or training until the owner approves this list.
