@@ -144,6 +144,66 @@ M=[m for m in M if m['id'] not in REJECT]
 for m in M:
     if m['id'] in HOLD: m['status']='hold'; m['note']=(m.get('note','')+'; owner hold for review').strip('; ')
     if m['id']=='A04_2305': m['caption']=m['caption'].replace('full-body photo','head-to-ankle photo'); m['note']+='; feet cropped at the shoes (owner framing fix)'
+
+# --- individual inspection 2026-12-13 (face / eyes / hands / anatomy pages, bench inspect p01-p27)
+INSPECT_REJECT={'G07_2201':'eye colour drift: light green-grey eyes (Mira: brown/hazel)',
+ 'G08_2204':'text artefact: "ZMIR" printed on the sneaker sole',
+ 'S02_2403':'eye colour drift: blue-grey eyes; head turned to camera, not a profile'}
+REJECTED+=[dict(id=m['id'],source=m['source'],reason=INSPECT_REJECT[m['id']]) for m in M if m['id'] in INSPECT_REJECT]
+M=[m for m in M if m['id'] not in INSPECT_REJECT]
+CAPFIX={'G01_2204':('neutral expression','annoyed expression'),
+ 'G21_2204':('side profile facing frame left, looking toward the camera','three-quarter view, looking at the camera'),
+ 'E05_2301':('waist-up photo, facing the camera','waist-up photo, three-quarter view'),
+ 'P05_2301':('eye-level, neutral expression, stretching','eye-level, soft smile, stretching'),
+ 'G25_2201':('looking at the camera, eye-level, neutral expression','looking down, eye-level, slightly sad expression')}
+for m in M:
+    if m['id'] in CAPFIX:
+        a,b=CAPFIX[m['id']]; assert a in m['caption'],m['id']; m['caption']=m['caption'].replace(a,b); m['note']=(m.get('note','')+'; caption corrected on inspection').strip('; ')
+
+# --- near-duplicate removal (layout >= 0.90 screen, dataset/manifest/neardup.json; decided by eye 2026-12-13)
+NEARDUP={'G14_2201':'near-dup of P4_high_2101 (layout 0.970, colour 0.942)',
+ 'G15_2204':'near-dup of bank12 05 (layout 0.971, same white tee/jeans profile)',
+ 'P1_side_2102':'near-dup of bank12 05 (layout 0.982)',
+ 'A04_2305':'near-dup of bank12 06 back view (layout 0.961)',
+ 'G04_2203':'near-dup of P3_low_2104 (layout 0.948); copies pose-ref 07',
+ 'B03_2404':'near-dup of G10_2204 (layout 0.925, colour 0.973)',
+ 'D_bank12_eye__bank12_04_s1041':'near-dup of A06_2304 (layout 0.912); A06 keeps the angle with a new outfit'}
+REJECTED+=[dict(id=m['id'],source=m['source'],reason=NEARDUP[m['id']]) for m in M if m['id'] in NEARDUP]
+M=[m for m in M if m['id'] not in NEARDUP]
+
+# --- groups (union-find): same v2 outfit session, v3 studio session, Bank12 session, near-dup / guide-lineage pairs
+par={m['id']:m['id'] for m in M}
+def f(x):
+    while par[x]!=x: par[x]=par[par[x]]; x=par[x]
+    return x
+def u(a,b):
+    if a in par and b in par: par[f(a)]=f(b)
+import re as _re
+by={}
+for m in M:
+    if m['source'].startswith('v2'): key='v2:'+_re.search(r'wearing (.+?), [^,]+ background',m['caption']).group(1)
+    elif m['source'].startswith('v3') and 'studio' in m['caption']: key='v3studio'
+    elif m['source'].startswith('bank12'): key='bank12'
+    else: key=None
+    if key: by.setdefault(key,[]).append(m['id'])
+for ids in by.values():
+    for x in ids[1:]: u(ids[0],x)
+LINK=[('gap3/A08_2304','H04_2403'),('G23_2204','L03_2401'),('G09_2201','B02_2403'),('G05_2202','B04_2405'),('A06_2304','T02_2401'),
+      ('D_bank12_eye__bank12_05_s1051','A02_2304'),('D_bank12_eye__bank12_05_s1051','A03_2301'),('D_bank12_eye__bank12_05_s1051','S02_2403'),('D_bank12_eye__bank12_05_s1051','G26_2202'),
+      ('B_v3_pass__v3_d070','E_v3_borderline_3q__v3_d024'),('A06_2304','A07_2305')]
+for a,b in LINK: u(a.split('/')[-1],b)
+gid={}
+for m in M:
+    r=f(m['id']); gid.setdefault(r,'g%03d'%(len(gid)+1)); m['group_id']=gid[r]
+
+# --- validation: 12 categories, one independent group each (all members of the group go to val)
+VAL={'front':'G01_2204','three-quarter':'G03_2201','side':'A_core_v2__v2_062','back':'G10_2204','low':'P3_low_2104','high':'P4_high_2101',
+     'close-up':'A_core_v2__v2_025','full body':'P05_2301','happy':'E09_2304','angry':'E02_2302','sad':'E05_2301','surprised':'G17_2204'}
+vg={next(m['group_id'] for m in M if m['id']==v):cat for cat,v in VAL.items()}
+for m in M:
+    m['split']='val' if m['group_id'] in vg else 'train'
+    if m['split']=='val': m['val_category']=vg[m['group_id']]
+
 json.dump(REJECTED,open('/home/claude/work/rejected.json','w'),indent=1)
 json.dump(M,open('/home/claude/work/manifest.json','w'),indent=1)
 print(len(M))

@@ -18,5 +18,55 @@
   "id": "P01_2303",
   "source": "gap3/P01_2303.png",
   "reason": "owner reject"
+ },
+ {
+  "id": "G07_2201",
+  "source": "gap21/G07_2201.png",
+  "reason": "eye colour drift: light green-grey eyes (Mira: brown/hazel)"
+ },
+ {
+  "id": "G08_2204",
+  "source": "gap21/G08_2204.png",
+  "reason": "text artefact: \"ZMIR\" printed on the sneaker sole"
+ },
+ {
+  "id": "S02_2403",
+  "source": "gap4/S02_2403.png",
+  "reason": "eye colour drift: blue-grey eyes; head turned to camera, not a profile"
+ },
+ {
+  "id": "D_bank12_eye__bank12_04_s1041",
+  "source": "bank12/04_s1041.png",
+  "reason": "near-dup of A06_2304 (layout 0.912); A06 keeps the angle with a new outfit"
+ },
+ {
+  "id": "P1_side_2102",
+  "source": "gap_pilot/P1_side_2102.png",
+  "reason": "near-dup of bank12 05 (layout 0.982)"
+ },
+ {
+  "id": "G04_2203",
+  "source": "gap21/G04_2203.png",
+  "reason": "near-dup of P3_low_2104 (layout 0.948); copies pose-ref 07"
+ },
+ {
+  "id": "G14_2201",
+  "source": "gap21/G14_2201.png",
+  "reason": "near-dup of P4_high_2101 (layout 0.970, colour 0.942)"
+ },
+ {
+  "id": "G15_2204",
+  "source": "gap21/G15_2204.png",
+  "reason": "near-dup of bank12 05 (layout 0.971, same white tee/jeans profile)"
+ },
+ {
+  "id": "A04_2305",
+  "source": "gap3/A04_2305.png",
+  "reason": "near-dup of bank12 06 back view (layout 0.961)"
+ },
+ {
+  "id": "B03_2404",
+  "source": "gap4/B03_2404.png",
+  "reason": "near-dup of G10_2204 (layout 0.925, colour 0.973)"
  }
 ]
