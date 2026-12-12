@@ -35,6 +35,21 @@
   "reason": "eye colour drift: blue-grey eyes; head turned to camera, not a profile"
  },
  {
+  "id": "E01_2305",
+  "source": "gap3/E01_2305.png",
+  "reason": "owner reject (round 2)"
+ },
+ {
+  "id": "E04_2303",
+  "source": "gap3/E04_2303.png",
+  "reason": "owner reject (round 2)"
+ },
+ {
+  "id": "T02_2401",
+  "source": "gap4/T02_2401.png",
+  "reason": "owner reject (round 2)"
+ },
+ {
   "id": "D_bank12_eye__bank12_04_s1041",
   "source": "bank12/04_s1041.png",
   "reason": "near-dup of A06_2304 (layout 0.912); A06 keeps the angle with a new outfit"

@@ -160,6 +160,24 @@ for m in M:
     if m['id'] in CAPFIX:
         a,b=CAPFIX[m['id']]; assert a in m['caption'],m['id']; m['caption']=m['caption'].replace(a,b); m['note']=(m.get('note','')+'; caption corrected on inspection').strip('; ')
 
+# --- owner review round 2 (2026-12-13)
+OWNER2={'E01_2305':'owner reject (round 2)','E04_2303':'owner reject (round 2)','T02_2401':'owner reject (round 2)'}
+REJECTED+=[dict(id=m['id'],source=m['source'],reason=OWNER2[m['id']]) for m in M if m['id'] in OWNER2]
+M=[m for m in M if m['id'] not in OWNER2]
+for m in M:
+    if m['id']=='G27_2203':
+        a='close-up photo, facing the camera, looking at the camera'; assert a in m['caption']
+        m['caption']=m['caption'].replace(a,'close-up photo, three-quarter view, looking off to the side'); m['note']=(m.get('note','')+'; head orientation corrected (owner)').strip('; ')
+# hair length, checked by eye on hair sheets h01-h09 (actual visible length)
+LONG={'v2_016','v2_022','v2_058','v2_062','v2_123','v2_132','v2_156','v2_168','v2_172','v2_178','v2_181'}
+BOB={'v2_069','v2_070','v2_073','v2_080','v2_083','v2_092','v2_104','v2_162','v2_163','v3_d102','v3_l035','v3_d024','v3_d034','v3_d094'}
+SHOULDER={'v2_001','v2_007','v2_011','v2_025','v2_052','v2_064','v2_072','v2_095','v2_097','v2_100','v2_106','v2_112','v2_121','v2_130','v2_140','v2_144','v2_145','v2_151','v2_157','v2_192','v3_d051','v3_d070','v3_d112'}
+for m in M:
+    key=m['id'].split('__')[-1]
+    hair='long straight hair past her shoulders' if key in LONG else 'shoulder-length straight hair' if key in SHOULDER else 'a chin-length bob'
+    if m['source'].split('/')[0] in ('v2','v3'): assert key in LONG|BOB|SHOULDER, key
+    m['hair']=hair; m['caption']=m['caption'].replace(', wearing ', f', with {hair}, wearing ',1)
+
 # --- near-duplicate removal (layout >= 0.90 screen, dataset/manifest/neardup.json; decided by eye 2026-12-13)
 NEARDUP={'G14_2201':'near-dup of P4_high_2101 (layout 0.970, colour 0.942)',
  'G15_2204':'near-dup of bank12 05 (layout 0.971, same white tee/jeans profile)',
@@ -188,17 +206,30 @@ for m in M:
     if key: by.setdefault(key,[]).append(m['id'])
 for ids in by.values():
     for x in ids[1:]: u(ids[0],x)
-LINK=[('gap3/A08_2304','H04_2403'),('G23_2204','L03_2401'),('G09_2201','B02_2403'),('G05_2202','B04_2405'),('A06_2304','T02_2401'),
-      ('D_bank12_eye__bank12_05_s1051','A02_2304'),('D_bank12_eye__bank12_05_s1051','A03_2301'),('D_bank12_eye__bank12_05_s1051','S02_2403'),('D_bank12_eye__bank12_05_s1051','G26_2202'),
-      ('B_v3_pass__v3_d070','E_v3_borderline_3q__v3_d024'),('A06_2304','A07_2305')]
-for a,b in LINK: u(a.split('/')[-1],b)
+# guide lineage: every generated image -> its guide (including removed / unpicked intermediates). Root guides that are
+# Bank12 session images (01-12, incl. pose refs 07/08) all map to the Bank12 session family.
+PARENT={'P1_side_2102':'bank12','P3_low_2104':'bank12','P4_high_2101':'bank12',
+ 'G04_2203':'bank12','G11':'bank12','G14_2201':'bank12','G15_2204':'bank12','G23_2204':'bank12','G24':'bank12','G26_2202':'bank12',
+ 'A02_2304':'bank12','A03_2301':'bank12','A04_2305':'bank12','A05':'bank12','A06_2304':'bank12','A07_2305':'bank12',
+ 'B01':'A04_2305','B02_2403':'G09_2201','B03_2404':'G10_2204','B04_2405':'G05_2202','T01':'A06_2304','T02_2401':'A06_2304','T03':'A07_2305','T04':'A06_2304',
+ 'S01':'A02_2304','S02_2403':'A02_2304','L01':'bank12','L02':'P3_low_2104','L03_2401':'G23_2204','H04_2403':'A08_2304'}
+def root(x):
+    while x in PARENT: x=PARENT[x]
+    return x
+fam={}
+for m in M:
+    r='bank12' if m['source'].startswith('bank12') else root(m['id'])
+    fam.setdefault(r,[]).append(m['id'])
+for ids in fam.values():
+    for x in ids[1:]: u(ids[0],x)
+u('B_v3_pass__v3_d070','E_v3_borderline_3q__v3_d024')   # remaining near-dup pair outside a family
 gid={}
 for m in M:
     r=f(m['id']); gid.setdefault(r,'g%03d'%(len(gid)+1)); m['group_id']=gid[r]
 
 # --- validation: 12 categories, one independent group each (all members of the group go to val)
-VAL={'front':'G01_2204','three-quarter':'G03_2201','side':'A_core_v2__v2_062','back':'G10_2204','low':'P3_low_2104','high':'P4_high_2101',
-     'close-up':'A_core_v2__v2_025','full body':'P05_2301','happy':'E09_2304','angry':'E02_2302','sad':'E05_2301','surprised':'G17_2204'}
+VAL={'front':'G01_2204','three-quarter':'G03_2201','side':'A_core_v2__v2_062','back':'G10_2204','high':'H02_2406',
+     'close-up':'A_core_v2__v2_025','full body':'P05_2301','happy':'E09_2304','sad':'E05_2301','surprised':'G17_2204'}
 vg={next(m['group_id'] for m in M if m['id']==v):cat for cat,v in VAL.items()}
 for m in M:
     m['split']='val' if m['group_id'] in vg else 'train'
