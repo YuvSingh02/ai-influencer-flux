@@ -13,6 +13,7 @@ import numpy as np
 import qc
 from mira2 import sheet
 
+# duplicates (same file bytes in two sets, e.g. v3.1 reuses v3 images) are counted once, in the first set
 A = "/workspace/audit"; T = os.environ.get("HF_TOKEN")
 SRC = {"v2": ("yuvraj1205/mira-lora", "v2/dataset_v2/"), "v3": ("yuvraj1205/mira-lora", "v3/dataset_v3/"),
        "v3.1": ("yuvraj1205/mira-lora", "v3/dataset_v3b/"), "bank12": ("yuvraj1205/mira-flux-lora", "bank/mira/validation/")}
@@ -48,20 +49,25 @@ def classify(name, path, cap):
     size, turn = face_geom(path); r = qc.check(path, min_id=qc.ID_DATASET) if size else dict(id=None, ok=False, reason="no face")
     c = cap.lower()
     view = "back/no face" if size is None else ("front" if turn < 0.15 else "three-quarter" if turn < 0.45 else "side/profile")
-    shot = "unknown" if size is None else ("close-up" if size > 0.18 else "medium" if size > 0.08 else "full body")
+    shot = "full body" if re.search(r"full.body|full.length|whole body|head to (feet|shoes|toe)", c) else \
+           "medium" if re.search(r"half.body|waist.up|medium shot|mirror selfie", c) else \
+           "close-up" if re.search(r"close.up|portrait|head.and.shoulders|selfie", c) else \
+           ("unknown" if size is None else "close-up" if size > 0.25 else "medium" if size > 0.12 else "full body")
     height = "low" if re.search(r"low.angle|from below|looking up at her|camera near the ground", c) else \
              "high" if re.search(r"high.angle|from above|above her|elevated|aerial|looking down at her", c) else "eye"
     emo = next((v for k, v in EMOS.items() if k in c), "neutral/unlabelled")
     pose = next((v for k, v in POSES.items() if k in c), "unlabelled")
     if name == "bank12":
         i = int(os.path.basename(path)[:2]); v, height, pose, emo = BANK12[i]
+        shot = "close-up" if i in (3, 9, 10, 11, 12) else "full body"
         view = v if size is not None or v == "back" else view
     usable = bool(r["ok"]) or (size is None and (view == "back" or "behind" in c))
     return dict(set=name, file=os.path.basename(path), face=r.get("id"), usable=usable, reason=r.get("reason"), view=view,
                 shot=shot, height=height, emotion=emo, pose=pose, caption=cap[:200])
 
 def main():
-    fetch(); rows = []
+    import hashlib
+    fetch(); rows = []; seen = {}
     for name in SRC:
         d = f"{A}/{name}"; capmap = {}
         if name == "bank12" and os.path.exists(f"{d}/run.json"):
@@ -70,6 +76,9 @@ def main():
         for p in sorted(glob.glob(f"{d}/*.png")):
             if os.path.basename(p) in ("sheet.png",): continue
             txt = p[:-4] + ".txt"; cap = open(txt).read() if os.path.exists(txt) else capmap.get(os.path.basename(p), "")
+            h = hashlib.md5(open(p, "rb").read()).hexdigest()
+            if h in seen: print("dup", name, os.path.basename(p), "=", seen[h]); continue
+            seen[h] = f"{name}/{os.path.basename(p)}"
             rows.append(classify(name, p, cap)); print(rows[-1]["set"], rows[-1]["file"], rows[-1]["face"], rows[-1]["view"], rows[-1]["usable"], flush=True)
     json.dump(rows, open(f"{A}/report.json", "w"), indent=1)
     U = [r for r in rows if r["usable"]]
