@@ -1,0 +1,120 @@
+{
+ "SP01": {
+  "status": "accepted",
+  "via": "v2_facefix",
+  "file": "/workspace/influencer/hybrid/refined/SP01.png",
+  "reasons": []
+ },
+ "SP02": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "face pass raised SFace 0.247->0.348 but still not Mira; small face"
+  ]
+ },
+ "SP03": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "0.278->0.379; still reads as an older woman"
+  ]
+ },
+ "TQ01": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "face pass skipped (face >35% of width); identity drift unchanged"
+  ]
+ },
+ "TQ02": {
+  "status": "accepted",
+  "via": "v4_regen",
+  "file": "/workspace/influencer/hybrid/regen/TQ02_r1.png",
+  "reasons": []
+ },
+ "TQ03": {
+  "status": "rejected",
+  "via": "v2_img2img",
+  "reasons": [
+   "V2 img2img 0.35-0.80 did not change the face (0.373->0.366); identity still wrong"
+  ]
+ },
+ "LA01": {
+  "status": "accepted",
+  "via": "v2_facefix",
+  "file": "/workspace/influencer/hybrid/refined/LA01.png",
+  "reasons": []
+ },
+ "LA02": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "face pass skipped (large face); identity 0.264"
+  ]
+ },
+ "LA03": {
+  "status": "accepted",
+  "via": "raw",
+  "file": "/workspace/influencer/hybrid/raw/LA03.png",
+  "reasons": []
+ },
+ "HA01": {
+  "status": "accepted",
+  "via": "raw",
+  "file": "/workspace/influencer/hybrid/raw/HA01.png",
+  "reasons": []
+ },
+ "HA02": {
+  "status": "accepted",
+  "via": "v4_regen",
+  "file": "/workspace/influencer/hybrid/regen/HA02_r1.png",
+  "reasons": []
+ },
+ "HA03": {
+  "status": "accepted",
+  "via": "v4_regen",
+  "file": "/workspace/influencer/hybrid/regen/HA03_r1.png",
+  "reasons": []
+ },
+ "AN01": {
+  "status": "rejected",
+  "via": "v4_regen",
+  "reasons": [
+   "r1 restrained anger OK but face not Mira (SFace could not score); r2 hands on head, 0.328"
+  ]
+ },
+ "AN02": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "face pass lowered identity 0.41->0.384"
+  ]
+ },
+ "AN03": {
+  "status": "rejected",
+  "via": "v2_img2img",
+  "reasons": [
+   "V2 img2img did not change the face (0.375->0.372)"
+  ]
+ },
+ "SU01": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "face pass skipped (large face); light eyes, not Mira"
+  ]
+ },
+ "SU02": {
+  "status": "rejected",
+  "via": "v2_facefix",
+  "reasons": [
+   "0.311->0.361; exaggerated eyes, not Mira"
+  ]
+ },
+ "SU03": {
+  "status": "accepted",
+  "via": "raw",
+  "file": "/workspace/influencer/hybrid/raw/SU03.png",
+  "reasons": []
+ }
+}

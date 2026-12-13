@@ -1,0 +1,104 @@
+{
+ "SP01": {
+  "route": "facefix",
+  "reasons": [
+   "true left profile OK; face not original Mira (model-like, no freckles)"
+  ]
+ },
+ "SP02": {
+  "route": "facefix",
+  "reasons": [
+   "right profile walk OK; small face, identity unclear; bob instead of requested shoulder-length hair"
+  ]
+ },
+ "SP03": {
+  "route": "facefix",
+  "reasons": [
+   "strict left profile OK; face older, not Mira"
+  ]
+ },
+ "TQ01": {
+  "route": "facefix",
+  "reasons": [
+   "45-degree smile OK; face drifts from Mira"
+  ]
+ },
+ "TQ02": {
+  "route": "regen",
+  "reasons": [
+   "second woman in frame (single-person rule)"
+  ]
+ },
+ "TQ03": {
+  "route": "img2img",
+  "reasons": [
+   "3/4 seated pose OK; face and body read as a different, older woman"
+  ]
+ },
+ "LA01": {
+  "route": "facefix",
+  "reasons": [
+   "mild low angle, 3/4 stance OK; small face not Mira"
+  ]
+ },
+ "LA02": {
+  "route": "facefix",
+  "reasons": [
+   "below-chin low angle OK, smile OK; face not Mira"
+  ]
+ },
+ "LA03": {
+  "route": "accept",
+  "reasons": []
+ },
+ "HA01": {
+  "route": "accept",
+  "reasons": []
+ },
+ "HA02": {
+  "route": "regen",
+  "reasons": [
+   "requested relaxed neutral; came out scowling"
+  ]
+ },
+ "HA03": {
+  "route": "regen",
+  "reasons": [
+   "requested looking up at camera with playful smile; looks down at cup"
+  ]
+ },
+ "AN01": {
+  "route": "regen",
+  "reasons": [
+   "requested restrained anger; came out wincing, eyes closed, fists at chin"
+  ]
+ },
+ "AN02": {
+  "route": "facefix",
+  "reasons": [
+   "frustrated, arms crossed OK; face drifts"
+  ]
+ },
+ "AN03": {
+  "route": "img2img",
+  "reasons": [
+   "annoyed gaze OK; face and body read as a different, older woman"
+  ]
+ },
+ "SU01": {
+  "route": "facefix",
+  "reasons": [
+   "surprise OK; face not Mira (light eyes)"
+  ]
+ },
+ "SU02": {
+  "route": "facefix",
+  "reasons": [
+   "delighted surprise + hand on chest OK; face not Mira, eyes exaggerated"
+  ]
+ },
+ "SU03": {
+  "route": "accept",
+  "reasons": []
+ }
+}

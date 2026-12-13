@@ -32,3 +32,58 @@ The production scripts, the datasets and the LoRA weights stay untouched.
 - **GitHub:** previews, sheets, the routing and final JSON, and `report.json`.
 
 **Stop after one controlled run and report.**
+
+---
+
+# Results: one controlled run (2026-12-13, RTX 3090 Ti 24 GB)
+
+**Settings:** V4 step 2500 at 1.0 + Realstagram 0.4, 8 steps, cfg 1, 1024×1280. V2 is used only for refinement.
+
+**Files:**
+- **Here:** previews in `results/`.
+- **Full resolution:** HF `yuvraj1205/mira-flux-lora:hybrid/mira_v2v4_2026-12-13/`.
+- **Decision logs:** `results/gate1.json` (gate and route per image, with reasons), `results/final.json` (re-gate after refinement), `results/report.json`, `results/log.json` (SFace vs the v2 anchors and timings).
+
+**Phase 3 sweep (`results/sweep_sheet.jpg`):** V2 img2img at 0.35, 0.50, 0.65 and 0.80 on TQ03, AN03 and SP03.
+- The face barely changed at any strength (SFace +0.03 at most).
+- The best was 0.65 (TQ03 0.366, AN03 0.372, SP03 0.288).
+- **V2 img2img cannot pull a V4 face back to Mira while keeping the composition.**
+
+| | Count |
+|---|---|
+| Raw V4 accepted unchanged | **3 / 18** (LA03, HA01, SU03) |
+| Recovered by V2 face pass | 2 / 9 tried (SP01, LA01) |
+| Recovered by V2 img2img (0.65) | 0 / 2 tried |
+| Recovered by V4 regen (2 seeds max) | 3 / 4 tried (TQ02, HA02, HA03) |
+| **Final accepted** | **8 / 18 (44%)** |
+
+**Per category:**
+
+| Category | Accepted |
+|---|---|
+| High angle | 3/3 |
+| Low angle | 2/3 |
+| Side profile | 1/3 |
+| Three-quarter | 1/3 |
+| Surprised | 1/3 |
+| Angry | 0/3 |
+
+**Failure reasons (`final.json`):**
+- **Face pass skipped:** it does nothing when the face is wider than 35% of the frame (TQ01, LA02, SU01). This is a hard limit of the existing face pass.
+- **Face pass not enough:** it raised SFace but the face still is not Mira (SP02, SP03, SU02), or it lowered identity (AN02).
+- **img2img did not change the face** (TQ03, AN03).
+- **AN01:** regen fixed the expression, but the face is still not Mira.
+
+**Cost:**
+- 441 GPU-seconds for the whole run: 18 generations, 12 sweep images, 9 face passes, 2 img2img passes, 8 regens.
+- At an assumed $0.25/h: about $0.004 per accepted image.
+
+**Comparison** (rep12 benchmark, same scoring style):
+- **Standalone V2:** keeps identity (raw SFace 0.432) but misses angles (side profile about 1/9, low 0/6, high about 1/9) and angry (about 1/6).
+- **Standalone V4 step 2500:** hits angles but identity is low (raw SFace 0.401, 14% ≥ 0.45).
+- **Hybrid:** 44% fully accepted, with Mira identity and the requested angle or expression. It works for high and low angles. It does not work for angry, and only partly for close-up identity.
+
+**Conclusion:**
+- The routing logic works, and V4 regen is the most useful recovery step.
+- V2 refinement only helps when the face is small or medium.
+- Close-up identity recovery would need a face pass that also handles large faces (this pipeline skips them), and a test of that. Not done (owner rule: stop after the controlled experiment).
