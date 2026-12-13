@@ -1,0 +1,185 @@
+{
+ "character": "Qira Valen",
+ "settings": {
+  "aspect_ratio": "4:5",
+  "images_per_post": 4,
+  "total_posts": 5,
+  "total_images": 20,
+  "common_prompt": "Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "negative_prompt": "Plastic skin, excessive beauty filter, waxy face, artificial CGI appearance, doll-like eyes, altered facial identity, unrealistic body proportions, distorted hands, extra fingers, stiff posing, excessive bokeh, oversaturated colors, watermark, text, logos.",
+  "consistency_rules": [
+   "Maintain identical facial identity across all images.",
+   "Maintain consistent skin tone and body proportions.",
+   "Maintain identical clothing, accessories and hairstyle within each carousel unless specified otherwise.",
+   "Use the first generated image of each post as an additional reference for subsequent images.",
+   "Vary camera angles, expressions and compositions.",
+   "Avoid excessively polished or artificial photography."
+  ]
+ },
+ "posts": [
+  {
+   "post_id": 1,
+   "title": "Off-Duty Model",
+   "category": "Fashion and Lifestyle",
+   "caption": "Unavailable, unless there's coffee.",
+   "hashtags": [
+    "#OffDutyStyle",
+    "#StreetStyle",
+    "#LAStyle",
+    "#EverydayOutfit",
+    "#ModelOffDuty"
+   ],
+   "images": [
+    {
+     "id": "P1_01",
+     "role": "cover",
+     "prompt": "Walking along a West Hollywood sidewalk, wearing an oversized charcoal blazer, white fitted tank top, straight-leg blue jeans, black sunglasses and white sneakers, holding an iced coffee, full-body candid street photography."
+    },
+    {
+     "id": "P1_02",
+     "prompt": "Sitting outside a stylish Los Angeles cafe, wearing the same oversized charcoal blazer, white tank top, blue jeans, sunglasses and white sneakers, legs crossed, holding iced coffee, looking away from the camera, relaxed expression, soft afternoon sunlight."
+    },
+    {
+     "id": "P1_03",
+     "prompt": "Close-up candid portrait wearing the same charcoal blazer and white tank top, adjusting black sunglasses with one hand, slightly messy hair, natural sunlight, softly blurred city background."
+    },
+    {
+     "id": "P1_04",
+     "prompt": "Crossing a pedestrian crossing in West Hollywood, wearing the same outfit, black leather handbag over shoulder, mid-stride, photographed from a slight side angle, spontaneous street fashion photography."
+    }
+   ]
+  },
+  {
+   "post_id": 2,
+   "title": "What's in My Bag?",
+   "category": "Lifestyle and Accessories",
+   "caption": "Everything I need and absolutely nothing I need.",
+   "hashtags": [
+    "#WhatsInMyBag",
+    "#EverydayEssentials",
+    "#BagEssentials",
+    "#LifestyleInspo",
+    "#FashionDetails"
+   ],
+   "images": [
+    {
+     "id": "P2_01",
+     "role": "cover",
+     "prompt": "Sitting at a marble cafe table, wearing a cream knit sweater and black trousers, holding a dark brown leather shoulder bag, playful expression, warm natural window light."
+    },
+    {
+     "id": "P2_02",
+     "character_required": false,
+     "prompt": "Overhead flat lay of an open dark brown leather handbag, sunglasses, wireless earbuds, lip gloss, perfume bottle, wallet and car keys, arranged naturally on a cream linen surface, premium lifestyle photography, no person visible."
+    },
+    {
+     "id": "P2_03",
+     "prompt": "Full-length mirror selfie inside a minimalist apartment, wearing the same cream knit sweater, black trousers and dark brown leather shoulder bag, casual posture, authentic phone photography."
+    },
+    {
+     "id": "P2_04",
+     "prompt": "Close-up of her taking lip gloss from the same open dark brown leather handbag while sitting at the cafe, realistic hands, cream sweater sleeves visible, soft background blur, luxury accessory photography."
+    }
+   ]
+  },
+  {
+   "post_id": 3,
+   "title": "Pilates and Matcha",
+   "category": "Fitness and Wellness",
+   "caption": "Finding balance, one matcha at a time.",
+   "hashtags": [
+    "#PilatesGirl",
+    "#MatchaLover",
+    "#WellnessLifestyle",
+    "#ActivewearStyle",
+    "#HealthyHabits"
+   ],
+   "images": [
+    {
+     "id": "P3_01",
+     "role": "cover",
+     "prompt": "Standing inside a bright minimalist Pilates studio, wearing matching sage green leggings and fitted athletic top, white grip socks, hair tied in a loose ponytail, relaxed confident smile, full-body photography."
+    },
+    {
+     "id": "P3_02",
+     "prompt": "Performing a gentle seated stretch on a Pilates reformer, wearing the same sage green activewear and white grip socks, natural athletic posture, sunlight through large studio windows, candid wellness photography."
+    },
+    {
+     "id": "P3_03",
+     "prompt": "Walking outside a California wellness cafe, wearing the same sage green activewear with white sneakers, carrying an iced matcha latte and canvas tote bag, cheerful natural expression."
+    },
+    {
+     "id": "P3_04",
+     "prompt": "Casual close-up selfie holding an iced matcha latte, wearing the same sage green athletic top, slightly flushed cheeks after exercise, minimal makeup, loose hair strands, realistic morning sunlight."
+    }
+   ]
+  },
+  {
+   "post_id": 4,
+   "title": "Weekend in Malibu",
+   "category": "Travel and Lifestyle",
+   "caption": "Mentally staying here forever.",
+   "hashtags": [
+    "#MalibuVibes",
+    "#CaliforniaDreaming",
+    "#CoastalLifestyle",
+    "#WeekendEscape",
+    "#TravelStyle"
+   ],
+   "images": [
+    {
+     "id": "P4_01",
+     "role": "cover",
+     "prompt": "Standing beside a vintage cream convertible parked overlooking the Malibu coastline, wearing a white linen shirt, beige wide-leg trousers and brown sunglasses, ocean breeze moving her hair, candid travel photography."
+    },
+    {
+     "id": "P4_02",
+     "prompt": "Sitting in the passenger seat of the same vintage cream convertible, wearing the same white linen shirt, beige trousers and brown sunglasses, looking toward the Pacific Ocean, hair gently blowing, coastal highway visible in background."
+    },
+    {
+     "id": "P4_03",
+     "prompt": "Having lunch at an oceanfront Malibu restaurant, wearing the same white linen shirt and beige trousers, sparkling water and fresh Mediterranean food on the table, laughing naturally, warm afternoon sunlight."
+    },
+    {
+     "id": "P4_04",
+     "prompt": "Standing barefoot near the shoreline during golden hour, wearing the same white linen shirt and beige wide-leg trousers, looking back over her shoulder, soft ocean waves, authentic vacation snapshot."
+    }
+   ]
+  },
+  {
+   "post_id": 5,
+   "title": "One Dress, Three Ways",
+   "category": "Fashion and Commercial Modelling",
+   "caption": "Same dress. Different personalities. Which look are you choosing?",
+   "hashtags": [
+    "#OneDressThreeWays",
+    "#OutfitInspiration",
+    "#StyleGuide",
+    "#LittleBlackDress",
+    "#FashionStyling"
+   ],
+   "images": [
+    {
+     "id": "P5_01",
+     "role": "cover",
+     "prompt": "Full-body fashion portrait wearing a fitted black sleeveless midi dress, neutral minimalist apartment background, natural confident posture, premium clothing campaign photography, clearly visible dress silhouette and fabric texture."
+    },
+    {
+     "id": "P5_02",
+     "role": "brunch",
+     "prompt": "Wearing the exact same fitted black sleeveless midi dress styled with white sneakers, light blue denim jacket and canvas tote bag, standing outside a sunny brunch cafe, casual daytime fashion, candid full-body photograph."
+    },
+    {
+     "id": "P5_03",
+     "role": "shopping",
+     "prompt": "Wearing the exact same fitted black sleeveless midi dress styled with an oversized beige blazer, black loafers, sunglasses and structured leather handbag, walking through an upscale shopping district, natural candid street photography."
+    },
+    {
+     "id": "P5_04",
+     "role": "dinner",
+     "prompt": "Wearing the exact same fitted black sleeveless midi dress styled with elegant black heels, small gold earrings and black clutch, standing outside an upscale restaurant at night, direct phone flash photography, sophisticated evening look."
+    }
+   ]
+  }
+ ]
+}

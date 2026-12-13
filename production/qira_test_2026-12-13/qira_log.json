@@ -1,0 +1,538 @@
+{
+ "P1_01": {
+  "post": 1,
+  "title": "Off-Duty Model",
+  "prompt": "zmira, Walking along a West Hollywood sidewalk, wearing an oversized charcoal blazer, white fitted tank top, straight-leg blue jeans, black sunglasses and white sneakers, holding an iced coffee, full-body candid street photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9110,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.3077,
+  "refined_cos_ref": 0.4212,
+  "safe": true
+ },
+ "P1_02": {
+  "post": 1,
+  "title": "Off-Duty Model",
+  "prompt": "zmira, Sitting outside a stylish Los Angeles cafe, wearing the same oversized charcoal blazer, white tank top, blue jeans, sunglasses and white sneakers, legs crossed, holding iced coffee, looking away from the camera, relaxed expression, soft afternoon sunlight, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9111,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.3312,
+  "refined_cos_ref": 0.3467,
+  "safe": true
+ },
+ "P1_03": {
+  "post": 1,
+  "title": "Off-Duty Model",
+  "prompt": "zmira, Close-up candid portrait wearing the same charcoal blazer and white tank top, adjusting black sunglasses with one hand, slightly messy hair, natural sunlight, softly blurred city background, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9112,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4189,
+  "refined_cos_ref": 0.4189,
+  "safe": true
+ },
+ "P1_04": {
+  "post": 1,
+  "title": "Off-Duty Model",
+  "prompt": "zmira, Crossing a pedestrian crossing in West Hollywood, wearing the same outfit, black leather handbag over shoulder, mid-stride, photographed from a slight side angle, spontaneous street fashion photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9113,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5316,
+  "refined_cos_ref": 0.4697,
+  "safe": true
+ },
+ "P2_01": {
+  "post": 2,
+  "title": "What's in My Bag?",
+  "prompt": "zmira, Sitting at a marble cafe table, wearing a cream knit sweater and black trousers, holding a dark brown leather shoulder bag, playful expression, warm natural window light, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9120,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4509,
+  "refined_cos_ref": 0.4703,
+  "safe": true
+ },
+ "P2_02": {
+  "post": 2,
+  "title": "What's in My Bag?",
+  "prompt": "Overhead flat lay of an open dark brown leather handbag, sunglasses, wireless earbuds, lip gloss, perfume bottle, wallet and car keys, arranged naturally on a cream linen surface, premium lifestyle photography, no person visible, natural window light, authentic iPhone photography, realistic textures.",
+  "seed": 9121,
+  "loras": [
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": false,
+  "refine": "none",
+  "raw_cos_ref": null,
+  "refined_cos_ref": null,
+  "safe": true
+ },
+ "P2_03": {
+  "post": 2,
+  "title": "What's in My Bag?",
+  "prompt": "zmira, Full-length mirror selfie inside a minimalist apartment, wearing the same cream knit sweater, black trousers and dark brown leather shoulder bag, casual posture, authentic phone photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9122,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5487,
+  "refined_cos_ref": 0.5453,
+  "safe": true
+ },
+ "P2_04": {
+  "post": 2,
+  "title": "What's in My Bag?",
+  "prompt": "zmira, Close-up of her taking lip gloss from the same open dark brown leather handbag while sitting at the cafe, realistic hands, cream sweater sleeves visible, soft background blur, luxury accessory photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9123,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5687,
+  "refined_cos_ref": 0.5687,
+  "safe": true
+ },
+ "P3_01": {
+  "post": 3,
+  "title": "Pilates and Matcha",
+  "prompt": "zmira, Standing inside a bright minimalist Pilates studio, wearing matching sage green leggings and fitted athletic top, white grip socks, hair tied in a loose ponytail, relaxed confident smile, full-body photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9130,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.3657,
+  "refined_cos_ref": 0.3904,
+  "safe": true
+ },
+ "P3_02": {
+  "post": 3,
+  "title": "Pilates and Matcha",
+  "prompt": "zmira, Performing a gentle seated stretch on a Pilates reformer, wearing the same sage green activewear and white grip socks, natural athletic posture, sunlight through large studio windows, candid wellness photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9131,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4278,
+  "refined_cos_ref": 0.3736,
+  "safe": true
+ },
+ "P3_03": {
+  "post": 3,
+  "title": "Pilates and Matcha",
+  "prompt": "zmira, Walking outside a California wellness cafe, wearing the same sage green activewear with white sneakers, carrying an iced matcha latte and canvas tote bag, cheerful natural expression, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9132,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5703,
+  "refined_cos_ref": 0.6231,
+  "safe": true
+ },
+ "P3_04": {
+  "post": 3,
+  "title": "Pilates and Matcha",
+  "prompt": "zmira, Casual close-up selfie holding an iced matcha latte, wearing the same sage green athletic top, slightly flushed cheeks after exercise, minimal makeup, loose hair strands, realistic morning sunlight, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9133,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4982,
+  "refined_cos_ref": 0.4982,
+  "safe": true
+ },
+ "P4_01": {
+  "post": 4,
+  "title": "Weekend in Malibu",
+  "prompt": "zmira, Standing beside a vintage cream convertible parked overlooking the Malibu coastline, wearing a white linen shirt, beige wide-leg trousers and brown sunglasses, ocean breeze moving her hair, candid travel photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9140,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4751,
+  "refined_cos_ref": 0.4452,
+  "safe": true
+ },
+ "P4_02": {
+  "post": 4,
+  "title": "Weekend in Malibu",
+  "prompt": "zmira, Sitting in the passenger seat of the same vintage cream convertible, wearing the same white linen shirt, beige trousers and brown sunglasses, looking toward the Pacific Ocean, hair gently blowing, coastal highway visible in background, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9141,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.3885,
+  "refined_cos_ref": 0.3517,
+  "safe": true
+ },
+ "P4_03": {
+  "post": 4,
+  "title": "Weekend in Malibu",
+  "prompt": "zmira, Having lunch at an oceanfront Malibu restaurant, wearing the same white linen shirt and beige trousers, sparkling water and fresh Mediterranean food on the table, laughing naturally, warm afternoon sunlight, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9142,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5858,
+  "refined_cos_ref": 0.5877,
+  "safe": true
+ },
+ "P4_04": {
+  "post": 4,
+  "title": "Weekend in Malibu",
+  "prompt": "zmira, Standing barefoot near the shoreline during golden hour, wearing the same white linen shirt and beige wide-leg trousers, looking back over her shoulder, soft ocean waves, authentic vacation snapshot, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9143,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5629,
+  "refined_cos_ref": 0.6164,
+  "safe": true
+ },
+ "P5_01": {
+  "post": 5,
+  "title": "One Dress, Three Ways",
+  "prompt": "zmira, Full-body fashion portrait wearing a fitted black sleeveless midi dress, neutral minimalist apartment background, natural confident posture, premium clothing campaign photography, clearly visible dress silhouette and fabric texture, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9150,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.5104,
+  "refined_cos_ref": 0.579,
+  "safe": true
+ },
+ "P5_02": {
+  "post": 5,
+  "title": "One Dress, Three Ways",
+  "prompt": "zmira, Wearing the exact same fitted black sleeveless midi dress styled with white sneakers, light blue denim jacket and canvas tote bag, standing outside a sunny brunch cafe, casual daytime fashion, candid full-body photograph, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9151,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4786,
+  "refined_cos_ref": 0.5816,
+  "safe": true
+ },
+ "P5_03": {
+  "post": 5,
+  "title": "One Dress, Three Ways",
+  "prompt": "zmira, Wearing the exact same fitted black sleeveless midi dress styled with an oversized beige blazer, black loafers, sunglasses and structured leather handbag, walking through an upscale shopping district, natural candid street photography, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9152,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.4752,
+  "refined_cos_ref": 0.3999,
+  "safe": true
+ },
+ "P5_04": {
+  "post": 5,
+  "title": "One Dress, Three Ways",
+  "prompt": "zmira, Wearing the exact same fitted black sleeveless midi dress styled with elegant black heels, small gold earrings and black clutch, standing outside an upscale restaurant at night, direct phone flash photography, sophisticated evening look, with a chin-length black bob with blunt bangs and light freckles. Same woman as the character reference, consistent facial identity, consistent body proportions, natural skin texture, visible pores, realistic hair strands, subtle imperfections, authentic iPhone photography, candid Instagram lifestyle photography, natural lighting, realistic hands, unretouched appearance.",
+  "seed": 9153,
+  "loras": [
+   [
+    "mira_v4_s2500.safetensors",
+    1.0
+   ],
+   [
+    "REALSTAGRAM_ZIMG.safetensors",
+    0.4
+   ]
+  ],
+  "steps": 8,
+  "cfg": 1,
+  "size": [
+   1024,
+   1280
+  ],
+  "character": true,
+  "refine": "v4 s2500 face pass @0.5",
+  "raw_cos_ref": 0.3779,
+  "refined_cos_ref": 0.3777,
+  "safe": true
+ }
+}

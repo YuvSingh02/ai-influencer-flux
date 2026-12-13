@@ -1,0 +1,40 @@
+{
+ "reference": "qira/reference/ref_9006.png",
+ "metric": "SFace cosine vs reference (OpenCV same-person threshold 0.363)",
+ "raw": {
+  "n_faces": 19,
+  "mean": 0.4671,
+  "min": 0.3077,
+  "same_person_ge_0363": 0.895
+ },
+ "refined": {
+  "n_faces": 19,
+  "mean": 0.4771,
+  "min": 0.3467,
+  "same_person_ge_0363": 0.895
+ },
+ "per_post": {
+  "1": {
+   "raw": 0.3973,
+   "refined": 0.4141
+  },
+  "2": {
+   "raw": 0.5228,
+   "refined": 0.5281
+  },
+  "3": {
+   "raw": 0.4655,
+   "refined": 0.4713
+  },
+  "4": {
+   "raw": 0.5031,
+   "refined": 0.5002
+  },
+  "5": {
+   "raw": 0.4605,
+   "refined": 0.4845
+  }
+ },
+ "no_face": [],
+ "unsafe": []
+}
