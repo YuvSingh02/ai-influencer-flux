@@ -1,0 +1,168 @@
+{
+  "experiment": "Mira_V2_V4_Hybrid_Test",
+  "objective": "Generate commercially usable images of original Mira while testing difficult camera angles and expressions.",
+  "settings": {
+    "base_model": "Z-Image-Turbo",
+    "initial_lora": "V4_step_2500",
+    "lora_strength": 1.0,
+    "realstagram_strength": 0.4,
+    "trigger_word": "zmira",
+    "steps": 8,
+    "cfg": 1,
+    "width": 1024,
+    "height": 1280,
+    "total_images": 18,
+    "common_prompt": "Photorealistic photograph of one woman, natural skin texture, visible pores, realistic facial anatomy, anatomically correct hands, natural body proportions, individual hair strands, realistic fabric texture, authentic lighting, premium editorial photography, unretouched appearance."
+  },
+  "generation_rules": [
+    "Generate one woman per image.",
+    "Do not introduce additional characters.",
+    "Maintain original Mira's identity and body proportions.",
+    "Do not force a particular hairstyle globally.",
+    "Preserve the requested camera angle and expression.",
+    "Evaluate each raw V4 image before applying V2 refinement.",
+    "Do not refine images that already pass all quality checks.",
+    "Do not rely on negative prompts at CFG 1."
+  ],
+  "images": [
+    {
+      "id": "SP01",
+      "category": "Side profile",
+      "seed": 7001,
+      "prompt": "zmira, true 90-degree left-side profile portrait, head facing left, camera perpendicular to her face, wearing a fitted ivory ribbed top, chin-length straight black bob with blunt bangs, neutral relaxed expression, soft window light, minimalist apartment, realistic side-profile facial geometry, chest-up editorial photograph."
+    },
+    {
+      "id": "SP02",
+      "category": "Side profile",
+      "seed": 7002,
+      "prompt": "zmira, full-body right-side profile photograph walking along a quiet Manhattan sidewalk, head and torso facing right, wearing a fitted white cotton t-shirt, straight-leg blue jeans and white sneakers, shoulder-length straight black hair, relaxed expression, natural afternoon daylight, realistic walking posture, entire body visible from head to feet."
+    },
+    {
+      "id": "SP03",
+      "category": "Side profile",
+      "seed": 7003,
+      "prompt": "zmira, strict left-side profile seated beside a cafe window, wearing a dark burgundy knit sweater and black trousers, chin-length black bob with blunt bangs, subtle smile, hands resting naturally around a ceramic coffee cup, warm morning sunlight, waist-up candid lifestyle photography."
+    },
+    {
+      "id": "TQ01",
+      "category": "Three-quarter angle",
+      "seed": 7001,
+      "prompt": "zmira, close-up portrait with her face turned 45 degrees toward camera left, eyes looking toward the camera, wearing a black sleeveless top, shoulder-length straight black hair, genuine joyful smile showing teeth, soft directional studio lighting, neutral grey background, detailed natural skin texture."
+    },
+    {
+      "id": "TQ02",
+      "category": "Three-quarter angle",
+      "seed": 7002,
+      "prompt": "zmira, full-body three-quarter view with torso turned 45 degrees toward camera right, wearing a fitted black sleeveless midi dress and black heels, chin-length black bob with blunt bangs, confident neutral expression, arms relaxed naturally, premium minimalist fashion showroom, entire body visible, realistic clothing campaign photograph."
+    },
+    {
+      "id": "TQ03",
+      "category": "Three-quarter angle",
+      "seed": 7003,
+      "prompt": "zmira, seated in a three-quarter pose on a wooden bench in a landscaped California courtyard, wearing a beige linen shirt and fitted dark blue jeans, long straight black hair, head turned slightly away from camera, subtle thoughtful expression, dappled afternoon sunlight, natural thigh-up lifestyle photography."
+    },
+    {
+      "id": "LA01",
+      "category": "Low camera angle",
+      "seed": 7001,
+      "prompt": "zmira, full-body fashion photograph taken from knee-height camera position looking upward, three-quarter standing pose, wearing a fitted charcoal blazer, white tank top, tailored black trousers and loafers, chin-length black bob with blunt bangs, composed confident expression, modern architectural background, natural perspective without extreme wide-angle distortion."
+    },
+    {
+      "id": "LA02",
+      "category": "Low camera angle",
+      "seed": 7002,
+      "prompt": "zmira, waist-up portrait photographed from below chin level with camera tilted upward, wearing a deep red knit sweater, shoulder-length straight black hair, relaxed natural smile, standing on an urban rooftop, soft blue evening sky, realistic jawline and neck anatomy, authentic smartphone photography."
+    },
+    {
+      "id": "LA03",
+      "category": "Low camera angle",
+      "seed": 7003,
+      "prompt": "zmira, full-body candid photograph walking up outdoor concrete stairs, camera positioned on a lower stair looking upward, wearing fitted sage green leggings and matching athletic top with white sneakers, long straight black hair, focused expression, realistic athletic posture and body proportions, bright natural daylight."
+    },
+    {
+      "id": "HA01",
+      "category": "High camera angle",
+      "seed": 7001,
+      "prompt": "zmira, waist-up photograph captured from clearly above her head looking downward at approximately 35 degrees, sitting on a cream sofa, wearing a fitted blue knit sweater, chin-length black bob with blunt bangs, looking upward toward the camera with a gentle smile, soft indoor daylight, natural perspective."
+    },
+    {
+      "id": "HA02",
+      "category": "High camera angle",
+      "seed": 7002,
+      "prompt": "zmira, full-body photograph taken from an elevated camera position looking downward, standing on a textured stone courtyard, wearing a fitted white sleeveless summer dress and brown sandals, shoulder-length straight black hair, relaxed neutral expression, arms naturally at her sides, realistic head-to-body proportions, soft afternoon sunlight."
+    },
+    {
+      "id": "HA03",
+      "category": "High camera angle",
+      "seed": 7003,
+      "prompt": "zmira, high-angle candid close-up photograph looking down toward her face while she sits at a cafe table, wearing a black fitted t-shirt, long straight black hair, looking up with a playful closed-mouth smile, ceramic coffee cup partially visible, realistic facial perspective, warm window light."
+    },
+    {
+      "id": "AN01",
+      "category": "Angry expression",
+      "seed": 7001,
+      "prompt": "zmira, front-facing close-up portrait showing genuine restrained anger, eyebrows drawn together and lowered, tense lower eyelids, lips pressed together, subtly tightened jaw, wearing a plain black top, chin-length black bob with blunt bangs, neutral grey background, natural soft lighting, realistic facial muscle movement without exaggerated distortion."
+    },
+    {
+      "id": "AN02",
+      "category": "Angry expression",
+      "seed": 7002,
+      "prompt": "zmira, three-quarter waist-up portrait of a frustrated woman standing with arms crossed, brows visibly furrowed, jaw slightly tense, direct irritated gaze, wearing a fitted white shirt and black trousers, shoulder-length straight black hair, contemporary office interior, realistic cinematic daylight, authentic restrained emotional expression."
+    },
+    {
+      "id": "AN03",
+      "category": "Angry expression",
+      "seed": 7003,
+      "prompt": "zmira, chest-up candid portrait looking toward camera left with an intensely annoyed expression, lowered eyebrows, narrowed eyes and tightly pressed lips, wearing a dark green fitted sweater, long straight black hair, sitting beside an apartment window, subtle natural shadows, realistic emotional facial anatomy."
+    },
+    {
+      "id": "SU01",
+      "category": "Surprised expression",
+      "seed": 7001,
+      "prompt": "zmira, front-facing close-up portrait showing genuine spontaneous surprise, eyebrows raised, eyes naturally widened, mouth slightly open, wearing a cream fitted top, chin-length black bob with blunt bangs, soft neutral studio background, realistic facial muscle movement and natural skin detail."
+    },
+    {
+      "id": "SU02",
+      "category": "Surprised expression",
+      "seed": 7002,
+      "prompt": "zmira, three-quarter waist-up candid photograph reacting with delighted surprise, eyebrows lifted, eyes widened naturally, open smiling mouth, one hand resting lightly against her chest, wearing a fitted burgundy sweater, shoulder-length straight black hair, modern cafe interior, natural afternoon sunlight, realistic hands."
+    },
+    {
+      "id": "SU03",
+      "category": "Surprised expression",
+      "seed": 7003,
+      "prompt": "zmira, thigh-up candid photograph captured during an unexpected pleasant moment, head turned 45 degrees toward camera right, raised eyebrows, naturally widened eyes and slightly parted lips, wearing a light blue fitted shirt and beige trousers, long straight black hair, bright minimalist apartment, realistic spontaneous expression and body posture."
+    }
+  ],
+  "conditional_routing": {
+    "all_checks_pass": "Accept raw V4 image unchanged.",
+    "face_only_failure": "Apply V2 FaceDetailer and reassess.",
+    "face_or_body_identity_failure": "Apply V2 img2img using the V4 image as composition guide.",
+    "pose_angle_expression_or_anatomy_failure": "Reject or regenerate with V4.",
+    "refinement_failure": "Reject if identity, expression, pose, anatomy or photographic quality remains unacceptable."
+  },
+  "evaluation": {
+    "checks": [
+      "Original Mira facial identity",
+      "Eye colour",
+      "Facial geometry",
+      "Body proportions where visible",
+      "Requested camera angle",
+      "Requested facial expression",
+      "Pose accuracy",
+      "Hand and body anatomy",
+      "Photorealism",
+      "Clothing accuracy",
+      "Single person composition"
+    ],
+    "report": [
+      "Raw V4 acceptance rate",
+      "V2 FaceDetailer recovery rate",
+      "V2 img2img recovery rate",
+      "Final combined acceptance rate",
+      "Per-category success rate",
+      "Failure reasons",
+      "Generation cost per accepted image"
+    ]
+  }
+}
