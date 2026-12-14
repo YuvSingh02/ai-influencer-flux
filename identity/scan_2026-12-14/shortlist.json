@@ -117,8 +117,8 @@
   {
    "n": 360,
    "tier": "PROPOSED",
-   "category": "full body | seated on steps, high angle | big smile",
-   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); LONG hair variant (no hair prompt) - closest hair to approved V2"
+   "category": "three-quarter length (knees up) | seated on steps, high angle | big smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2/fixed u05_nohair), V2 face pass. BEST overall identity+body match: shoulder-length straight hair, East Asian face, curvy build close to C18. Yellow sundress with low neckline (non-explicit); feet not in frame"
   },
   {
    "n": 404,
@@ -161,10 +161,28 @@
    "tier": "REVIEW",
    "category": "full body | walking down stairs, high angle | smile",
    "notes": "hybrid (V4 + V2 regen); sports crop top; face SFace 0.563"
+  },
+  {
+   "n": 362,
+   "tier": "REVIEW",
+   "category": "three-quarter length | seated on steps, high angle | smile",
+   "notes": "u05_nohair 3rd seed (SFace 0.499); hair/body to check"
+  },
+  {
+   "n": 351,
+   "tier": "REVIEW",
+   "category": "close-up | three-quarter / near profile, cafe | soft smile",
+   "notes": "u03_nohair (side profile cafe prompt), V2 face pass, SFace 0.532"
+  },
+  {
+   "n": 347,
+   "tier": "REVIEW",
+   "category": "medium | slight turn, sidewalk, denim jacket | soft smile",
+   "notes": "u02_nohair, V2 face pass, SFace 0.484"
   }
  ],
  "gaps": [
-  "Hair: every full-body candidate except S0360 has a chin-length bob; approved Mira has shoulder-length straight hair",
+  "Hair: every full-body candidate has a chin-length bob; only the knee-up S0360 (and REVIEW S0362) show the approved shoulder-length hair",
   "Body: no existing full-body image matches C18 (all are slimmer, smaller bust); C18-consistent full body still missing",
   "True side profile full body: none with Mira identity (gap-pilot and hybrid profiles drift)",
   "Back view: only bob-haired versions (S0372/373)",
