@@ -1,0 +1,381 @@
+{
+ "workflow": "identity recipe B + face pass (ai-influencer-studio v3/v31_settings.json)",
+ "body_loras": [
+  [
+   "mira_v2.safetensors",
+   1.0
+  ],
+  [
+   "REALSTAGRAM_ZIMG.safetensors",
+   0.4
+  ]
+ ],
+ "face_loras": [
+  [
+   "mira_v2.safetensors",
+   1.0
+  ]
+ ],
+ "face_denoise": 0.5,
+ "sampler": {
+  "steps": 8,
+  "cfg": 1.0,
+  "sampler": "res_multistep",
+  "scheduler": "simple",
+  "shift": 3.0
+ },
+ "models": {
+  "unet": "z_image_turbo_bf16.safetensors",
+  "clip": "qwen_3_4b.safetensors (lumina2)",
+  "vae": "ae.safetensors"
+ },
+ "example_workflow_api": {
+  "1": {
+   "class_type": "UNETLoader",
+   "inputs": {
+    "unet_name": "z_image_turbo_bf16.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  "2": {
+   "class_type": "CLIPLoader",
+   "inputs": {
+    "clip_name": "qwen_3_4b.safetensors",
+    "type": "lumina2"
+   }
+  },
+  "3": {
+   "class_type": "VAELoader",
+   "inputs": {
+    "vae_name": "ae.safetensors"
+   }
+  },
+  "6": {
+   "class_type": "CLIPTextEncode",
+   "inputs": {
+    "clip": [
+     "2",
+     0
+    ],
+    "text": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, sitting at a marble table holding a cappuccino cup with both hands, soft smile, wearing a cream cable-knit sweater, in a luxury cafe with marble tables and large windows, soft natural window light falling on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark"
+   }
+  },
+  "7": {
+   "class_type": "ConditioningZeroOut",
+   "inputs": {
+    "conditioning": [
+     "6",
+     0
+    ]
+   }
+  },
+  "8": {
+   "class_type": "EmptySD3LatentImage",
+   "inputs": {
+    "width": 1024,
+    "height": 1280,
+    "batch_size": 1
+   }
+  },
+  "10": {
+   "class_type": "VAEDecode",
+   "inputs": {
+    "samples": [
+     "9",
+     0
+    ],
+    "vae": [
+     "3",
+     0
+    ]
+   }
+  },
+  "11": {
+   "class_type": "SaveImage",
+   "inputs": {
+    "images": [
+     "10",
+     0
+    ],
+    "filename_prefix": "envs/E1_cafe_1"
+   }
+  },
+  "L0": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "1",
+     0
+    ],
+    "lora_name": "mira_v2.safetensors",
+    "strength_model": 1.0
+   }
+  },
+  "L1": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "L0",
+     0
+    ],
+    "lora_name": "REALSTAGRAM_ZIMG.safetensors",
+    "strength_model": 0.4
+   }
+  },
+  "5": {
+   "class_type": "ModelSamplingAuraFlow",
+   "inputs": {
+    "model": [
+     "L1",
+     0
+    ],
+    "shift": 3.0
+   }
+  },
+  "9": {
+   "class_type": "KSampler",
+   "inputs": {
+    "model": [
+     "5",
+     0
+    ],
+    "seed": 9101,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "positive": [
+     "6",
+     0
+    ],
+    "negative": [
+     "7",
+     0
+    ],
+    "latent_image": [
+     "8",
+     0
+    ],
+    "denoise": 1.0
+   }
+  }
+ },
+ "images": [
+  {
+   "id": "E1_cafe_1",
+   "env": "E1_cafe",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9101,
+   "face_seed": 9601,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, sitting at a marble table holding a cappuccino cup with both hands, soft smile, wearing a cream cable-knit sweater, in a luxury cafe with marble tables and large windows, soft natural window light falling on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 44.7
+  },
+  {
+   "id": "E1_cafe_2",
+   "env": "E1_cafe",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9102,
+   "face_seed": 9602,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, sitting by the window, one elbow on the table, looking at the camera, relaxed smile, wearing a fitted black turtleneck and a camel blazer, in a luxury cafe with marble tables and large windows, soft natural window light falling on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 33.5
+  },
+  {
+   "id": "E1_cafe_3",
+   "env": "E1_cafe",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9103,
+   "face_seed": 9603,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, standing next to the cafe window, weight on one leg, arms relaxed, wearing a fitted light blue shirt tucked into high-waisted beige trousers and loafers, in a luxury cafe with marble tables and large windows, soft natural window light falling on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 33.9
+  },
+  {
+   "id": "E2_nyc_1",
+   "env": "E2_nyc",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9111,
+   "face_seed": 9611,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, standing on the sidewalk, looking at the camera, slight smile, people blurred in the background, wearing a black leather jacket over a white t-shirt, on a busy New York City street with yellow cabs, crosswalk and tall buildings, bright overcast daylight. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face already large",
+   "secs": 18.2
+  },
+  {
+   "id": "E2_nyc_2",
+   "env": "E2_nyc",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9112,
+   "face_seed": 9612,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, walking across the crosswalk toward the camera, holding a coffee cup, wearing a beige trench coat over a navy knit dress, on a busy New York City street with yellow cabs, crosswalk and tall buildings, bright overcast daylight. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 33.5
+  },
+  {
+   "id": "E2_nyc_3",
+   "env": "E2_nyc",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9113,
+   "face_seed": 9613,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, walking on the sidewalk toward the camera, arms relaxed, natural stride, wearing a fitted grey sweater, straight-leg blue jeans and white sneakers, on a busy New York City street with yellow cabs, crosswalk and tall buildings, bright overcast daylight. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 35.1
+  },
+  {
+   "id": "E3_beach_1",
+   "env": "E3_beach",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9121,
+   "face_seed": 9621,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, looking over her shoulder at the camera, wind in her hair, soft smile, wearing a white linen shirt, on a sandy beach at sunset with the ocean behind her, warm golden sunset backlight with soft fill light on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face already large",
+   "secs": 18.2
+  },
+  {
+   "id": "E3_beach_2",
+   "env": "E3_beach",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9122,
+   "face_seed": 9622,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, standing at the water's edge, hands relaxed, happy smile, wearing a flowing light blue midi sundress with thin straps, on a sandy beach at sunset with the ocean behind her, warm golden sunset backlight with soft fill light on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 32.5
+  },
+  {
+   "id": "E3_beach_3",
+   "env": "E3_beach",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9123,
+   "face_seed": 9623,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, walking barefoot on wet sand along the shoreline, arms relaxed, wearing a loose white linen shirt over a fitted beige tank top and rolled-up linen trousers, on a sandy beach at sunset with the ocean behind her, warm golden sunset backlight with soft fill light on her face. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 34.9
+  },
+  {
+   "id": "E4_hotel_1",
+   "env": "E4_hotel",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9131,
+   "face_seed": 9631,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, sitting on the edge of the made bed, looking at the camera, gentle smile, wearing a soft beige knit cardigan over a white top, in a luxury hotel bedroom with a neatly made white bed, wooden headboard and floor-to-ceiling windows, soft morning daylight from the windows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 35.5
+  },
+  {
+   "id": "E4_hotel_2",
+   "env": "E4_hotel",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9132,
+   "face_seed": 9632,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, sitting in an armchair by the window holding a book, relaxed smile, wearing a fitted cream ribbed long-sleeve top and wide-leg trousers, in a luxury hotel bedroom with a neatly made white bed, wooden headboard and floor-to-ceiling windows, soft morning daylight from the windows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 35.6
+  },
+  {
+   "id": "E4_hotel_3",
+   "env": "E4_hotel",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9133,
+   "face_seed": 9633,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, standing by the floor-to-ceiling window, arms relaxed, looking at the camera, wearing a fitted sage green knit midi dress with long sleeves and white sneakers, in a luxury hotel bedroom with a neatly made white bed, wooden headboard and floor-to-ceiling windows, soft morning daylight from the windows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 35.8
+  },
+  {
+   "id": "E5_rooftop_1",
+   "env": "E5_rooftop",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9141,
+   "face_seed": 9641,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, sitting at a table with a glass of sparkling water, candle light on her face, soft smile, wearing a black satin blouse, at a rooftop restaurant at night with the city skyline lights behind her, warm string lights and candle light on her face, dark night sky. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 34.6
+  },
+  {
+   "id": "E5_rooftop_2",
+   "env": "E5_rooftop",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9142,
+   "face_seed": 9642,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, standing by the rooftop railing, city lights behind her, looking at the camera, wearing a fitted burgundy long-sleeve midi dress, at a rooftop restaurant at night with the city skyline lights behind her, warm string lights and candle light on her face, dark night sky. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 34.5
+  },
+  {
+   "id": "E5_rooftop_3",
+   "env": "E5_rooftop",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9143,
+   "face_seed": 9643,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, standing on the rooftop terrace, arms relaxed, city skyline behind her, wearing a fitted black long-sleeve top, black tailored trousers and heeled boots, at a rooftop restaurant at night with the city skyline lights behind her, warm string lights and candle light on her face, dark night sky. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 34.9
+  },
+  {
+   "id": "E6_garden_1",
+   "env": "E6_garden",
+   "frame": "close",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9151,
+   "face_seed": 9651,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, close-up portrait from the chest up, standing among flowers, squinting slightly in the sun, natural smile, wearing a white cotton blouse, in a lush outdoor garden with flowers and green hedges, bright midday sunlight with natural hard shadows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face already large",
+   "secs": 18.2
+  },
+  {
+   "id": "E6_garden_2",
+   "env": "E6_garden",
+   "frame": "medium",
+   "w": 1024,
+   "h": 1280,
+   "seed": 9152,
+   "face_seed": 9652,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, three-quarter length photo from the knees up, sitting on a wooden garden bench, hands in her lap, happy smile, wearing a yellow floral sundress with short sleeves, in a lush outdoor garden with flowers and green hedges, bright midday sunlight with natural hard shadows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 32.6
+  },
+  {
+   "id": "E6_garden_3",
+   "env": "E6_garden",
+   "frame": "full",
+   "w": 896,
+   "h": 1536,
+   "seed": 9153,
+   "face_seed": 9653,
+   "prompt": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo, her whole body visible from head to shoes, standing on a garden path, arms relaxed, looking at the camera, wearing a fitted white t-shirt tucked into high-waisted denim shorts and white sneakers, in a lush outdoor garden with flowers and green hedges, bright midday sunlight with natural hard shadows. candid smartphone photo taken by a friend, shot on an iPhone, everything in focus with a sharp detailed background, natural light, unedited, realistic skin texture with pores, real photo, fully clothed, no text, no watermark",
+   "face_step": "face pass",
+   "secs": 33.9
+  }
+ ]
+}
