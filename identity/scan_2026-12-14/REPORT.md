@@ -39,7 +39,7 @@ The groups come from both private HF repos. The V1, V2 and V4 training sets were
 
 `S<n>` = row `n` in `scores.csv`. Unless noted otherwise, all of these are from the V2 benchmark with the V2 face pass and have a **chin-length bob**.
 
-### PROPOSED (16)
+### PROPOSED (15)
 
 | ID | Shot | Angle / pose | Emotion | Notes |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ The groups come from both private HF repos. The V1, V2 and V4 training sets were
 | S0401 | medium/full | high angle | soft smile | |
 | S0383 | close-up | three-quarter, sunset | soft smile | |
 
-### REVIEW (14), owner decides
+### REVIEW (15), owner decides
 
 | IDs | What | Why it is only REVIEW |
 |---|---|---|
