@@ -1,0 +1,396 @@
+{
+ "stage1_generate_studio": {
+  "1": {
+   "class_type": "UNETLoader",
+   "inputs": {
+    "unet_name": "z_image_turbo_bf16.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  "2": {
+   "class_type": "CLIPLoader",
+   "inputs": {
+    "clip_name": "qwen_3_4b.safetensors",
+    "type": "lumina2"
+   }
+  },
+  "3": {
+   "class_type": "VAELoader",
+   "inputs": {
+    "vae_name": "ae.safetensors"
+   }
+  },
+  "L0": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "1",
+     0
+    ],
+    "lora_name": "mira_v2.safetensors",
+    "strength_model": 1.0
+   }
+  },
+  "L1": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "L0",
+     0
+    ],
+    "lora_name": "REALSTAGRAM_ZIMG.safetensors",
+    "strength_model": 0.4
+   }
+  },
+  "5": {
+   "class_type": "ModelSamplingAuraFlow",
+   "inputs": {
+    "model": [
+     "L1",
+     0
+    ],
+    "shift": 3.0
+   }
+  },
+  "6": {
+   "class_type": "CLIPTextEncode",
+   "inputs": {
+    "clip": [
+     "2",
+     0
+    ],
+    "text": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo of her standing naturally and facing the camera, weight on both feet, arms relaxed by her sides, hands open and relaxed, her whole body visible from the top of her head to her shoes with a little empty space above her head and below her feet, a relaxed neutral expression with a slight soft smile, wearing a fitted plain black crew-neck t-shirt tucked into high-waisted straight-leg blue jeans and white sneakers, plain light grey seamless studio backdrop, soft even diffused light, camera at her eye level from about 4 meters away with an 85mm lens, no lens distortion, sharp focus, natural skin texture with pores, realistic hands and anatomy, unedited photo, fully clothed, no text, no watermark"
+   }
+  },
+  "7": {
+   "class_type": "ConditioningZeroOut",
+   "inputs": {
+    "conditioning": [
+     "6",
+     0
+    ]
+   }
+  },
+  "8": {
+   "class_type": "EmptySD3LatentImage",
+   "inputs": {
+    "width": 896,
+    "height": 1536,
+    "batch_size": 1
+   }
+  },
+  "9": {
+   "class_type": "KSampler",
+   "inputs": {
+    "model": [
+     "5",
+     0
+    ],
+    "seed": 7101,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "positive": [
+     "6",
+     0
+    ],
+    "negative": [
+     "7",
+     0
+    ],
+    "latent_image": [
+     "8",
+     0
+    ],
+    "denoise": 1.0
+   }
+  },
+  "10": {
+   "class_type": "VAEDecode",
+   "inputs": {
+    "samples": [
+     "9",
+     0
+    ],
+    "vae": [
+     "3",
+     0
+    ]
+   }
+  },
+  "11": {
+   "class_type": "SaveImage",
+   "inputs": {
+    "images": [
+     "10",
+     0
+    ],
+    "filename_prefix": "fullbody/raw"
+   }
+  }
+ },
+ "stage1_generate_phone": {
+  "1": {
+   "class_type": "UNETLoader",
+   "inputs": {
+    "unet_name": "z_image_turbo_bf16.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  "2": {
+   "class_type": "CLIPLoader",
+   "inputs": {
+    "clip_name": "qwen_3_4b.safetensors",
+    "type": "lumina2"
+   }
+  },
+  "3": {
+   "class_type": "VAELoader",
+   "inputs": {
+    "vae_name": "ae.safetensors"
+   }
+  },
+  "L0": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "1",
+     0
+    ],
+    "lora_name": "mira_v2.safetensors",
+    "strength_model": 1.0
+   }
+  },
+  "L1": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "L0",
+     0
+    ],
+    "lora_name": "REALSTAGRAM_ZIMG.safetensors",
+    "strength_model": 0.4
+   }
+  },
+  "5": {
+   "class_type": "ModelSamplingAuraFlow",
+   "inputs": {
+    "model": [
+     "L1",
+     0
+    ],
+    "shift": 3.0
+   }
+  },
+  "6": {
+   "class_type": "CLIPTextEncode",
+   "inputs": {
+    "clip": [
+     "2",
+     0
+    ],
+    "text": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo taken by a friend who stands about 4 meters away holding the phone at her eye level, 2x telephoto, she stands naturally facing the camera, weight on both feet, arms relaxed by her sides, hands open and relaxed, her whole body visible from the top of her head to her shoes, a relaxed neutral expression with a slight soft smile, wearing a fitted plain black crew-neck t-shirt tucked into high-waisted straight-leg blue jeans and white sneakers, standing in front of a plain empty light grey painted wall, soft daylight from a window, candid iPhone photo, unedited, natural skin texture with pores, realistic hands and anatomy, everything in focus, fully clothed, no text, no watermark"
+   }
+  },
+  "7": {
+   "class_type": "ConditioningZeroOut",
+   "inputs": {
+    "conditioning": [
+     "6",
+     0
+    ]
+   }
+  },
+  "8": {
+   "class_type": "EmptySD3LatentImage",
+   "inputs": {
+    "width": 896,
+    "height": 1536,
+    "batch_size": 1
+   }
+  },
+  "9": {
+   "class_type": "KSampler",
+   "inputs": {
+    "model": [
+     "5",
+     0
+    ],
+    "seed": 7101,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "positive": [
+     "6",
+     0
+    ],
+    "negative": [
+     "7",
+     0
+    ],
+    "latent_image": [
+     "8",
+     0
+    ],
+    "denoise": 1.0
+   }
+  },
+  "10": {
+   "class_type": "VAEDecode",
+   "inputs": {
+    "samples": [
+     "9",
+     0
+    ],
+    "vae": [
+     "3",
+     0
+    ]
+   }
+  },
+  "11": {
+   "class_type": "SaveImage",
+   "inputs": {
+    "images": [
+     "10",
+     0
+    ],
+    "filename_prefix": "fullbody/raw"
+   }
+  }
+ },
+ "stage2_face_pass": {
+  "1": {
+   "class_type": "UNETLoader",
+   "inputs": {
+    "unet_name": "z_image_turbo_bf16.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  "2": {
+   "class_type": "CLIPLoader",
+   "inputs": {
+    "clip_name": "qwen_3_4b.safetensors",
+    "type": "lumina2"
+   }
+  },
+  "3": {
+   "class_type": "VAELoader",
+   "inputs": {
+    "vae_name": "ae.safetensors"
+   }
+  },
+  "L0": {
+   "class_type": "LoraLoaderModelOnly",
+   "inputs": {
+    "model": [
+     "1",
+     0
+    ],
+    "lora_name": "mira_v2.safetensors",
+    "strength_model": 1.0
+   }
+  },
+  "5": {
+   "class_type": "ModelSamplingAuraFlow",
+   "inputs": {
+    "model": [
+     "L0",
+     0
+    ],
+    "shift": 3.0
+   }
+  },
+  "6": {
+   "class_type": "CLIPTextEncode",
+   "inputs": {
+    "clip": [
+     "2",
+     0
+    ],
+    "text": "zmira, a woman in her mid-20s with a normal healthy curvy build, clothing size medium, with her signature blunt straight bangs and freckles, East Asian features, a soft round face, dark brown eyes, shoulder-length straight black hair, full-length photo of her standing naturally and facing the camera, weight on both feet, arms relaxed by her sides, hands open and relaxed, her whole body visible from the top of her head to her shoes with a little empty space above her head and below her feet, a relaxed neutral expression with a slight soft smile, wearing a fitted plain black crew-neck t-shirt tucked into high-waisted straight-leg blue jeans and white sneakers, plain light grey seamless studio backdrop, soft even diffused light, camera at her eye level from about 4 meters away with an 85mm lens, no lens distortion, sharp focus, natural skin texture with pores, realistic hands and anatomy, unedited photo, fully clothed, no text, no watermark, detailed face, sharp eyes, realistic skin texture"
+   }
+  },
+  "7": {
+   "class_type": "ConditioningZeroOut",
+   "inputs": {
+    "conditioning": [
+     "6",
+     0
+    ]
+   }
+  },
+  "9": {
+   "class_type": "KSampler",
+   "inputs": {
+    "model": [
+     "5",
+     0
+    ],
+    "seed": 7201,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "positive": [
+     "6",
+     0
+    ],
+    "negative": [
+     "7",
+     0
+    ],
+    "latent_image": [
+     "21",
+     0
+    ],
+    "denoise": 0.5
+   }
+  },
+  "10": {
+   "class_type": "VAEDecode",
+   "inputs": {
+    "samples": [
+     "9",
+     0
+    ],
+    "vae": [
+     "3",
+     0
+    ]
+   }
+  },
+  "11": {
+   "class_type": "SaveImage",
+   "inputs": {
+    "images": [
+     "10",
+     0
+    ],
+    "filename_prefix": "fullbody/facepass"
+   }
+  },
+  "20": {
+   "class_type": "LoadImage",
+   "inputs": {
+    "image": "fd_<take>.png"
+   }
+  },
+  "21": {
+   "class_type": "VAEEncode",
+   "inputs": {
+    "pixels": [
+     "20",
+     0
+    ],
+    "vae": [
+     "3",
+     0
+    ]
+   }
+  }
+ },
+ "_notes": "ComfyUI API format. Stage 2 runs on a face crop (face box + 0.9x margin, resized to 1024 px wide), then is blended back with an 18% feathered mask (ai-influencer-studio v3/mira3.py face_detail). Seeds 7101-7106 per variant."
+}
