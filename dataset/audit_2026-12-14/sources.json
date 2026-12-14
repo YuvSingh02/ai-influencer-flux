@@ -1,0 +1,1541 @@
+[
+ {
+  "set": "V1",
+  "file": "000.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/000.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "f411d6433d799247bc0811107637abba69a826d61626d40d3eb228eb5a50496a",
+  "size": 1254916
+ },
+ {
+  "set": "V1",
+  "file": "001.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/001.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "0730da40c568883bca259cac4a432fc462947e55e97538e6d759cd936401a357",
+  "size": 1101957
+ },
+ {
+  "set": "V1",
+  "file": "002.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/002.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "f25ddcf1f0897f5fd28605901d9bf11d6ef837a79ea5127202987b7fb3a00b8f",
+  "size": 1235686
+ },
+ {
+  "set": "V1",
+  "file": "003.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/003.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "2719fbf2fd457d42cde8e687510c76bcf8ab96c4925a26188cbbce27012337d6",
+  "size": 1009168
+ },
+ {
+  "set": "V1",
+  "file": "006.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/006.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "8f4af111d46735c78d6192c7ba7a75b05dc402f0ed8c785dbe8f97b229f999fe",
+  "size": 1414905
+ },
+ {
+  "set": "V1",
+  "file": "007.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/007.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "5d80cf2d9a17b0a17902205bdda2947c14de61091a26dd358d479c4643cdbc04",
+  "size": 1217782
+ },
+ {
+  "set": "V1",
+  "file": "008.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/008.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "1e77fbde434e1976ec92690380a1671d71b043629ca5abcaab3bb3b0160cfa9e",
+  "size": 1242847
+ },
+ {
+  "set": "V1",
+  "file": "009.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/009.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "9c1479c2716a0a6de61877b1970dc970449878dd1bd2e67e0741634bcd1fbc6f",
+  "size": 1294600
+ },
+ {
+  "set": "V1",
+  "file": "010.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/010.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a1b7b39657baaeb8bbeaaea850ecebb32df131f6b6aeab6b08278e529987120d",
+  "size": 1386029
+ },
+ {
+  "set": "V1",
+  "file": "011.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/011.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d0215b77488ea8bcc6ff11beb24a02802e733cdb2b772b246f27031d21e24706",
+  "size": 1067853
+ },
+ {
+  "set": "V1",
+  "file": "012.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/012.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "1fbdac2f5f5293f353309175f0e744171d2670e6a84aacb5ecc4c6472db4a6d6",
+  "size": 1240107
+ },
+ {
+  "set": "V1",
+  "file": "013.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/013.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d9098a6335f14585cc1f5f8cf979a91ac1385dc4c26d06b79b071635edd08695",
+  "size": 1176487
+ },
+ {
+  "set": "V1",
+  "file": "014.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/014.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "78b9df35a725e3f70fde7be1832cd57ff184f8a5f7d785367af3d3fd4b2f70a9",
+  "size": 1043198
+ },
+ {
+  "set": "V1",
+  "file": "015.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/015.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "01828b4bc30011d75ca9be59d1f7f23bba24afda326862369d2babbb60fdcf13",
+  "size": 1211987
+ },
+ {
+  "set": "V1",
+  "file": "016.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/016.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "38728c10401b8f908abf10e79df26f57f86f7172dba53d12f5b1d30f9832c09f",
+  "size": 1139002
+ },
+ {
+  "set": "V1",
+  "file": "017.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/017.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d1828c46f884c0f2e0ec1b790b6a02f0d506d55bc6c2b1233cbd5a900a81259d",
+  "size": 1124482
+ },
+ {
+  "set": "V1",
+  "file": "020.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/020.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "0aace466ea50e4c4e80b80c923520c296f0f2a6dd0fa5913b38016c628b7b236",
+  "size": 985063
+ },
+ {
+  "set": "V1",
+  "file": "021.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/021.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "9e64b3a01465b51b0b38347be2663c3443a3d321d2d03983a369c54fd6bb6248",
+  "size": 1092487
+ },
+ {
+  "set": "V1",
+  "file": "023.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/023.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "60c0975b055eefe3c91448a7135949dbe3ea00cd47c7ae43585757618aff0be1",
+  "size": 1231769
+ },
+ {
+  "set": "V1",
+  "file": "024.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/024.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "56105ccd2a0601fbfdf28c8a3e7f1e7e24874bf2fe6e876baa0e6465d6ad0d8c",
+  "size": 1133465
+ },
+ {
+  "set": "V1",
+  "file": "025.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/025.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "1f3fd06093b589e7e35e95660a6bc47ef16d1c0b22375ac45dc37b631ca54a7e",
+  "size": 1069433
+ },
+ {
+  "set": "V1",
+  "file": "026.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/026.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "ae048beef4d96e6051b9baa16f0421d8fce42622fa91ecced0c49807b34b155b",
+  "size": 1503865
+ },
+ {
+  "set": "V1",
+  "file": "028.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/028.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "9e44f915ec52a95cb738e1acb753a226c896bdf1a4d466d44863e86d525633ea",
+  "size": 1327498
+ },
+ {
+  "set": "V1",
+  "file": "030.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/030.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "ae1f3aba6a5bb992db43f57d22ec247a515acd839e612f55fb31d93aa600c48f",
+  "size": 940544
+ },
+ {
+  "set": "V1",
+  "file": "034.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/034.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "0aaadb2becf4d852931e6abad6e9653f9135c0b762c13b900cfdf8f10cb62ffc",
+  "size": 1336955
+ },
+ {
+  "set": "V1",
+  "file": "035.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/035.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d774884fa04fdcb30c393e08a559fb51769d98a43ce7a472ac1184fbb6a8aef0",
+  "size": 917361
+ },
+ {
+  "set": "V1",
+  "file": "036.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/036.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "73b6953171e1758de5368e52a024a13f0679b393767e59103b9472c823895beb",
+  "size": 1068177
+ },
+ {
+  "set": "V1",
+  "file": "037.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/037.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "beb4db653e486931265406d5615cb219f1e621095e79e94c1cd919e0260ccdf4",
+  "size": 1145655
+ },
+ {
+  "set": "V1",
+  "file": "038.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/038.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "948d02ee911f3920077c2197a1a4a0cc1b5134aba060f154ee4ac591da35bc22",
+  "size": 1183976
+ },
+ {
+  "set": "V1",
+  "file": "039.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/039.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "703d6bd93350a6fb6d36aab277173cfe1eb1a1192e53f91c59fc85f1519334a0",
+  "size": 1217696
+ },
+ {
+  "set": "V1",
+  "file": "040.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/040.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "fbbc927bbd639aad3d028fee68c1e7db26b5ea42d0ab0a502b78fbb026014137",
+  "size": 1113047
+ },
+ {
+  "set": "V1",
+  "file": "041.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/041.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "5cd8b97f89b10c9435e1060579983478738f7246abbb7c04494b930f19fb0baa",
+  "size": 1144219
+ },
+ {
+  "set": "V1",
+  "file": "042.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/042.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "c35670b39c3751115c0286415b3e2fa08792a1b5e0e857a2932bdd952eebbe69",
+  "size": 1591708
+ },
+ {
+  "set": "V1",
+  "file": "043.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/043.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "efc19bd93db1797acff72a810ec0eea36441066a62028893ffef24e9c1d27899",
+  "size": 1121006
+ },
+ {
+  "set": "V1",
+  "file": "044.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/044.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "2995bb449a5b153e7fb05e43af116036b6ba8a09b2de99509b659ec6a1549665",
+  "size": 1258229
+ },
+ {
+  "set": "V1",
+  "file": "046.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/046.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "bbf171d6dc6cef2775ee44eb0452df19d990fade287c97f212b2fdf4a7f2e89c",
+  "size": 923441
+ },
+ {
+  "set": "V1",
+  "file": "ref.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "dataset/ref.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "1402952156775497b6ac67899691e361ac4ad4ae8446d6364b72d843f289082c",
+  "size": 1332972
+ },
+ {
+  "set": "V2",
+  "file": "001.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/001.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "73b6c0bfc9df85e1c845b834dfba78be597bae643756a32a568bde479e04d882",
+  "size": 1528445
+ },
+ {
+  "set": "V2",
+  "file": "007.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/007.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "33632754e1ad8b71675af679217d3262e134d830a82f323474b7ab6e1591cb3f",
+  "size": 1662915
+ },
+ {
+  "set": "V2",
+  "file": "011.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/011.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "f663a6e8f112e05cae929812b03909b2eddcb13be8c2ab70dbaba839f60f13c9",
+  "size": 1631702
+ },
+ {
+  "set": "V2",
+  "file": "016.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/016.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "b3418b69d26ee549a801aab7c17cca543bae1f14df8fbf6c5f055d27fd258acc",
+  "size": 1715586
+ },
+ {
+  "set": "V2",
+  "file": "022.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/022.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a870e15c3e88f7a8ebc446c6213fd52cb515d4a6040b313a344a4cce979dfcfd",
+  "size": 1445436
+ },
+ {
+  "set": "V2",
+  "file": "025.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/025.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "0b0f8620d2910565e1b51d5142fe9e3ad66d48ca04026dfdabc52e665d1b958a",
+  "size": 1937025
+ },
+ {
+  "set": "V2",
+  "file": "052.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/052.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a81b8480088373dd906aa1371f197b84da3e0e1a66f54a288029f98a55be5792",
+  "size": 1618680
+ },
+ {
+  "set": "V2",
+  "file": "058.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/058.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "6e63859f0135687b4879ecd0beb3a8a786355642e4966980b57cb2bf9b51aaac",
+  "size": 1869428
+ },
+ {
+  "set": "V2",
+  "file": "062.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/062.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "94d2b64ca6ec9630c59617722ecada4bd3775dd1d292c516f227dd9bc6e797e9",
+  "size": 1645424
+ },
+ {
+  "set": "V2",
+  "file": "064.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/064.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "105f8d2effb25340d66cef619496d26c8ea588e04059f0927a2d05e39e15937a",
+  "size": 1555771
+ },
+ {
+  "set": "V2",
+  "file": "069.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/069.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a59c23aaf01bee72978328019a40f6f9f1475abfb9cd5de70d33492337c648a2",
+  "size": 1663018
+ },
+ {
+  "set": "V2",
+  "file": "070.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/070.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d4fd6dc0d22ec0eac6d3bec6b130fc74c357d58325b8b18fa8316b29289d4865",
+  "size": 1813928
+ },
+ {
+  "set": "V2",
+  "file": "072.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/072.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "80477aa6b631d41798cfa8d261a26de9e09980252bb553efb5a0ea34ebede133",
+  "size": 1652015
+ },
+ {
+  "set": "V2",
+  "file": "073.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/073.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "ea527105e7d2f3acb4f8b14bfd599967950f707d647da25e2b54bad72c7c8632",
+  "size": 1995103
+ },
+ {
+  "set": "V2",
+  "file": "080.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/080.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "4199fcee82639407a129b29f318dbdc5dc1bb7296eaeea43f07922e9e008c015",
+  "size": 1531476
+ },
+ {
+  "set": "V2",
+  "file": "083.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/083.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "b92a123c33ac15d8b026cd424ad2ded6c3d0d73c0c4d05f49f3a42cc71f04995",
+  "size": 1643055
+ },
+ {
+  "set": "V2",
+  "file": "092.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/092.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a2bad22767ede35edc49fff68fd082783f18a8246abc4e45c911de843286f6d8",
+  "size": 1576636
+ },
+ {
+  "set": "V2",
+  "file": "095.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/095.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "84c7cedef6cedbb38efc872380006e0ebea4dbd8827b0683f70c70de4783be97",
+  "size": 1681974
+ },
+ {
+  "set": "V2",
+  "file": "097.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/097.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "487d17bcea9670e7a0d1336673c233c50d752e3b6da51b15e6a695c4af7fedfa",
+  "size": 1887538
+ },
+ {
+  "set": "V2",
+  "file": "100.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/100.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "6f0613e64b0d6b5406ac5fd582af1bc5268e69cd621a059ad41c82bbe6e7c13a",
+  "size": 1745188
+ },
+ {
+  "set": "V2",
+  "file": "104.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/104.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "fa5a00566f4c3e0aae5f69fcdb818af8bbc225275c82d0b2585950038b0674f6",
+  "size": 1478602
+ },
+ {
+  "set": "V2",
+  "file": "106.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/106.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "97faa3c7761489f09fcdf158bcfbe68d8d2573515d00ad2aede1e54687334b7e",
+  "size": 1363145
+ },
+ {
+  "set": "V2",
+  "file": "112.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/112.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "423f42026f303278060174ae21b8399874adfd1ffac1514d2e14cb8781a18d7f",
+  "size": 1741687
+ },
+ {
+  "set": "V2",
+  "file": "121.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/121.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "0542a0c67eed11b2fa368e476630633daf6d739b1f35e7b8798d52890d65a398",
+  "size": 1969712
+ },
+ {
+  "set": "V2",
+  "file": "123.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/123.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "25dd62e1e4d5753a855f3148d6cab17c189922a06d5b581c89cf7e265b488c0b",
+  "size": 1594240
+ },
+ {
+  "set": "V2",
+  "file": "130.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/130.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "a184aca3009884287f9a48002da8ad3d2da0f4c7cf2f82262f1b925cce0090c9",
+  "size": 1532693
+ },
+ {
+  "set": "V2",
+  "file": "132.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/132.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "4305e4296e50333ff86bf1f623f0b55af83470628e0fbfc699cec1c5f2fdaa02",
+  "size": 1963426
+ },
+ {
+  "set": "V2",
+  "file": "140.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/140.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "99fbfbf1ecb547656d4a1dbf325dfcfee8a6d06e682c7f12bef7afae82dd3eb9",
+  "size": 1693653
+ },
+ {
+  "set": "V2",
+  "file": "144.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/144.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "6b7311ca900f269e5434922378ffcd012fe7f0160ba94caeab6f1674ab74e247",
+  "size": 1704028
+ },
+ {
+  "set": "V2",
+  "file": "145.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/145.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "afda7f13467525d009d9c88407673e4a2c2d286f70226bb3294447c15e449e93",
+  "size": 1643420
+ },
+ {
+  "set": "V2",
+  "file": "151.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/151.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "c59b4c3f9fb63e53a0ae3885918c97e13d1ee6e35096aee3df9d85efaedc24cc",
+  "size": 1765359
+ },
+ {
+  "set": "V2",
+  "file": "156.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/156.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "5f30b9f63971b690d153418ae3e67f2b73881a966deb6a64c78fe5f3fc99c2db",
+  "size": 1762472
+ },
+ {
+  "set": "V2",
+  "file": "157.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/157.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "d42e75e7e8f63fd2862d64dbb7118887ba7a612de8a32823c3a2cd2113d1465d",
+  "size": 1607832
+ },
+ {
+  "set": "V2",
+  "file": "162.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/162.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "4ff9103153eeea68960d37f53ddc3f5058a5fc96b0244f7272949deca5cbbe1c",
+  "size": 1771439
+ },
+ {
+  "set": "V2",
+  "file": "163.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/163.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "411d51fcd8ad0f2fd88c744697e4e38d21cefc3f21b5e1ae935d8468bf068a9f",
+  "size": 1775104
+ },
+ {
+  "set": "V2",
+  "file": "168.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/168.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "3ab2d6bd99881b35531f8eb42d5ee90275848cd406731512f6a4528f380fbfca",
+  "size": 1486387
+ },
+ {
+  "set": "V2",
+  "file": "172.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/172.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "859e420973887338d38f2be28a912be3cf160a1bcbc170c169bba6fe26f14529",
+  "size": 1462661
+ },
+ {
+  "set": "V2",
+  "file": "178.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/178.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "06f42d00484411dc61d523cbba770131ce13dfd5220f105951649b178d2e4c9f",
+  "size": 1605705
+ },
+ {
+  "set": "V2",
+  "file": "181.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/181.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "bbd1331c17b769a69c3f5c85275960f98966b213a8c1573c336e84715c0358ce",
+  "size": 1419313
+ },
+ {
+  "set": "V2",
+  "file": "192.png",
+  "repo": "yuvraj1205/mira-lora",
+  "path": "v2/dataset_v2/192.png",
+  "revision": "77d5f58b83c9da48f0be711919e85d89a5403a0f",
+  "sha256": "b1548ba3a339485f73554e78553b95ed238abdc0f0d03f95433c7b5853296f84",
+  "size": 1849791
+ },
+ {
+  "set": "V4train",
+  "file": "A02_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A02_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "038dbe40313f6cc16e82b1d38ba6d7d9781ce5e23a5ea51db8a72d4b98f5851c",
+  "size": 1000805
+ },
+ {
+  "set": "V4train",
+  "file": "A03_2301.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A03_2301.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "b7778a5d0235fe6db71d46e6057720481749509ad998b2bc05a4d36ecbe06d84",
+  "size": 1050709
+ },
+ {
+  "set": "V4train",
+  "file": "A06_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A06_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "229cb59c724a2338257d9cb0029ad988eab7fee547689d54bea181753a88e106",
+  "size": 1109828
+ },
+ {
+  "set": "V4train",
+  "file": "A07_2305.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A07_2305.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6b1b77bfe712c80c349dc0261b428fac2671a0832644c9b3c9b9af3a7bcd7bb6",
+  "size": 1051982
+ },
+ {
+  "set": "V4train",
+  "file": "A08_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A08_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "2ca39be9d6f2bae25e3c11ce9787ec894a85b0c42eef851ee7e79abb53bac37e",
+  "size": 1205098
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_001.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_001.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "73b6c0bfc9df85e1c845b834dfba78be597bae643756a32a568bde479e04d882",
+  "size": 1528445
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_007.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_007.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "33632754e1ad8b71675af679217d3262e134d830a82f323474b7ab6e1591cb3f",
+  "size": 1662915
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_011.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_011.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "f663a6e8f112e05cae929812b03909b2eddcb13be8c2ab70dbaba839f60f13c9",
+  "size": 1631702
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_016.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_016.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "b3418b69d26ee549a801aab7c17cca543bae1f14df8fbf6c5f055d27fd258acc",
+  "size": 1715586
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_022.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_022.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a870e15c3e88f7a8ebc446c6213fd52cb515d4a6040b313a344a4cce979dfcfd",
+  "size": 1445436
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_052.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_052.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a81b8480088373dd906aa1371f197b84da3e0e1a66f54a288029f98a55be5792",
+  "size": 1618680
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_058.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_058.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6e63859f0135687b4879ecd0beb3a8a786355642e4966980b57cb2bf9b51aaac",
+  "size": 1869428
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_064.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_064.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "105f8d2effb25340d66cef619496d26c8ea588e04059f0927a2d05e39e15937a",
+  "size": 1555771
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_069.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_069.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a59c23aaf01bee72978328019a40f6f9f1475abfb9cd5de70d33492337c648a2",
+  "size": 1663018
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_070.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_070.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d4fd6dc0d22ec0eac6d3bec6b130fc74c357d58325b8b18fa8316b29289d4865",
+  "size": 1813928
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_072.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_072.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "80477aa6b631d41798cfa8d261a26de9e09980252bb553efb5a0ea34ebede133",
+  "size": 1652015
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_073.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_073.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "ea527105e7d2f3acb4f8b14bfd599967950f707d647da25e2b54bad72c7c8632",
+  "size": 1995103
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_080.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_080.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "4199fcee82639407a129b29f318dbdc5dc1bb7296eaeea43f07922e9e008c015",
+  "size": 1531476
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_083.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_083.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "b92a123c33ac15d8b026cd424ad2ded6c3d0d73c0c4d05f49f3a42cc71f04995",
+  "size": 1643055
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_092.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_092.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a2bad22767ede35edc49fff68fd082783f18a8246abc4e45c911de843286f6d8",
+  "size": 1576636
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_095.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_095.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "84c7cedef6cedbb38efc872380006e0ebea4dbd8827b0683f70c70de4783be97",
+  "size": 1681974
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_097.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_097.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "487d17bcea9670e7a0d1336673c233c50d752e3b6da51b15e6a695c4af7fedfa",
+  "size": 1887538
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_100.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_100.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6f0613e64b0d6b5406ac5fd582af1bc5268e69cd621a059ad41c82bbe6e7c13a",
+  "size": 1745188
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_104.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_104.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "fa5a00566f4c3e0aae5f69fcdb818af8bbc225275c82d0b2585950038b0674f6",
+  "size": 1478602
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_106.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_106.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "97faa3c7761489f09fcdf158bcfbe68d8d2573515d00ad2aede1e54687334b7e",
+  "size": 1363145
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_112.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_112.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "423f42026f303278060174ae21b8399874adfd1ffac1514d2e14cb8781a18d7f",
+  "size": 1741687
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_121.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_121.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "0542a0c67eed11b2fa368e476630633daf6d739b1f35e7b8798d52890d65a398",
+  "size": 1969712
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_123.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_123.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "25dd62e1e4d5753a855f3148d6cab17c189922a06d5b581c89cf7e265b488c0b",
+  "size": 1594240
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_130.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_130.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a184aca3009884287f9a48002da8ad3d2da0f4c7cf2f82262f1b925cce0090c9",
+  "size": 1532693
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_132.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_132.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "4305e4296e50333ff86bf1f623f0b55af83470628e0fbfc699cec1c5f2fdaa02",
+  "size": 1963426
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_140.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_140.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "99fbfbf1ecb547656d4a1dbf325dfcfee8a6d06e682c7f12bef7afae82dd3eb9",
+  "size": 1693653
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_144.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_144.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6b7311ca900f269e5434922378ffcd012fe7f0160ba94caeab6f1674ab74e247",
+  "size": 1704028
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_145.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_145.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "afda7f13467525d009d9c88407673e4a2c2d286f70226bb3294447c15e449e93",
+  "size": 1643420
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_151.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_151.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "c59b4c3f9fb63e53a0ae3885918c97e13d1ee6e35096aee3df9d85efaedc24cc",
+  "size": 1765359
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_156.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_156.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "5f30b9f63971b690d153418ae3e67f2b73881a966deb6a64c78fe5f3fc99c2db",
+  "size": 1762472
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_157.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_157.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d42e75e7e8f63fd2862d64dbb7118887ba7a612de8a32823c3a2cd2113d1465d",
+  "size": 1607832
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_162.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_162.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "4ff9103153eeea68960d37f53ddc3f5058a5fc96b0244f7272949deca5cbbe1c",
+  "size": 1771439
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_163.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_163.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "411d51fcd8ad0f2fd88c744697e4e38d21cefc3f21b5e1ae935d8468bf068a9f",
+  "size": 1775104
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_168.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_168.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "3ab2d6bd99881b35531f8eb42d5ee90275848cd406731512f6a4528f380fbfca",
+  "size": 1486387
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_172.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_172.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "859e420973887338d38f2be28a912be3cf160a1bcbc170c169bba6fe26f14529",
+  "size": 1462661
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_178.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_178.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "06f42d00484411dc61d523cbba770131ce13dfd5220f105951649b178d2e4c9f",
+  "size": 1605705
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_181.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_181.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "bbd1331c17b769a69c3f5c85275960f98966b213a8c1573c336e84715c0358ce",
+  "size": 1419313
+ },
+ {
+  "set": "V4train",
+  "file": "A_core_v2__v2_192.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/A_core_v2__v2_192.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "b1548ba3a339485f73554e78553b95ed238abdc0f0d03f95433c7b5853296f84",
+  "size": 1849791
+ },
+ {
+  "set": "V4train",
+  "file": "B02_2403.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B02_2403.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "fe5ccae095ff82226f5f2bfd681409cd9a91fb13dd0eee9f4e8f54c3af3b8a1d",
+  "size": 1199634
+ },
+ {
+  "set": "V4train",
+  "file": "B04_2405.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B04_2405.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "5c10aec83710b980ae793ce98f9364135125970508af7894c66b434d59530bfd",
+  "size": 1053259
+ },
+ {
+  "set": "V4train",
+  "file": "B_v3_pass__v3_d051.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B_v3_pass__v3_d051.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "5d33220416c3a708e68c949b9a49f2a74d247b16eee4ec8eb5f157507b378eda",
+  "size": 1421635
+ },
+ {
+  "set": "V4train",
+  "file": "B_v3_pass__v3_d070.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B_v3_pass__v3_d070.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "205d71fe8c8ed53374dff8381b14a4c598eddffce8fa4714f18855653876563a",
+  "size": 1456926
+ },
+ {
+  "set": "V4train",
+  "file": "B_v3_pass__v3_d102.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B_v3_pass__v3_d102.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "dcd7bc5337f918b03eadd2e67dc9871ee6debb5ebaa177c88d53ea09db8ea919",
+  "size": 1380135
+ },
+ {
+  "set": "V4train",
+  "file": "B_v3_pass__v3_d112.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B_v3_pass__v3_d112.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "63ba0c89d3b0ff9b29f22b7744dd1873404a414ce2b8c17098d8520c47ef530d",
+  "size": 1460328
+ },
+ {
+  "set": "V4train",
+  "file": "B_v3_pass__v3_l035.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/B_v3_pass__v3_l035.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d2553ed871e7fd3f7f2227eed24062549641826278015054dd0ffc05a4d14096",
+  "size": 1921270
+ },
+ {
+  "set": "V4train",
+  "file": "C_bank12_pass__bank12_01_s1010.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/C_bank12_pass__bank12_01_s1010.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "5beba02cbe39943b17a65fbbee7468ac133e2ecdd10dcf1dbc2efd0689c4322f",
+  "size": 1187373
+ },
+ {
+  "set": "V4train",
+  "file": "C_bank12_pass__bank12_02_s1021.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/C_bank12_pass__bank12_02_s1021.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "401f431793d4d7861e8bdee4ca9ebb5c1a5a9d498b907a25bac92563da7b087c",
+  "size": 1457107
+ },
+ {
+  "set": "V4train",
+  "file": "C_bank12_pass__bank12_03_s1030.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/C_bank12_pass__bank12_03_s1030.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "ad89aedb1b3f948a5d606f57be150bf79279e76f4fdfa4ca04573cf2b609dfc9",
+  "size": 1385247
+ },
+ {
+  "set": "V4train",
+  "file": "C_bank12_pass__bank12_06_s1060.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/C_bank12_pass__bank12_06_s1060.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "8837eddc9c61693aff9d2da53b8c11d235c81e8dc45099778c6abfa72179cc1b",
+  "size": 887598
+ },
+ {
+  "set": "V4train",
+  "file": "D_bank12_eye__bank12_05_s1051.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/D_bank12_eye__bank12_05_s1051.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "28c0084c5fd1731c7de28e3c28e17952b9cbcac03c2f70fdb2b50775484c4ae1",
+  "size": 775228
+ },
+ {
+  "set": "V4train",
+  "file": "D_bank12_eye__bank12_09_s1091.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/D_bank12_eye__bank12_09_s1091.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a20d0501db4af78f62876a8378fa6b867b48b20350adaef7ec183ce7c01d24bc",
+  "size": 1048648
+ },
+ {
+  "set": "V4train",
+  "file": "D_bank12_eye__bank12_11_s1111.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/D_bank12_eye__bank12_11_s1111.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "bfc04baf484e5af205b31b56c09cf7170a5b7c51b58bbb43772f3c6cd610c6c2",
+  "size": 1077109
+ },
+ {
+  "set": "V4train",
+  "file": "D_bank12_eye__bank12_12_s1121.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/D_bank12_eye__bank12_12_s1121.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "41bebeded71bf51474a6eeead8c48d30e67a53f09743c123e65a3b575208e9c1",
+  "size": 1079810
+ },
+ {
+  "set": "V4train",
+  "file": "E02_2302.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E02_2302.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d9208143397b85897144e62e3041e923ea6fb6cf549e46a660e9c355392ec213",
+  "size": 1570975
+ },
+ {
+  "set": "V4train",
+  "file": "E06_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E06_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "ba2df5edd40812ef9479660a0dcc5383557b05094d68ec3694a9035b729489d1",
+  "size": 1269986
+ },
+ {
+  "set": "V4train",
+  "file": "E07_2303.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E07_2303.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "441f4d6e0d2471143ba39b28d367d532f1819833e0d6f35eba8f244295797077",
+  "size": 1425270
+ },
+ {
+  "set": "V4train",
+  "file": "E08_2303.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E08_2303.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "aed1ec1437bc20616108b075d37c51974b58df54e816b277c942460707c98816",
+  "size": 1651678
+ },
+ {
+  "set": "V4train",
+  "file": "E_v3_borderline_3q__v3_d024.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E_v3_borderline_3q__v3_d024.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6f0f1260ccf1616a621b1d7417d9356ada4849e101a6b6728454e088906a1e2c",
+  "size": 1473326
+ },
+ {
+  "set": "V4train",
+  "file": "E_v3_borderline_3q__v3_d034.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E_v3_borderline_3q__v3_d034.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "c0b20392d1f0573924023d3a169c9e2e12e9635901ea46ca4bc0335932644aa6",
+  "size": 1503220
+ },
+ {
+  "set": "V4train",
+  "file": "E_v3_borderline_3q__v3_d094.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/E_v3_borderline_3q__v3_d094.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "0fa413fa43c2293edd9da87e1ce025326999c350c44eff4aa88f87736c682158",
+  "size": 1405871
+ },
+ {
+  "set": "V4train",
+  "file": "G05_2202.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G05_2202.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "6dcdde16f88917356a82eb258669fe65aa45c724899d1a8a4c38cb89f807264b",
+  "size": 1013626
+ },
+ {
+  "set": "V4train",
+  "file": "G06_2201.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G06_2201.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d89639d3e0dbc213497631815d181b2b56571880e2d1bea408375248cf982f28",
+  "size": 1487054
+ },
+ {
+  "set": "V4train",
+  "file": "G09_2201.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G09_2201.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "94e34021f01818332ecdbdc34a645f9f5d7f41034ccf6069192026a56a12b5c8",
+  "size": 1283367
+ },
+ {
+  "set": "V4train",
+  "file": "G16_2203.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G16_2203.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "07d45c5b9437a6a567292ac2bcff19dd28b77b5c1e55516e325d53ee064f9b4f",
+  "size": 1121867
+ },
+ {
+  "set": "V4train",
+  "file": "G20_2201.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G20_2201.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "3fb010257c61fa108ae409960f8cb4102f7d17ee5004c7a827a184b969082eaf",
+  "size": 1273450
+ },
+ {
+  "set": "V4train",
+  "file": "G21_2204.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G21_2204.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "751c1cca0648cee8744a936c991339c817d19bbce6af81fdccbbefcfbbf38952",
+  "size": 1364674
+ },
+ {
+  "set": "V4train",
+  "file": "G23_2204.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G23_2204.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "54658e2b8df9732835cd032ba2909db9b407cb4c42e331c4ac82dbc02940d5c0",
+  "size": 1171785
+ },
+ {
+  "set": "V4train",
+  "file": "G25_2201.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G25_2201.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "7a188b4ba77c2d52c523fbb1581978a5a0f7691384f23699b18fd0bf543756bd",
+  "size": 1385057
+ },
+ {
+  "set": "V4train",
+  "file": "G26_2202.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G26_2202.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "814f2325b07372fd30a54e84401924e4f296e58d5e4a23126ff3295c3903db77",
+  "size": 1052654
+ },
+ {
+  "set": "V4train",
+  "file": "G27_2203.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/G27_2203.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "a5e2b9dfe8486d394f153a2bdddba38552ffce2302a256aba453ce23f6e43307",
+  "size": 1557944
+ },
+ {
+  "set": "V4train",
+  "file": "H03_2404.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/H03_2404.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d684560568596fb26ca217602ed337148d4665cf3d078186391e5ff516aae2d3",
+  "size": 1525649
+ },
+ {
+  "set": "V4train",
+  "file": "H04_2403.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/H04_2403.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "ec6f2a1ccf4de94f74f0f1a589623ada822b0003edd0f3564c72b73dab70ecdf",
+  "size": 1202236
+ },
+ {
+  "set": "V4train",
+  "file": "L03_2401.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/L03_2401.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "5fb11d500f6ba6060b333532d514d6a71a93dc7d63f76713a8a1758b547d7075",
+  "size": 1308059
+ },
+ {
+  "set": "V4train",
+  "file": "P03_2301.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P03_2301.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "2c0870d365eb93d6b4c231b10b1c6e71295858425f7da061ca7b66c5eb1f0404",
+  "size": 1345358
+ },
+ {
+  "set": "V4train",
+  "file": "P04_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P04_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "87f47726c537692dbf045ae13afcd6af3564d6d2fff7667f3a9d1af2550132c0",
+  "size": 1202813
+ },
+ {
+  "set": "V4train",
+  "file": "P06_2305.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P06_2305.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "450a9de2962a2b554a6344d0eee34c86b206eddebb6f272c0a84271d08ef4fe7",
+  "size": 1224627
+ },
+ {
+  "set": "V4train",
+  "file": "P3_low_2104.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P3_low_2104.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "58d41d3d5b9c19c43616d514ac61c05a437d47b9b8e8ba1cf64af7a7d773a4a4",
+  "size": 952992
+ },
+ {
+  "set": "V4train",
+  "file": "P4_high_2101.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P4_high_2101.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "43cf0a7578f70f27d7c6f5c6e148d81e17efeeb1230216c92df56aee3e4f2a0b",
+  "size": 839851
+ },
+ {
+  "set": "V4train",
+  "file": "P6_walk_2104.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/train/P6_walk_2104.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "948d4ad28386441960c69de8282fa9a34ff188e45d93d61788447b370d5291a8",
+  "size": 1108277
+ },
+ {
+  "set": "V4val",
+  "file": "A_core_v2__v2_025.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/A_core_v2__v2_025.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "0b0f8620d2910565e1b51d5142fe9e3ad66d48ca04026dfdabc52e665d1b958a",
+  "size": 1937025
+ },
+ {
+  "set": "V4val",
+  "file": "A_core_v2__v2_062.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/A_core_v2__v2_062.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "94d2b64ca6ec9630c59617722ecada4bd3775dd1d292c516f227dd9bc6e797e9",
+  "size": 1645424
+ },
+ {
+  "set": "V4val",
+  "file": "E05_2301.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/E05_2301.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "0173b31a20fa425c3fa5f3ad48d08ed95a3c79d06b75c118ef369c1fb472c828",
+  "size": 1554359
+ },
+ {
+  "set": "V4val",
+  "file": "E09_2304.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/E09_2304.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "4dd57ef05cd3e7bd3a1c2a41819e4afe22a634f3f6e4d1126a4554c8ae521494",
+  "size": 1132942
+ },
+ {
+  "set": "V4val",
+  "file": "G01_2204.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/G01_2204.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "d71721f80ee9889dd92393f13f0b3eda73cefdd0b7d20a376aef663521ba9ef0",
+  "size": 1109042
+ },
+ {
+  "set": "V4val",
+  "file": "G03_2201.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/G03_2201.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "370082fdd9e2670bcb0af9065cd083b9d0ccd5b7402b43c538955edfbec1fbe1",
+  "size": 1092592
+ },
+ {
+  "set": "V4val",
+  "file": "G10_2204.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/G10_2204.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "357b6a6237f80b07a54e00844aca186aab1608078218e58eaf09da9d4bc435f3",
+  "size": 1055166
+ },
+ {
+  "set": "V4val",
+  "file": "G17_2204.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/G17_2204.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "374286bc1c4d8eaee13cf001c65702895e61ffc099f2b1a6d926019d34f82fe7",
+  "size": 1263527
+ },
+ {
+  "set": "V4val",
+  "file": "H02_2406.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/H02_2406.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "c640dbcf3f81b66b9a00499c4a03eef3b808e439db77c9c1c1bdc2aa7e310836",
+  "size": 1290401
+ },
+ {
+  "set": "V4val",
+  "file": "P05_2301.png",
+  "repo": "yuvraj1205/mira-flux-lora",
+  "path": "dataset/mira_v4_2026-12-13/val/P05_2301.png",
+  "revision": "07690b1ae852427b2e2f796a2e121494581bb3b0",
+  "sha256": "ba8fbb575f65050d28a59bea11225d43b2f13f0274b3165bb07d3b4347b7fd1b",
+  "size": 1123957
+ }
+]
