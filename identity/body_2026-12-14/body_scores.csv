@@ -1,0 +1,12 @@
+cid,clothing,camera,face_w_px,face_h_px,shoulder_over_face_w,waist_over_shoulder,hip_over_shoulder,waist_over_hip,shoulder_to_waist_over_face_h,waist_to_hip_over_face_h,chin_to_shoulder_over_face_h,upper_arm_over_face_w,valid
+C18,tight sports bra + leggings,"chest height, ~1.5 m, slight high angle, normal lens",187,252,2.63,0.61,0.89,0.69,1.42,0.81,0.36,0.36,yes
+C22,fitted swimsuit + sarong,"mirror selfie, close",162,235,2.95,0.73,0.97,0.76,1.53,0.76,0.49,0.44,shoulder/waist yes; hip NO (sarong)
+C05,loose shirt + loose pleated trousers,mirror selfie with flash,195,260,2.70,0.77,1.01,0.76,1.68,0.54,0.42,,shoulder only
+C10,fitted strappy dress,very close mirror selfie (wide-angle),231,319,2.72,,,,,,0.26,,shoulder yes
+C31,"fitted crop cardigan, bare midriff","close, slightly above",273,364,2.36,0.72,,,1.55,,0.22,,"yes, perspective-compressed torso"
+C12,fitted ribbed turtleneck,"mirror selfie in car, seated",240,338,2.81,,,,,,0.27,,shoulder approx
+C11,bulky bomber jacket + slim black jeans,"~3 m, eye level, walking",150,201,3.82,,0.65,,,,0.31,,silhouette only
+C01,fitted burgundy top,"close, seated, slightly low",281,376,2.81,,,,,,0.42,,shoulder approx
+C13,fitted strappy dress,"close selfie, slightly above",280,391,2.49,,,,,,0.20,,yes
+C37,satin slip,close mirror selfie,260,374,2.58,,,,,,0.25,,yes
+C20,shirt,close mirror selfie in car,311,450,2.65,,,,,,0.22,,approx (shirt)
