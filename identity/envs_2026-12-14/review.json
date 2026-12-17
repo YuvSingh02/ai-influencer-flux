@@ -1,0 +1,203 @@
+{
+ "scale": "1 (bad) - 5 (excellent), by eye; body_vs_C18 null = body not visible",
+ "images": [
+  {
+   "id": "E1_cafe_1",
+   "identity": 4,
+   "body_vs_C18": null,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 5,
+   "photo_quality": 4,
+   "verdict": "KEEP",
+   "notes": "same girl; face a little fuller and freckles heavier than C14/C24; hands on cup correct; soft window light plausible"
+  },
+  {
+   "id": "E1_cafe_2",
+   "identity": 5,
+   "body_vs_C18": 4,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 5,
+   "photo_quality": 5,
+   "verdict": "KEEP",
+   "notes": "best of set (C24 0.707); blazer, natural window light, clean background"
+  },
+  {
+   "id": "E1_cafe_3",
+   "identity": 4,
+   "body_vs_C18": 2,
+   "background_realism": 4,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "body overshoots C18: much larger bust and wider hips/thighs than the approved reference"
+  },
+  {
+   "id": "E2_nyc_1",
+   "identity": 4,
+   "body_vs_C18": null,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 5,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "SFace vs C14 low (0.433) but same girl by eye; a few stray hair strands"
+  },
+  {
+   "id": "E2_nyc_2",
+   "identity": 5,
+   "body_vs_C18": 4,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 5,
+   "verdict": "KEEP",
+   "notes": "walking crosswalk with coffee; cabs and street realistic; hand + cup correct; dress shorter than prompted (knee-length intended)"
+  },
+  {
+   "id": "E2_nyc_3",
+   "identity": 4,
+   "body_vs_C18": 3,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "closest to the requested head-to-feet eye-level shot; body fuller than C18 (waist less defined) but plausible; face small (120 px)"
+  },
+  {
+   "id": "E3_beach_1",
+   "identity": 4,
+   "body_vs_C18": null,
+   "background_realism": 4,
+   "light_shadow_interaction": 3,
+   "anatomy": 5,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "sun behind her but face evenly front-lit (no rim/backlight on face); skin a bit smooth; stray hairs"
+  },
+  {
+   "id": "E3_beach_2",
+   "identity": 4,
+   "body_vs_C18": 2,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "neckline deeper than prompted (cleavage) and bust larger than C18; not brand-safe default"
+  },
+  {
+   "id": "E3_beach_3",
+   "identity": 4,
+   "body_vs_C18": 3,
+   "background_realism": 4,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "golden side light on body works; barefoot feet correct; body slightly fuller than C18"
+  },
+  {
+   "id": "E4_hotel_1",
+   "identity": 5,
+   "body_vs_C18": null,
+   "background_realism": 4,
+   "light_shadow_interaction": 4,
+   "anatomy": 5,
+   "photo_quality": 3,
+   "verdict": "KEEP",
+   "notes": "strong identity (C24 0.712); flyaway hair lines on top of head look like artifacts; eye-L reading 42 is window catchlight, eyes look dark brown"
+  },
+  {
+   "id": "E4_hotel_2",
+   "identity": 4,
+   "body_vs_C18": 3,
+   "background_realism": 5,
+   "light_shadow_interaction": 4,
+   "anatomy": 5,
+   "photo_quality": 5,
+   "verdict": "KEEP",
+   "notes": "reading in armchair; hands and book correct; realistic room and window light"
+  },
+  {
+   "id": "E4_hotel_3",
+   "identity": 3,
+   "body_vs_C18": 3,
+   "background_realism": 4,
+   "light_shadow_interaction": 4,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "body shape closest to C18 of the full-body set (bust larger); face small and slightly different; window-view perspective a bit steep"
+  },
+  {
+   "id": "E5_rooftop_1",
+   "identity": 4,
+   "body_vs_C18": null,
+   "background_realism": 5,
+   "light_shadow_interaction": 3,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "night rooftop realistic, but face lit evenly like a flash instead of warm candle light"
+  },
+  {
+   "id": "E5_rooftop_2",
+   "identity": 5,
+   "body_vs_C18": 3,
+   "background_realism": 4,
+   "light_shadow_interaction": 3,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "OK",
+   "notes": "good identity (C24 0.698); fitted dress, body fuller than C18; flat front lighting at night"
+  },
+  {
+   "id": "E5_rooftop_3",
+   "identity": 4,
+   "body_vs_C18": 2,
+   "background_realism": 4,
+   "light_shadow_interaction": 3,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "body heavier than C18 (large bust, wide hips/thighs); flat flash lighting"
+  },
+  {
+   "id": "E6_garden_1",
+   "identity": 3,
+   "body_vs_C18": null,
+   "background_realism": 5,
+   "light_shadow_interaction": 3,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "unprompted wink (one eye closed) - eye colour/identity cannot be checked; bright-sun prompt but face lit softly"
+  },
+  {
+   "id": "E6_garden_2",
+   "identity": 3,
+   "body_vs_C18": 2,
+   "background_realism": 5,
+   "light_shadow_interaction": 3,
+   "anatomy": 4,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "weaker face match (C14 0.426), fuller face; deep neckline; body fuller than C18"
+  },
+  {
+   "id": "E6_garden_3",
+   "identity": 4,
+   "body_vs_C18": 2,
+   "background_realism": 4,
+   "light_shadow_interaction": 3,
+   "anatomy": 3,
+   "photo_quality": 4,
+   "verdict": "REJECT",
+   "notes": "camera came out high/top-down: big head, short foreshortened legs - not eye-level; bust larger than C18; ground has hard shadows but she has none"
+  }
+ ]
+}

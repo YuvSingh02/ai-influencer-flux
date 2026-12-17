@@ -1,0 +1,259 @@
+{
+ "items": [
+  {
+   "n": 390,
+   "tier": "PROPOSED",
+   "category": "full body | front, standing, arms relaxed | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); best match to the requested shot; black tee + grey leggings, grey studio; body slimmer than C18 (smaller bust, straighter waist)",
+   "bin": "GUIDE",
+   "bin_reason": "front head-to-feet framing, arms relaxed, eye-level studio; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair; body slimmer than C18"
+  },
+  {
+   "n": 392,
+   "tier": "PROPOSED",
+   "category": "full body | front, standing, arms relaxed | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); same set, 2nd seed; body slimmer than C18 (smaller bust, straighter waist)",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0390 (weaker or same use); bob hair"
+  },
+  {
+   "n": 391,
+   "tier": "REVIEW",
+   "category": "full body | front, standing, arms relaxed | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 3rd seed, weaker face (SFace 0.50); body slimmer than C18 (smaller bust, straighter waist)",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0390 (weaker or same use); bob hair"
+  },
+  {
+   "n": 334,
+   "tier": "PROPOSED",
+   "category": "full body | low angle, standing | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); navy tee + leggings; hips slightly fuller than 390; body slimmer than C18 (smaller bust, straighter waist)",
+   "bin": "GUIDE",
+   "bin_reason": "low-angle full-body framing; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair; body slimmer than C18"
+  },
+  {
+   "n": 333,
+   "tier": "PROPOSED",
+   "category": "full body | low angle, standing | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0334 (weaker or same use); bob hair"
+  },
+  {
+   "n": 335,
+   "tier": "REVIEW",
+   "category": "full body | low angle | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 3rd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0334 (weaker or same use); bob hair"
+  },
+  {
+   "n": 397,
+   "tier": "PROPOSED",
+   "category": "full body | walking toward camera | happy smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); highest SFace in scan (0.642); olive tank + leggings; body closest to C18 of the full-body set",
+   "bin": "GUIDE",
+   "bin_reason": "walking toward camera, smiling; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 396,
+   "tier": "REVIEW",
+   "category": "full body | walking toward camera | smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0397 (weaker or same use); bob hair"
+  },
+  {
+   "n": 398,
+   "tier": "REVIEW",
+   "category": "full body | walking toward camera | smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 3rd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0397 (weaker or same use); bob hair"
+  },
+  {
+   "n": 410,
+   "tier": "PROPOSED",
+   "category": "full body | front standing | surprised",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); pink tee + jeans; fuller bust than 390",
+   "bin": "GUIDE",
+   "bin_reason": "surprised expression, full body standing; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 409,
+   "tier": "PROPOSED",
+   "category": "full body | front standing | surprised",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0410 (weaker or same use); bob hair"
+  },
+  {
+   "n": 412,
+   "tier": "PROPOSED",
+   "category": "full body | three-quarter, walking | soft smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); white tee + leggings",
+   "bin": "GUIDE",
+   "bin_reason": "three-quarter walking pose; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 413,
+   "tier": "REVIEW",
+   "category": "full body | three-quarter, walking | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0412 (weaker or same use); bob hair"
+  },
+  {
+   "n": 394,
+   "tier": "REVIEW",
+   "category": "full body | front, arms raised (stretch) | smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); pose reference; tank + leggings",
+   "bin": "GUIDE",
+   "bin_reason": "arms-raised stretch pose; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair; body slimmer than C18"
+  },
+  {
+   "n": 395,
+   "tier": "REVIEW",
+   "category": "full body | front, arms raised | smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0394 (weaker or same use); bob hair"
+  },
+  {
+   "n": 384,
+   "tier": "PROPOSED",
+   "category": "full body | back three-quarter, looking over shoulder | neutral",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); beige tee + leggings; curvy hips close to C18",
+   "bin": "GUIDE",
+   "bin_reason": "back three-quarter over-the-shoulder pose; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 372,
+   "tier": "PROPOSED",
+   "category": "full body | full back view (no face) | -",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); gym, sports bra + leggings; body-only reference; hair is a bob",
+   "bin": "GUIDE",
+   "bin_reason": "full back view (no face); body/pose only; bob hair"
+  },
+  {
+   "n": 373,
+   "tier": "REVIEW",
+   "category": "full body | full back view (no face) | -",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0372 (weaker or same use); bob hair"
+  },
+  {
+   "n": 356,
+   "tier": "PROPOSED",
+   "category": "full body | low angle, standing outdoors | soft smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); trench coat rooftop at dusk (coat hides body)",
+   "bin": "GUIDE",
+   "bin_reason": "low-angle outdoor full body; coat hides body; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 360,
+   "tier": "PROPOSED",
+   "category": "three-quarter length (knees up) | seated on steps, high angle | big smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2/fixed u05_nohair), V2 face pass. BEST overall identity+body match: shoulder-length straight hair, East Asian face, curvy build close to C18. Yellow sundress with low neckline (non-explicit); feet not in frame",
+   "bin": "TRAINING_CANDIDATE",
+   "bin_reason": "Face matches the approved refs, shoulder-length hair, curvy build consistent with C18. Knee-up, feet not in frame."
+  },
+  {
+   "n": 404,
+   "tier": "PROPOSED",
+   "category": "close-up | front | sad",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); emotion reference",
+   "bin": "GUIDE",
+   "bin_reason": "sad expression close-up; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 402,
+   "tier": "REVIEW",
+   "category": "close-up | front | sad",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0404 (weaker or same use); bob hair"
+  },
+  {
+   "n": 401,
+   "tier": "PROPOSED",
+   "category": "medium | high angle | soft smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); camera-height reference",
+   "bin": "GUIDE",
+   "bin_reason": "high camera angle; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 399,
+   "tier": "REVIEW",
+   "category": "medium | high angle | soft smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); 2nd seed",
+   "bin": "EXCLUDED",
+   "bin_reason": "duplicate seed of S0401 (weaker or same use); bob hair"
+  },
+  {
+   "n": 383,
+   "tier": "PROPOSED",
+   "category": "close-up | three-quarter, sunset beach | soft smile",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); angle reference",
+   "bin": "GUIDE",
+   "bin_reason": "three-quarter sunset close-up angle; chin-length bob (approved Mira: shoulder-length) - training would teach the wrong hair"
+  },
+  {
+   "n": 363,
+   "tier": "REVIEW",
+   "category": "close-up | front | angry",
+   "notes": "V2 LoRA benchmark (bench/v4/v2), V2 face pass; chin-length bob (not the approved shoulder-length hair); only usable angry; face leans slightly Western - owner check",
+   "bin": "GUIDE",
+   "bin_reason": "angry expression; face leans slightly Western - not identity-safe"
+  },
+  {
+   "n": 715,
+   "tier": "REVIEW",
+   "category": "full body | walking down stairs, high angle | smile",
+   "notes": "hybrid (V4 + V2 regen); sports crop top; face SFace 0.563",
+   "bin": "GUIDE",
+   "bin_reason": "walking down stairs, high angle; V4-hybrid face - not identity-safe; crop top"
+  },
+  {
+   "n": 362,
+   "tier": "REVIEW",
+   "category": "three-quarter length | seated on steps, high angle | smile",
+   "notes": "u05_nohair 3rd seed (SFace 0.499); hair/body to check",
+   "bin": "GUIDE",
+   "bin_reason": "seated-on-steps pose, long hair; face less like C14/C24 (SFace 0.499) - not identity-safe"
+  },
+  {
+   "n": 351,
+   "tier": "REVIEW",
+   "category": "close-up | three-quarter / near profile, cafe | soft smile",
+   "notes": "u03_nohair (side profile cafe prompt), V2 face pass, SFace 0.532",
+   "bin": "GUIDE",
+   "bin_reason": "three-quarter cafe close-up, long hair; face reads lighter/Western - not identity-safe"
+  },
+  {
+   "n": 347,
+   "tier": "REVIEW",
+   "category": "medium | slight turn, sidewalk, denim jacket | soft smile",
+   "notes": "u02_nohair, V2 face pass, SFace 0.484",
+   "bin": "GUIDE",
+   "bin_reason": "over-the-shoulder walk, long hair; face small and drifts - not identity-safe"
+  }
+ ],
+ "gaps": [
+  "Hair: every full-body candidate has a chin-length bob; only the knee-up S0360 (and REVIEW S0362) show the approved shoulder-length hair",
+  "Body: no existing full-body image matches C18 (all are slimmer, smaller bust); C18-consistent full body still missing",
+  "True side profile full body: none with Mira identity (gap-pilot and hybrid profiles drift)",
+  "Back view: only bob-haired versions (S0372/373)",
+  "High angle full body standing / top-down: none with identity (only seated S0360)",
+  "Emotions: angry (only REVIEW S0363), sad/serious/eyes closed/talking/laughing in full body: none",
+  "Poses: lying, kneeling, cross-legged, hands on hips, leaning on wall (full body): none with identity",
+  "Natural (non-studio) full-body daylight shots in fitted clothes: none besides C11 (jacket)"
+ ],
+ "bins": {
+  "TRAINING_CANDIDATE": "may enter the training set after owner approval: identity (face, hair, eye colour) and body consistent with approved refs",
+  "GUIDE": "generation-only: pose / camera angle / expression / framing reference (e.g. as a layout or pose guide). NEVER a training image and never an identity source",
+  "EXCLUDED": "not needed: weaker duplicate seed of a kept guide"
+ }
+}
